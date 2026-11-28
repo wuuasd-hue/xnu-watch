@@ -93697,5 +93697,85 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-28T17:50:51.752490+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "a667599b1626f837881ba216e1037b078565b88a",
+    "url": "https://github.com/WebKit/WebKit/commit/a667599b1626f837881ba216e1037b078565b88a",
+    "message": "[Fetch] More closely map loader option fields to their Fetch request names\nhttps://bugs.webkit.org/show_bug.cgi?id=333324\n\nReviewed by Anne van Kesteren.\n\nAdd a comment above each field in FetchOptions.h and ResourceLoaderOptions.h linking it to its\nhttps://fetch.spec.whatwg.org/#concept-request cou",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-28T17:51:30.150092+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b7b5ddaafeed5aff5a10d832e2a9cfe7159c3439",
+    "url": "https://github.com/WebKit/WebKit/commit/b7b5ddaafeed5aff5a10d832e2a9cfe7159c3439",
+    "message": "[JSC] Add Worker API to shell\nhttps://bugs.webkit.org/show_bug.cgi?id=333194\nrdar://193697289\n\nReviewed by Yusuke Suzuki.\n\nThe shell only had $262.agent, whose blocking receiveBroadcast/getReport\nprotocol is specific to test262 and cannot express the Worker API that web\ncontent and JetStream3's bomb",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-28T17:52:08.814635+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "de94a1bcf328766c89d837665a03d0f87c470208",
+    "url": "https://github.com/WebKit/WebKit/commit/de94a1bcf328766c89d837665a03d0f87c470208",
+    "message": "[JSC] Fix build after 327934@main\nhttps://bugs.webkit.org/show_bug.cgi?id=333319\nrdar://193739830\n\nUnreviewed build fix.\n\nA transitive dependency on WeakRandom.h got broken when 327934@main removed the\ninclude of ParallelHelperPool.h from Heap.h.\n\n* Source/JavaScriptCore/runtime/JSGlobalObject.h:\n* ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-28T17:52:47.111219+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c3d313527819f92d454f49728b15be13c0aa6514",
+    "url": "https://github.com/WebKit/WebKit/commit/c3d313527819f92d454f49728b15be13c0aa6514",
+    "message": "[JSC] Keep the incoming wrapper references of an ArrayBuffer inline\nhttps://bugs.webkit.org/show_bug.cgi?id=333214\nrdar://193707329\n\nReviewed by Tadeu Zagallo.\n\nGive the incoming reference vector an inline capacity of four. Once an\n`ArrayBuffer` gets a second wrapper, such as a typed array or\n`DataV",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
