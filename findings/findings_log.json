@@ -93937,5 +93937,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-29T12:20:18.950659+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f2bcfa418d851a49885ff8e4f36627b125484393",
+    "url": "https://github.com/WebKit/WebKit/commit/f2bcfa418d851a49885ff8e4f36627b125484393",
+    "message": "[JSC] Build the line start table a 64-byte block at a time without a branch per line terminator\nhttps://bugs.webkit.org/show_bug.cgi?id=333328\nrdar://193753103\n\nReviewed by Keith Miller.\n\nAn error whose stack frames die before its stack is read gets its line\nand column materialized at the end of a G",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-29T12:20:56.978646+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "04ab78ad6a9351b909ee026ad7b911d667ca4ca0",
+    "url": "https://github.com/WebKit/WebKit/commit/04ab78ad6a9351b909ee026ad7b911d667ca4ca0",
+    "message": "[JSC] Inline `op_typeof_is_object` and `op_typeof_is_function` for objects in LLInt and Baseline\nhttps://bugs.webkit.org/show_bug.cgi?id=333247\n\nReviewed by Yusuke Suzuki.\n\nop_typeof_is_object always calls a C++ slow path in LLInt and Baseline, and op_typeof_is_function\ndoes so whenever the operand ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
