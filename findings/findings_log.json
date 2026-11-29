@@ -93877,5 +93877,65 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-29T03:29:09.524080+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c221123960e0ebc1b5b7d19b4204c241a73e0ed2",
+    "url": "https://github.com/WebKit/WebKit/commit/c221123960e0ebc1b5b7d19b4204c241a73e0ed2",
+    "message": "Remove all calls to unsafeGet() in JavaScriptCore and drop unsafeGet()\nhttps://bugs.webkit.org/show_bug.cgi?id=333266\n\nReviewed by Geoffrey Garen and Yusuke Suzuki.\n\nRemove the remaining unsafeGet() calls in JavaScriptCore. Since these were\nthe last ones, also remove the unsafeGet() getters from Che",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-29T03:29:47.666892+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "6d626a42f354af9e4169fd2ee062de075b79568a",
+    "url": "https://github.com/WebKit/WebKit/commit/6d626a42f354af9e4169fd2ee062de075b79568a",
+    "message": "[libpas] Always use libpas allocator in ExecutableAllocator\nhttps://bugs.webkit.org/show_bug.cgi?id=333257\nrdar://193723757\n\nReviewed by Keith Miller.\n\nExecutableAllocator was having MetaAllocator since ARMv7 was not having\nlibpas. But now ARMv7 JIT is dropped so we can always use libpas for\nExecuta",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-29T03:30:25.303565+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "0e47ccdf2cfd09f0a5125a0f4f7db722557e987d",
+    "url": "https://github.com/WebKit/WebKit/commit/0e47ccdf2cfd09f0a5125a0f4f7db722557e987d",
+    "message": "[JSC] Do not reserve inline slots for accessors on the prototype of a constructor\nhttps://bugs.webkit.org/show_bug.cgi?id=333242\nrdar://193717195\n\nReviewed by Keith Miller.\n\nSkip accessor properties of the prototype when estimating how many\nproperties objects created by a constructor will own. The e",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
