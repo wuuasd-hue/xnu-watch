@@ -93977,5 +93977,65 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-29T20:44:28.144337+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "5c7b00dba60f0a173433a7b219f20acab352edf2",
+    "url": "https://github.com/WebKit/WebKit/commit/5c7b00dba60f0a173433a7b219f20acab352edf2",
+    "message": "[Image Redux] Add Style::ImageClient\nhttps://bugs.webkit.org/show_bug.cgi?id=333213\n\nReviewed by Darin Adler.\n\nReplaces use of CachedImageClient and adhoc registration of RenderElements on generated images\nwith a new Style::ImageClient interface. It is used by both RenderObject (via its StyleImageCl",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-29T20:45:06.390625+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "1176a64eb3d7b51080413499f6550d967888360f",
+    "url": "https://github.com/WebKit/WebKit/commit/1176a64eb3d7b51080413499f6550d967888360f",
+    "message": "[JSC] Linking bytecode basic blocks should not scan all the blocks for every branch\nhttps://bugs.webkit.org/show_bug.cgi?id=333248\n\nReviewed by Yusuke Suzuki.\n\nBytecodeBasicBlock::computeImpl walks all the blocks to find the targets of each\nbranch or throw, so it is quadratic in the number of branch",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-29T20:45:44.521683+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "a667599b1626f837881ba216e1037b078565b88a",
+    "url": "https://github.com/WebKit/WebKit/commit/a667599b1626f837881ba216e1037b078565b88a",
+    "message": "[Fetch] More closely map loader option fields to their Fetch request names\nhttps://bugs.webkit.org/show_bug.cgi?id=333324\n\nReviewed by Anne van Kesteren.\n\nAdd a comment above each field in FetchOptions.h and ResourceLoaderOptions.h linking it to its\nhttps://fetch.spec.whatwg.org/#concept-request cou",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
