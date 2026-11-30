@@ -94037,5 +94037,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-30T02:16:33.291465+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "e1eeeb06cfbf354d01e245c539a31e71b4842a60",
+    "url": "https://github.com/WebKit/WebKit/commit/e1eeeb06cfbf354d01e245c539a31e71b4842a60",
+    "message": "[JSC] DeleteByVal IC should handle indexed properties\nhttps://bugs.webkit.org/show_bug.cgi?id=333374\n\nReviewed by Yusuke Suzuki.\n\n`delete o[i]` with an integer key always called into C++, because the DeleteByVal IC handled only named properties, and\nBaseline, DFG and FTL sent every non-cell key stra",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-30T02:17:10.779098+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4a575628ad4d9d55c426e77dba613afc0c729674",
+    "url": "https://github.com/WebKit/WebKit/commit/4a575628ad4d9d55c426e77dba613afc0c729674",
+    "message": "[JSC] Add a fast path for decimal strings to ToNumber\nhttps://bugs.webkit.org/show_bug.cgi?id=333376\n\nReviewed by Yusuke Suzuki.\n\nToNumber runs the general double parser even for a short string like\n\"217\". This patch accumulates the leading digits directly, and continues\nwith scanDecimalNumber if a ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-30T02:17:48.794761+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "1a1e3e3f491063e86a794b7382b8d5d7f8c43950",
+    "url": "https://github.com/WebKit/WebKit/commit/1a1e3e3f491063e86a794b7382b8d5d7f8c43950",
+    "message": "[Image Redux] Remove the unused CachedSVGDocumentReference filter loading path\nhttps://bugs.webkit.org/show_bug.cgi?id=333490\n\nReviewed by Darin Adler.\n\nThe code to load external SVG filters in Style::FilterImage doesn't work and the CachedSVGDocumentReference\nis never used for anything other than a",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-30T02:18:26.205815+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4d765a14d8c9827ded959d6772f5ebeb62bfacfc",
+    "url": "https://github.com/WebKit/WebKit/commit/4d765a14d8c9827ded959d6772f5ebeb62bfacfc",
+    "message": "Resource Timing reports initiatorType \"other\" instead of \"ping\" for hyperlink auditing (<a ping>)\nhttps://bugs.webkit.org/show_bug.cgi?id=332601\nrdar://193340592\n\nReviewed by Chris Dumez.\n\nThe Resource Timing spec [1] says initiatorType is \"ping\" when the request is the\nresult of processing an a ele",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-30T02:19:04.079521+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b7b5ddaafeed5aff5a10d832e2a9cfe7159c3439",
+    "url": "https://github.com/WebKit/WebKit/commit/b7b5ddaafeed5aff5a10d832e2a9cfe7159c3439",
+    "message": "[JSC] Add Worker API to shell\nhttps://bugs.webkit.org/show_bug.cgi?id=333194\nrdar://193697289\n\nReviewed by Yusuke Suzuki.\n\nThe shell only had $262.agent, whose blocking receiveBroadcast/getReport\nprotocol is specific to test262 and cannot express the Worker API that web\ncontent and JetStream3's bomb",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-30T02:19:41.664397+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d1a9d602d8416733b4c1b7832db09c9e12188d9b",
+    "url": "https://github.com/WebKit/WebKit/commit/d1a9d602d8416733b4c1b7832db09c9e12188d9b",
+    "message": "[WTF] Use OrderedHashMap in JSONValues\nhttps://bugs.webkit.org/show_bug.cgi?id=333406\nrdar://193789484\n\nReviewed by Timothy Hatcher.\n\nOrderedHashMap can preserve insertion ordering which is manually managed\nin JSONValues right now. This patch changes JSONValues to just use\nOrderedHashMap.\n\n* Source/",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
