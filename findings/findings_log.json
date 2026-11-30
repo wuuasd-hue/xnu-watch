@@ -94157,5 +94157,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-30T11:56:48.943674+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "aed8f8d2fa89c5207f1b847b44f48616cbc222ae",
+    "url": "https://github.com/WebKit/WebKit/commit/aed8f8d2fa89c5207f1b847b44f48616cbc222ae",
+    "message": "[Fetch] Use a single constant for the Fetch redirect limit\nhttps://bugs.webkit.org/show_bug.cgi?id=333325\n\nReviewed by Darin Adler.\n\nAdds a shared constant for the `maxRedirectCount` and renames existing `maxRedirectCount` member to\n`remainingRedirectCount` since it gets decremented at which point i",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-11-30T11:57:26.565578+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "862e1827a0d4bac1c761e9d44abd96fc11062f8f",
+    "url": "https://github.com/WebKit/WebKit/commit/862e1827a0d4bac1c761e9d44abd96fc11062f8f",
+    "message": "[Fetch] Add one helper that resolves an empty referrer policy\nhttps://bugs.webkit.org/show_bug.cgi?id=333318\n\nReviewed by Anne van Kesteren.\n\nAdds a simple helper to unify resolving of ReferrerPolicy::EmptyString.\n\n* Source/WebCore/Modules/fetch/FetchLoader.cpp:\n* Source/WebCore/Modules/fetch/Window",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
