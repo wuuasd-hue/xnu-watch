@@ -94197,5 +94197,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-01T00:32:15.396114+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "cf3a4bb12877fcfb5c8b0fef5408aff4696d898a",
+    "url": "https://github.com/WebKit/WebKit/commit/cf3a4bb12877fcfb5c8b0fef5408aff4696d898a",
+    "message": "[JSC] Object.assign() and object rest copies become dictionaries above 128 properties\nhttps://bugs.webkit.org/show_bug.cgi?id=332896\nrdar://193546861\n\nReviewed by Yijia Huang.\n\nUse the `PutById` transition limit in\n`JSObject::putOwnDataPropertyBatching()`.  It copies a known, fixed\nlist of own data ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-01T00:32:53.490611+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c133054ab61a1a7654d69c15cc01bee624dd7a8b",
+    "url": "https://github.com/WebKit/WebKit/commit/c133054ab61a1a7654d69c15cc01bee624dd7a8b",
+    "message": "[JSC] Cache single-character strings above Latin-1\nhttps://bugs.webkit.org/show_bug.cgi?id=333504\nrdar://193832293\n\nReviewed by Yijia Huang.\n\n`jsSingleCharacterString()` shares a string only for characters up to\n0xFF; any other character costs a `StringImpl` and a `JSString` per call\nplus a destruct",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-01T00:33:31.313312+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "73e7127d228eb7fc1b8a8fbc5e4027393635b371",
+    "url": "https://github.com/WebKit/WebKit/commit/73e7127d228eb7fc1b8a8fbc5e4027393635b371",
+    "message": "[JSC] Exclude null and undefined from a branch condition in its taken successor in SSA CFA\nhttps://bugs.webkit.org/show_bug.cgi?id=333373\nrdar://193775033\n\nReviewed by Yijia Huang.\n\nFilter null and undefined out of a `Branch` condition's abstract value\nwhen merging into the taken successor, if that ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-01T00:34:09.105277+00:00",
+    "repo": "swiftlang/swift",
+    "sha": "aee408b59e922cf4479c2175b1d2dda5ff1587e9",
+    "url": "https://github.com/swiftlang/swift/commit/aee408b59e922cf4479c2175b1d2dda5ff1587e9",
+    "message": "Merge pull request #91638 from nickolas-pohilets/mpokhylets/82618-alt\n\nAlternative fix for https://github.com/swiftlang/swift/issues/82618",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-01T00:34:49.213863+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c221123960e0ebc1b5b7d19b4204c241a73e0ed2",
+    "url": "https://github.com/WebKit/WebKit/commit/c221123960e0ebc1b5b7d19b4204c241a73e0ed2",
+    "message": "Remove all calls to unsafeGet() in JavaScriptCore and drop unsafeGet()\nhttps://bugs.webkit.org/show_bug.cgi?id=333266\n\nReviewed by Geoffrey Garen and Yusuke Suzuki.\n\nRemove the remaining unsafeGet() calls in JavaScriptCore. Since these were\nthe last ones, also remove the unsafeGet() getters from Che",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-01T00:35:26.868837+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "5c7b00dba60f0a173433a7b219f20acab352edf2",
+    "url": "https://github.com/WebKit/WebKit/commit/5c7b00dba60f0a173433a7b219f20acab352edf2",
+    "message": "[Image Redux] Add Style::ImageClient\nhttps://bugs.webkit.org/show_bug.cgi?id=333213\n\nReviewed by Darin Adler.\n\nReplaces use of CachedImageClient and adhoc registration of RenderElements on generated images\nwith a new Style::ImageClient interface. It is used by both RenderObject (via its StyleImageCl",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
