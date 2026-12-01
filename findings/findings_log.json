@@ -94317,5 +94317,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-01T16:44:47.013131+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "e1eeeb06cfbf354d01e245c539a31e71b4842a60",
+    "url": "https://github.com/WebKit/WebKit/commit/e1eeeb06cfbf354d01e245c539a31e71b4842a60",
+    "message": "[JSC] DeleteByVal IC should handle indexed properties\nhttps://bugs.webkit.org/show_bug.cgi?id=333374\n\nReviewed by Yusuke Suzuki.\n\n`delete o[i]` with an integer key always called into C++, because the DeleteByVal IC handled only named properties, and\nBaseline, DFG and FTL sent every non-cell key stra",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-01T16:45:26.944960+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4a575628ad4d9d55c426e77dba613afc0c729674",
+    "url": "https://github.com/WebKit/WebKit/commit/4a575628ad4d9d55c426e77dba613afc0c729674",
+    "message": "[JSC] Add a fast path for decimal strings to ToNumber\nhttps://bugs.webkit.org/show_bug.cgi?id=333376\n\nReviewed by Yusuke Suzuki.\n\nToNumber runs the general double parser even for a short string like\n\"217\". This patch accumulates the leading digits directly, and continues\nwith scanDecimalNumber if a ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
