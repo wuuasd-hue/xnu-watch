@@ -94357,5 +94357,105 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-02T14:12:16.430577+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d60b12ea597851c5dee4d5baa5c2f2194f7439ba",
+    "url": "https://github.com/WebKit/WebKit/commit/d60b12ea597851c5dee4d5baa5c2f2194f7439ba",
+    "message": "[JSC] Class fields named `static` or `async` should be accepted before `}`\nhttps://bugs.webkit.org/show_bug.cgi?id=333553\n\nReviewed by Yusuke Suzuki.\n\nThe grammar ends a FieldDefinition in a class body with `;` [1], and ASI inserts one when the offending\ntoken is `}` [2]. So the last field in a clas",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-02T14:12:54.748530+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "98fd27edd28f584972c5d5f52409a4225c20043e",
+    "url": "https://github.com/WebKit/WebKit/commit/98fd27edd28f584972c5d5f52409a4225c20043e",
+    "message": "Fix correctness bugs and inefficiencies in WTF::Checked\nhttps://bugs.webkit.org/show_bug.cgi?id=333566\n\nReviewed by Darin Adler.\n\nFix several bugs in Checked<T>:\n- Prefix ++/-- at the type's limit no longer modify the value after recording\n  the overflow, which was signed-overflow UB with RecordOver",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-02T14:13:32.451751+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "ecf921c0ac82f05a0fb32599821733187b963896",
+    "url": "https://github.com/WebKit/WebKit/commit/ecf921c0ac82f05a0fb32599821733187b963896",
+    "message": "Use a single atom string table shared by all threads\nhttps://bugs.webkit.org/show_bug.cgi?id=333657\n\nReviewed by Geoffrey Garen.\n\nEach thread had its own atom string table, which tied every atom to the thread\nthat created it. Destroying an atom on another thread hit a RELEASE_ASSERT in\nAtomStringImp",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-02T14:14:10.453201+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "1a1e3e3f491063e86a794b7382b8d5d7f8c43950",
+    "url": "https://github.com/WebKit/WebKit/commit/1a1e3e3f491063e86a794b7382b8d5d7f8c43950",
+    "message": "[Image Redux] Remove the unused CachedSVGDocumentReference filter loading path\nhttps://bugs.webkit.org/show_bug.cgi?id=333490\n\nReviewed by Darin Adler.\n\nThe code to load external SVG filters in Style::FilterImage doesn't work and the CachedSVGDocumentReference\nis never used for anything other than a",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-02T14:14:48.128292+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4d765a14d8c9827ded959d6772f5ebeb62bfacfc",
+    "url": "https://github.com/WebKit/WebKit/commit/4d765a14d8c9827ded959d6772f5ebeb62bfacfc",
+    "message": "Resource Timing reports initiatorType \"other\" instead of \"ping\" for hyperlink auditing (<a ping>)\nhttps://bugs.webkit.org/show_bug.cgi?id=332601\nrdar://193340592\n\nReviewed by Chris Dumez.\n\nThe Resource Timing spec [1] says initiatorType is \"ping\" when the request is the\nresult of processing an a ele",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
