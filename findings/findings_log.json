@@ -94457,5 +94457,105 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-03T16:42:59.834963+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c2f2f8ec0286cf107a71de6135deb322d3cc283d",
+    "url": "https://github.com/WebKit/WebKit/commit/c2f2f8ec0286cf107a71de6135deb322d3cc283d",
+    "message": "Adopt more C++17 nested namespaces in JavaScriptCore\nhttps://bugs.webkit.org/show_bug.cgi?id=333874\nrdar://194031024\n\nReviewed by Keith Miller.\n\nThis mainly improves readability by using more concise and modern core language features.\n\nTests: Source/JavaScriptCore/API/tests/TemporalCoreTest.cpp\n    ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-03T16:43:38.227544+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c28c9c3413726fdeda7c505740007ea6c7847b58",
+    "url": "https://github.com/WebKit/WebKit/commit/c28c9c3413726fdeda7c505740007ea6c7847b58",
+    "message": "[SaferCPP] Mark fastMalloc allocation functions NODELETE\nhttps://bugs.webkit.org/show_bug.cgi?id=333856\nrdar://194025264\n\nReviewed by Keith Miller and Chris Dumez.\n\nAllocating doesn't delete!\n\nThis avoids borrow checking overhead in cases like\nVector::reserveInitialCapacity() and copyToVector().\n\n* ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-03T16:44:16.429964+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "e9cce05f5f21694f3c7f2d384199abb595056150",
+    "url": "https://github.com/WebKit/WebKit/commit/e9cce05f5f21694f3c7f2d384199abb595056150",
+    "message": "Stop passing String, AtomString, URL and Vector<String> by value\nhttps://bugs.webkit.org/show_bug.cgi?id=333918\n\nReviewed by Anne van Kesteren.\n\nWebKit does not pass strings by value, but some functions, IPC handlers, constructors and handler\ntypes still did, which costs a copy whenever the caller h",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-03T16:44:54.566087+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "cf3a4bb12877fcfb5c8b0fef5408aff4696d898a",
+    "url": "https://github.com/WebKit/WebKit/commit/cf3a4bb12877fcfb5c8b0fef5408aff4696d898a",
+    "message": "[JSC] Object.assign() and object rest copies become dictionaries above 128 properties\nhttps://bugs.webkit.org/show_bug.cgi?id=332896\nrdar://193546861\n\nReviewed by Yijia Huang.\n\nUse the `PutById` transition limit in\n`JSObject::putOwnDataPropertyBatching()`.  It copies a known, fixed\nlist of own data ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-03T16:45:34.042243+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c133054ab61a1a7654d69c15cc01bee624dd7a8b",
+    "url": "https://github.com/WebKit/WebKit/commit/c133054ab61a1a7654d69c15cc01bee624dd7a8b",
+    "message": "[JSC] Cache single-character strings above Latin-1\nhttps://bugs.webkit.org/show_bug.cgi?id=333504\nrdar://193832293\n\nReviewed by Yijia Huang.\n\n`jsSingleCharacterString()` shares a string only for characters up to\n0xFF; any other character costs a `StringImpl` and a `JSString` per call\nplus a destruct",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
