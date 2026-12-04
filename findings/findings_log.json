@@ -94677,5 +94677,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-04T18:10:52.769012+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f71ec4a4abab0d7666b78b2c79858f166979122b",
+    "url": "https://github.com/WebKit/WebKit/commit/f71ec4a4abab0d7666b78b2c79858f166979122b",
+    "message": "Replace latin1() with makeLatin1CString()\nhttps://bugs.webkit.org/show_bug.cgi?id=334179\nrdar://194209621\n\nReviewed by Darin Adler.\n\nAs 328635@main did for ascii(), replace String's latin1() member with\nmakeLatin1CString(), which takes a StringView, like makeUTF8CString().\n\nIts callers only pass str",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-04T18:11:31.073159+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "286aa209764f2ce42f52415ba58ac191f0e4f56b",
+    "url": "https://github.com/WebKit/WebKit/commit/286aa209764f2ce42f52415ba58ac191f0e4f56b",
+    "message": "Web Inspector: a frame has no parent in the frontend until its first load commits\nhttps://bugs.webkit.org/show_bug.cgi?id=334085\n\nReviewed by Devin Rousso.\n\nThe backend told the frontend about a subframe only when a load\ncommitted in it. Before that, the frontend created the frame from the\nrequest f",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-04T18:12:09.259417+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "2d14d3addcc935ff5467422bb6102c826f4fdc90",
+    "url": "https://github.com/WebKit/WebKit/commit/2d14d3addcc935ff5467422bb6102c826f4fdc90",
+    "message": "Web Inspector: no execution context is reported for an iframe whose first load fails\nhttps://bugs.webkit.org/show_bug.cgi?id=334204\n\nReviewed by Devin Rousso.\n\nThe inspector makes sure that each frame has a main world execution context, even\nwhen its document has no scripts. PageRuntimeAgent::report",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-04T18:12:47.232618+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "7d8ba813b7e23af545f17fa153adae76b78c3444",
+    "url": "https://github.com/WebKit/WebKit/commit/7d8ba813b7e23af545f17fa153adae76b78c3444",
+    "message": "REGRESSION(328759@main): [Windows] CommonIdentifiers.cpp fails to build with \"too few arguments provided to function-like macro invocation\"\nhttps://bugs.webkit.org/show_bug.cgi?id=334350\n\nUnreviewed build fix.\n\n328759@main added atan2 to the common property names, so\nINITIALIZE_PROPERTY_NAME(atan2) ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-04T18:13:25.979963+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d60b12ea597851c5dee4d5baa5c2f2194f7439ba",
+    "url": "https://github.com/WebKit/WebKit/commit/d60b12ea597851c5dee4d5baa5c2f2194f7439ba",
+    "message": "[JSC] Class fields named `static` or `async` should be accepted before `}`\nhttps://bugs.webkit.org/show_bug.cgi?id=333553\n\nReviewed by Yusuke Suzuki.\n\nThe grammar ends a FieldDefinition in a class body with `;` [1], and ASI inserts one when the offending\ntoken is `}` [2]. So the last field in a clas",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-04T18:14:04.286405+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "98fd27edd28f584972c5d5f52409a4225c20043e",
+    "url": "https://github.com/WebKit/WebKit/commit/98fd27edd28f584972c5d5f52409a4225c20043e",
+    "message": "Fix correctness bugs and inefficiencies in WTF::Checked\nhttps://bugs.webkit.org/show_bug.cgi?id=333566\n\nReviewed by Darin Adler.\n\nFix several bugs in Checked<T>:\n- Prefix ++/-- at the type's limit no longer modify the value after recording\n  the overflow, which was signed-overflow UB with RecordOver",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
