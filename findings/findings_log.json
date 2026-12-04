@@ -94557,5 +94557,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-04T09:02:36.354321+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d0e067fce31c55e93aadb7366ebecf21a611a076",
+    "url": "https://github.com/WebKit/WebKit/commit/d0e067fce31c55e93aadb7366ebecf21a611a076",
+    "message": "[JSC] Cache property additions to String objects\nhttps://bugs.webkit.org/show_bug.cgi?id=334272\n\nReviewed by Yusuke Suzuki.\n\nAdding a property to a String object, as in `new String(s).foo = 1`, was never cached and always went\nthrough definePropertyOnReceiverSlow. mightBeSpecialProperty returned tru",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-04T09:03:14.522382+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "80776764c9f3c7c1f9e4f30e8ac82652c36b8d37",
+    "url": "https://github.com/WebKit/WebKit/commit/80776764c9f3c7c1f9e4f30e8ac82652c36b8d37",
+    "message": "Web Inspector: REGRESSION(328417@main) `Page.setBootstrapScript` should not also apply to `Worker`\nhttps://bugs.webkit.org/show_bug.cgi?id=334230\n\nReviewed by Zak Ridouh.\n\n328417@main modified the Inspector Boostrap Script to also be evaluated in `Worker`.\nExisting Inspector Bootstrap Script would l",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-04T09:03:52.390105+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "0affc3757dc55938d647e0ccdebbd7f85b29b70c",
+    "url": "https://github.com/WebKit/WebKit/commit/0affc3757dc55938d647e0ccdebbd7f85b29b70c",
+    "message": "[GLib] Ignore exceptions thrown while reading JSCException properties\nhttps://bugs.webkit.org/show_bug.cgi?id=334167\n\nReviewed by Carlos Garcia Campos.\n\nReading the properties of a JSCException can run JavaScript code that throws.\nIgnore those exceptions instead of passing them to the context except",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-04T09:04:30.359366+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "1f9a7886cc9c7c4cb2204e4d07171d333c3bc62d",
+    "url": "https://github.com/WebKit/WebKit/commit/1f9a7886cc9c7c4cb2204e4d07171d333c3bc62d",
+    "message": "[GLib] JSCClass should keep its parent class alive\nhttps://bugs.webkit.org/show_bug.cgi?id=334169\n\nReviewed by Carlos Garcia Campos.\n\nHold a reference to the parent class instead of a raw pointer, and clear\nthe prototype handle when the class is invalidated, since the class can\noutlive its context a",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-04T09:05:08.834304+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "73e7127d228eb7fc1b8a8fbc5e4027393635b371",
+    "url": "https://github.com/WebKit/WebKit/commit/73e7127d228eb7fc1b8a8fbc5e4027393635b371",
+    "message": "[JSC] Exclude null and undefined from a branch condition in its taken successor in SSA CFA\nhttps://bugs.webkit.org/show_bug.cgi?id=333373\nrdar://193775033\n\nReviewed by Yijia Huang.\n\nFilter null and undefined out of a `Branch` condition's abstract value\nwhen merging into the taken successor, if that ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-04T09:05:52.062028+00:00",
+    "repo": "swiftlang/swift",
+    "sha": "aee408b59e922cf4479c2175b1d2dda5ff1587e9",
+    "url": "https://github.com/swiftlang/swift/commit/aee408b59e922cf4479c2175b1d2dda5ff1587e9",
+    "message": "Merge pull request #91638 from nickolas-pohilets/mpokhylets/82618-alt\n\nAlternative fix for https://github.com/swiftlang/swift/issues/82618",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
