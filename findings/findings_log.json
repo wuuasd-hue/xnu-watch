@@ -94797,5 +94797,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-05T01:06:18.879798+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "a87ed4ae6da723af9fb3750447e54a445e516445",
+    "url": "https://github.com/WebKit/WebKit/commit/a87ed4ae6da723af9fb3750447e54a445e516445",
+    "message": "mya: Refactor class Shell out of mya.cpp into its own class files.\nhttps://bugs.webkit.org/show_bug.cgi?id=334440\nrdar://194329514\n\nReviewed by Yijia Huang.\n\nThis just separates the shell logic from the app main driver.  This is pure\ncode movement for refactoring.  There is no behavior change.\n\nNo n",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-05T01:06:56.601001+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "bfcafdf661c6498ba70efa5c2c0e7bf73cd6d597",
+    "url": "https://github.com/WebKit/WebKit/commit/bfcafdf661c6498ba70efa5c2c0e7bf73cd6d597",
+    "message": "[JSC] Reuse unlinked code of direct eval code with tagged templates\nhttps://bugs.webkit.org/show_bug.cgi?id=334412\nrdar://194317311\n\nReviewed by Yijia Huang.\n\nCache direct eval code that contains a tagged template, and run every\nevaluation of it in a fresh `DirectEvalExecutable` over the cached unli",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-05T01:07:34.382743+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "76b905f3e25830a0a7df5b942c806323a5986dfc",
+    "url": "https://github.com/WebKit/WebKit/commit/76b905f3e25830a0a7df5b942c806323a5986dfc",
+    "message": "[JSC] Optimize DFG FPR double boxing and unboxing\nhttps://bugs.webkit.org/show_bug.cgi?id=334313\nrdar://194276746\n\nReviewed by Yijia Huang.\n\nUse `JSValue::NumberTag` instead of `JSValue::DoubleEncodeOffset` when DFG or\nFTL boxes or unboxes doubles held in FPRs, fold NaN purification into\n`boxDoubleA",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-05T01:08:12.720113+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "ea3c63277252abb434ea6f8524fffa8f7fb9b1d6",
+    "url": "https://github.com/WebKit/WebKit/commit/ea3c63277252abb434ea6f8524fffa8f7fb9b1d6",
+    "message": "[JSC] Truncate double operands of Baseline bit operations before calling the slow path\nhttps://bugs.webkit.org/show_bug.cgi?id=334423\nrdar://194320991\n\nReviewed by Yijia Huang.\n\nConvert number operands of Baseline `bitand`, `bitor`, `bitxor` and `lshift`\nto int32 in their slow case and finish the op",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-05T01:08:50.943062+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "ecf921c0ac82f05a0fb32599821733187b963896",
+    "url": "https://github.com/WebKit/WebKit/commit/ecf921c0ac82f05a0fb32599821733187b963896",
+    "message": "Use a single atom string table shared by all threads\nhttps://bugs.webkit.org/show_bug.cgi?id=333657\n\nReviewed by Geoffrey Garen.\n\nEach thread had its own atom string table, which tied every atom to the thread\nthat created it. Destroying an atom on another thread hit a RELEASE_ASSERT in\nAtomStringImp",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-05T01:09:28.702884+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c2f2f8ec0286cf107a71de6135deb322d3cc283d",
+    "url": "https://github.com/WebKit/WebKit/commit/c2f2f8ec0286cf107a71de6135deb322d3cc283d",
+    "message": "Adopt more C++17 nested namespaces in JavaScriptCore\nhttps://bugs.webkit.org/show_bug.cgi?id=333874\nrdar://194031024\n\nReviewed by Keith Miller.\n\nThis mainly improves readability by using more concise and modern core language features.\n\nTests: Source/JavaScriptCore/API/tests/TemporalCoreTest.cpp\n    ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
