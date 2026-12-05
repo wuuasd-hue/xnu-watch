@@ -95037,5 +95037,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-05T18:13:53.949964+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c58570300db9e9a3e08b454ee69d314af7dc3762",
+    "url": "https://github.com/WebKit/WebKit/commit/c58570300db9e9a3e08b454ee69d314af7dc3762",
+    "message": "[CMake] Editing a file copied into a Cocoa framework leaves a stale copy or a broken code signature\n<https://bugs.webkit.org/show_bug.cgi?id=333346>\n<rdar://193763346>\n\nReviewed by Zak Ridouh and Mike Wyrzykowski.\n\niOS-family CMake builds copy framework resources such as\n`QuirkTable.json`, localized",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-05T18:14:31.867498+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4fb0d8f1a98973223afc530cdecb9e370b659157",
+    "url": "https://github.com/WebKit/WebKit/commit/4fb0d8f1a98973223afc530cdecb9e370b659157",
+    "message": "Re-poll queued DFG compiles less often from Baseline code\nhttps://bugs.webkit.org/show_bug.cgi?id=331136\nrdar://190970025\n\nReviewed by Dan Hecht.\n\nWhile a Baseline CodeBlock's DFG plan is queued or compiling, operationOptimize() finds it\nstill compiling each time the execution counter fires and call",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-05T18:15:09.873439+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d8aa37ced3ce7f81b059bab54337e143ad93f169",
+    "url": "https://github.com/WebKit/WebKit/commit/d8aa37ced3ce7f81b059bab54337e143ad93f169",
+    "message": "[JSC] `StoreBarrierClusteringPhase` should not analyze nodes which cannot change `futureGC`\nhttps://bugs.webkit.org/show_bug.cgi?id=334471\n\nReviewed by Yusuke Suzuki.\n\nStoreBarrierClusteringPhase walks each block backwards and calls doesGC and mayExit for every node to\nmaintain futureGC. Once future",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-05T18:15:47.759012+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4992004dcd9c4cf19f04d9a7e23571c042116512",
+    "url": "https://github.com/WebKit/WebKit/commit/4992004dcd9c4cf19f04d9a7e23571c042116512",
+    "message": "[JSC] Add LLInt fast paths for saving and restoring generator locals\nhttps://bugs.webkit.org/show_bug.cgi?id=333878\n\nReviewed by Yusuke Suzuki.\n\nop_save_generator_locals and op_restore_generator_locals always called a C++\nslow path in LLInt, which costs more than the copying when few locals are live",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-05T18:16:26.632626+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d0e067fce31c55e93aadb7366ebecf21a611a076",
+    "url": "https://github.com/WebKit/WebKit/commit/d0e067fce31c55e93aadb7366ebecf21a611a076",
+    "message": "[JSC] Cache property additions to String objects\nhttps://bugs.webkit.org/show_bug.cgi?id=334272\n\nReviewed by Yusuke Suzuki.\n\nAdding a property to a String object, as in `new String(s).foo = 1`, was never cached and always went\nthrough definePropertyOnReceiverSlow. mightBeSpecialProperty returned tru",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-05T18:17:04.598061+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "80776764c9f3c7c1f9e4f30e8ac82652c36b8d37",
+    "url": "https://github.com/WebKit/WebKit/commit/80776764c9f3c7c1f9e4f30e8ac82652c36b8d37",
+    "message": "Web Inspector: REGRESSION(328417@main) `Page.setBootstrapScript` should not also apply to `Worker`\nhttps://bugs.webkit.org/show_bug.cgi?id=334230\n\nReviewed by Zak Ridouh.\n\n328417@main modified the Inspector Boostrap Script to also be evaluated in `Worker`.\nExisting Inspector Bootstrap Script would l",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
