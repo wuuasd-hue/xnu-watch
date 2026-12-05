@@ -94917,5 +94917,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-05T09:17:18.242809+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f317dd4375d146419e8fcbfb1651d1affc355c59",
+    "url": "https://github.com/WebKit/WebKit/commit/f317dd4375d146419e8fcbfb1651d1affc355c59",
+    "message": "WebCoreBuiltinNames should be a global singleton\nhttps://bugs.webkit.org/show_bug.cgi?id=334339\nrdar://194288750\n\nReviewed by Yusuke Suzuki.\n\nAfter 328759@main, JSC's builtin names are saved process wide, which\ncovers most of the cost the process-wide AtomStringTable to Worker startup.\nHowever, in t",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-05T09:17:56.250601+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "18e16619f71e2f2681e6802d80f92a0977c3f56b",
+    "url": "https://github.com/WebKit/WebKit/commit/18e16619f71e2f2681e6802d80f92a0977c3f56b",
+    "message": "mya: Add --validateCommands and --batch CLI options for mya.\nhttps://bugs.webkit.org/show_bug.cgi?id=334467\nrdar://194333720\n\nReviewed by Yusuke Suzuki.\n\n--validateCommands allows us to RELEASE_ASSERT that we never add mya commands with name\ncollisions.\n\n--batch allows us to run mya to just to --val",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-05T09:18:34.410456+00:00",
+    "repo": "swiftlang/swift",
+    "sha": "832704acc861dc76997195e480034543a67b08d6",
+    "url": "https://github.com/swiftlang/swift/commit/832704acc861dc76997195e480034543a67b08d6",
+    "message": "Merge pull request #95097 from tshortli/once-nonescaping-mangling\n\nMangling: Record the execution semantics of every Swift function type",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-05T09:19:12.482416+00:00",
+    "repo": "swiftlang/swift",
+    "sha": "d998d9dec13eefa43c929d87bc0debd522249e94",
+    "url": "https://github.com/swiftlang/swift/commit/d998d9dec13eefa43c929d87bc0debd522249e94",
+    "message": "Mangling: Record the execution semantics of every Swift function type.\n\nPreviously, the mangler only recorded the execution semantics of an escaping\nclosure. Non-escaping closures and autoclosures of either kind can have\nexecution semantics too, and those function types need to mangle differently\nin",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-05T09:19:50.981691+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c28c9c3413726fdeda7c505740007ea6c7847b58",
+    "url": "https://github.com/WebKit/WebKit/commit/c28c9c3413726fdeda7c505740007ea6c7847b58",
+    "message": "[SaferCPP] Mark fastMalloc allocation functions NODELETE\nhttps://bugs.webkit.org/show_bug.cgi?id=333856\nrdar://194025264\n\nReviewed by Keith Miller and Chris Dumez.\n\nAllocating doesn't delete!\n\nThis avoids borrow checking overhead in cases like\nVector::reserveInitialCapacity() and copyToVector().\n\n* ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-05T09:20:29.028292+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "e9cce05f5f21694f3c7f2d384199abb595056150",
+    "url": "https://github.com/WebKit/WebKit/commit/e9cce05f5f21694f3c7f2d384199abb595056150",
+    "message": "Stop passing String, AtomString, URL and Vector<String> by value\nhttps://bugs.webkit.org/show_bug.cgi?id=333918\n\nReviewed by Anne van Kesteren.\n\nWebKit does not pass strings by value, but some functions, IPC handlers, constructors and handler\ntypes still did, which costs a copy whenever the caller h",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
