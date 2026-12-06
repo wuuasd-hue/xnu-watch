@@ -95357,5 +95357,105 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-06T16:38:54.143132+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "bf034f4bade6c7707cff7bfafad7be1e055b8b45",
+    "url": "https://github.com/WebKit/WebKit/commit/bf034f4bade6c7707cff7bfafad7be1e055b8b45",
+    "message": "[CMake] Cocoa framework bundles contain files that Xcode builds do not install\n<https://bugs.webkit.org/show_bug.cgi?id=334567>\n<rdar://194396043>\n\nReviewed by Zak Ridouh.\n\nCMake builds for Cocoa platforms install files and folders into\nJavaScriptCore.framework, WebCore.framework and WebKit.framewor",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-06T16:39:31.885106+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "5cbcb2243cdfc8cee48c1cce81d3dfaf79e5a452",
+    "url": "https://github.com/WebKit/WebKit/commit/5cbcb2243cdfc8cee48c1cce81d3dfaf79e5a452",
+    "message": "[JSC][Wasm] `wasm:js-string` `equals` should return 0 when only one argument is null\nhttps://bugs.webkit.org/show_bug.cgi?id=334533\n\nReviewed by Yusuke Suzuki.\n\nThe spec [1] allows each argument of `equals` to be a string or null, and then\nreturns the result of IsStrictlyEqual:\n\n    1. If first is n",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-06T16:40:09.795796+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "654359e8af528488168e9481478486e9ca3ebe68",
+    "url": "https://github.com/WebKit/WebKit/commit/654359e8af528488168e9481478486e9ca3ebe68",
+    "message": "[JSC] Reconcile CodeBlocks' weak references in parallel at the end of a GC where they touch only the CodeBlock\nhttps://bugs.webkit.org/show_bug.cgi?id=333356\nrdar://193765356\n\nReviewed by Dan Hecht.\n\nReconcile per-`CodeBlock` profile and LLInt metadata caches and check\nfor dead weak references in pa",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-06T16:40:48.141106+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "2d14d3addcc935ff5467422bb6102c826f4fdc90",
+    "url": "https://github.com/WebKit/WebKit/commit/2d14d3addcc935ff5467422bb6102c826f4fdc90",
+    "message": "Web Inspector: no execution context is reported for an iframe whose first load fails\nhttps://bugs.webkit.org/show_bug.cgi?id=334204\n\nReviewed by Devin Rousso.\n\nThe inspector makes sure that each frame has a main world execution context, even\nwhen its document has no scripts. PageRuntimeAgent::report",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-06T16:41:25.982273+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "7d8ba813b7e23af545f17fa153adae76b78c3444",
+    "url": "https://github.com/WebKit/WebKit/commit/7d8ba813b7e23af545f17fa153adae76b78c3444",
+    "message": "REGRESSION(328759@main): [Windows] CommonIdentifiers.cpp fails to build with \"too few arguments provided to function-like macro invocation\"\nhttps://bugs.webkit.org/show_bug.cgi?id=334350\n\nUnreviewed build fix.\n\n328759@main added atan2 to the common property names, so\nINITIALIZE_PROPERTY_NAME(atan2) ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
