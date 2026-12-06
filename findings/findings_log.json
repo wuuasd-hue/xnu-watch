@@ -95157,5 +95157,85 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-06T00:18:59.954229+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c8e53758f49d2e1afc4a28530275eba68f1c0649",
+    "url": "https://github.com/WebKit/WebKit/commit/c8e53758f49d2e1afc4a28530275eba68f1c0649",
+    "message": "[Image Redux] Apply an SVG image's fragment and link parameters when drawn outside of Style::Image\nhttps://bugs.webkit.org/show_bug.cgi?id=333987\n\nReviewed by Simon Fraser.\n\nTo ensure SVG images get the fragment identifiers and directives from the requesting URL, this change\nmakes constructing Image",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-06T00:19:37.671180+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "dca80e726f4f1c2a1c06f279c2be9678ebfb2e46",
+    "url": "https://github.com/WebKit/WebKit/commit/dca80e726f4f1c2a1c06f279c2be9678ebfb2e46",
+    "message": "Move rvalue-reference Vector arguments into const locals, to avoid needing to borrow()\nhttps://bugs.webkit.org/show_bug.cgi?id=333876\nrdar://194031929\n\nReviewed by Sam Weinig.\n\nWhen we can prove that a Vector is const, we can avoid the typing and runtime\noverhead of a borrow().\n\nFunctions keep their",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-06T00:20:15.841898+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "0affc3757dc55938d647e0ccdebbd7f85b29b70c",
+    "url": "https://github.com/WebKit/WebKit/commit/0affc3757dc55938d647e0ccdebbd7f85b29b70c",
+    "message": "[GLib] Ignore exceptions thrown while reading JSCException properties\nhttps://bugs.webkit.org/show_bug.cgi?id=334167\n\nReviewed by Carlos Garcia Campos.\n\nReading the properties of a JSCException can run JavaScript code that throws.\nIgnore those exceptions instead of passing them to the context except",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-06T00:20:53.493442+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "1f9a7886cc9c7c4cb2204e4d07171d333c3bc62d",
+    "url": "https://github.com/WebKit/WebKit/commit/1f9a7886cc9c7c4cb2204e4d07171d333c3bc62d",
+    "message": "[GLib] JSCClass should keep its parent class alive\nhttps://bugs.webkit.org/show_bug.cgi?id=334169\n\nReviewed by Carlos Garcia Campos.\n\nHold a reference to the parent class instead of a raw pointer, and clear\nthe prototype handle when the class is invalidated, since the class can\noutlive its context a",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
