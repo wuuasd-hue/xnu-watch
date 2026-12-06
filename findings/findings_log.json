@@ -95237,5 +95237,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-06T07:53:13.736031+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "40b04167bafe0e1bf88e04f9f994f05b3564f85f",
+    "url": "https://github.com/WebKit/WebKit/commit/40b04167bafe0e1bf88e04f9f994f05b3564f85f",
+    "message": "Replace ContentType with MIMEType\nhttps://bugs.webkit.org/show_bug.cgi?id=334016\nrdar://194103099\n\nReviewed by Jer Noble.\n\nContentType, which media engines use to decide whether they support a type,\nhad its own parser. It matched parameter names by substring and took whatever\nquoted string came next",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-06T07:53:51.394575+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "0e5ccd18135455fad8d98938d672feb1bebc8f87",
+    "url": "https://github.com/WebKit/WebKit/commit/0e5ccd18135455fad8d98938d672feb1bebc8f87",
+    "message": "[JSC] Visit each block once when B3/Air/DFG recomputes predecessors\nhttps://bugs.webkit.org/show_bug.cgi?id=334449\nrdar://194333088\n\nReviewed by Sosuke Suzuki.\n\n`B3::Procedure::resetReachability()` and `Air::Code::resetReachability()`\ncleared every predecessor list first, then rebuilt them with\n`upd",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-06T07:54:29.236447+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4a21bacb965ab49ee517d32369431f37c6106470",
+    "url": "https://github.com/WebKit/WebKit/commit/4a21bacb965ab49ee517d32369431f37c6106470",
+    "message": "[JSC] Lex punctuators that directly follow the previous token inline\nhttps://bugs.webkit.org/show_bug.cgi?id=334478\nrdar://194339937\n\nReviewed by Keith Miller.\n\nHandle single-character punctuators and non-numeric, non-spread `.` tokens\ninline via `Lexer::tryLexSingleCharacterToken()` before calling ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-06T07:55:06.830153+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "06f5b98242ebb610eefb921bd741625c4104e672",
+    "url": "https://github.com/WebKit/WebKit/commit/06f5b98242ebb610eefb921bd741625c4104e672",
+    "message": "[JSC] Access struct fields and array elements inline in IPInt\nhttps://bugs.webkit.org/show_bug.cgi?id=334477\nrdar://194338865\n\nReviewed by Sosuke Suzuki.\n\nLoad and store 32-bit and 64-bit struct fields and array elements directly\nin the IPInt `struct.get`, `struct.set`, `array.get` and `array.set`\nh",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-06T07:55:44.773429+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f71ec4a4abab0d7666b78b2c79858f166979122b",
+    "url": "https://github.com/WebKit/WebKit/commit/f71ec4a4abab0d7666b78b2c79858f166979122b",
+    "message": "Replace latin1() with makeLatin1CString()\nhttps://bugs.webkit.org/show_bug.cgi?id=334179\nrdar://194209621\n\nReviewed by Darin Adler.\n\nAs 328635@main did for ascii(), replace String's latin1() member with\nmakeLatin1CString(), which takes a StringView, like makeUTF8CString().\n\nIts callers only pass str",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-06T07:56:22.596931+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "286aa209764f2ce42f52415ba58ac191f0e4f56b",
+    "url": "https://github.com/WebKit/WebKit/commit/286aa209764f2ce42f52415ba58ac191f0e4f56b",
+    "message": "Web Inspector: a frame has no parent in the frontend until its first load commits\nhttps://bugs.webkit.org/show_bug.cgi?id=334085\n\nReviewed by Devin Rousso.\n\nThe backend told the frontend about a subframe only when a load\ncommitted in it. Before that, the frontend created the frame from the\nrequest f",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
