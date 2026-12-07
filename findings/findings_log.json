@@ -95577,5 +95577,85 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-07T03:59:06.662735+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4d22f1c2bc4028c4a688da0d6d298f004bb95ee4",
+    "url": "https://github.com/WebKit/WebKit/commit/4d22f1c2bc4028c4a688da0d6d298f004bb95ee4",
+    "message": "[JSC] Copy overlapping shared typed arrays from the original bytes\nhttps://bugs.webkit.org/show_bug.cgi?id=333763\n\nReviewed by Yusuke Suzuki.\n\nSetTypedArrayFromTypedArray clones the source when two shared\nbuffers have the same data block, then copies from that clone.\nset() compared the buffer object",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-07T03:59:45.458413+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "5acdd0b79cf3a74dfd52b731480309affb959ab6",
+    "url": "https://github.com/WebKit/WebKit/commit/5acdd0b79cf3a74dfd52b731480309affb959ab6",
+    "message": "[JSC] Destroy retained swapped-out strings on the marking helpers at the end of a GC\nhttps://bugs.webkit.org/show_bug.cgi?id=334620\nrdar://194430663\n\nReviewed by Keith Miller.\n\nDestroy the old string buffers that `JSString::swapToAtomString()` keeps\nalive in parallel on the marking helpers in the GC",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-07T04:00:24.193048+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "76b905f3e25830a0a7df5b942c806323a5986dfc",
+    "url": "https://github.com/WebKit/WebKit/commit/76b905f3e25830a0a7df5b942c806323a5986dfc",
+    "message": "[JSC] Optimize DFG FPR double boxing and unboxing\nhttps://bugs.webkit.org/show_bug.cgi?id=334313\nrdar://194276746\n\nReviewed by Yijia Huang.\n\nUse `JSValue::NumberTag` instead of `JSValue::DoubleEncodeOffset` when DFG or\nFTL boxes or unboxes doubles held in FPRs, fold NaN purification into\n`boxDoubleA",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-07T04:01:03.512629+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "ea3c63277252abb434ea6f8524fffa8f7fb9b1d6",
+    "url": "https://github.com/WebKit/WebKit/commit/ea3c63277252abb434ea6f8524fffa8f7fb9b1d6",
+    "message": "[JSC] Truncate double operands of Baseline bit operations before calling the slow path\nhttps://bugs.webkit.org/show_bug.cgi?id=334423\nrdar://194320991\n\nReviewed by Yijia Huang.\n\nConvert number operands of Baseline `bitand`, `bitor`, `bitxor` and `lshift`\nto int32 in their slow case and finish the op",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
