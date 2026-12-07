@@ -95657,5 +95657,85 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-07T14:35:36.952338+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "cf0131937f6c706804f45bed43345eecbacd9356",
+    "url": "https://github.com/WebKit/WebKit/commit/cf0131937f6c706804f45bed43345eecbacd9356",
+    "message": "Throw for an out-of-bounds typed array iterator\nhttps://bugs.webkit.org/show_bug.cgi?id=333305\n\nReviewed by Sosuke Suzuki.\n\n%TypedArray%.prototype.values, keys, and entries must run\nValidateTypedArray, which throws TypeError when the view is out of\nbounds. DFG inlined those calls after seeing only f",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-07T14:36:14.947091+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "41c6562d36040a5d2c91338f4cc4dd0ef45ff55b",
+    "url": "https://github.com/WebKit/WebKit/commit/41c6562d36040a5d2c91338f4cc4dd0ef45ff55b",
+    "message": "[JSC] `eval` and `arguments` should not be allowed as `for-in` / `for-of` targets in strict mode\nhttps://bugs.webkit.org/show_bug.cgi?id=334629\n\nReviewed by Yusuke Suzuki.\n\nIn strict mode, `eval` and `arguments` are not valid assignment targets[1], so\nusing one as the left-hand side of for-in, for-o",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-07T14:36:53.757481+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f317dd4375d146419e8fcbfb1651d1affc355c59",
+    "url": "https://github.com/WebKit/WebKit/commit/f317dd4375d146419e8fcbfb1651d1affc355c59",
+    "message": "WebCoreBuiltinNames should be a global singleton\nhttps://bugs.webkit.org/show_bug.cgi?id=334339\nrdar://194288750\n\nReviewed by Yusuke Suzuki.\n\nAfter 328759@main, JSC's builtin names are saved process wide, which\ncovers most of the cost the process-wide AtomStringTable to Worker startup.\nHowever, in t",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-07T14:37:32.524639+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "18e16619f71e2f2681e6802d80f92a0977c3f56b",
+    "url": "https://github.com/WebKit/WebKit/commit/18e16619f71e2f2681e6802d80f92a0977c3f56b",
+    "message": "mya: Add --validateCommands and --batch CLI options for mya.\nhttps://bugs.webkit.org/show_bug.cgi?id=334467\nrdar://194333720\n\nReviewed by Yusuke Suzuki.\n\n--validateCommands allows us to RELEASE_ASSERT that we never add mya commands with name\ncollisions.\n\n--batch allows us to run mya to just to --val",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
