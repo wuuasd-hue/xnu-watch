@@ -95837,5 +95837,85 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-08T14:58:22.136917+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "164759fd07756b598dd89f917bdb8fde481133d3",
+    "url": "https://github.com/WebKit/WebKit/commit/164759fd07756b598dd89f917bdb8fde481133d3",
+    "message": "[JSC] Avoid unnecessary `StringImpl` allocations in `String.prototype.trim` host functions\nhttps://bugs.webkit.org/show_bug.cgi?id=334837\n\nReviewed by Yusuke Suzuki.\n\nThe host functions for `String.prototype.{trim,trimStart,trimEnd}` called toWTFString(),\nwhich allocates a `StringImpl` when |this| i",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-08T14:59:00.208400+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "8322313860a8107e1e3afc19dbbe72da2a5b2c56",
+    "url": "https://github.com/WebKit/WebKit/commit/8322313860a8107e1e3afc19dbbe72da2a5b2c56",
+    "message": "Replace makeLossyASCIICString() with makeASCIICString()\nhttps://bugs.webkit.org/show_bug.cgi?id=334587\nrdar://194404086\n\nReviewed by Darin Adler.\n\nAs review of 328780@main pointed out, which of makeUTF8CString(),\nmakeLossyASCIICString(), and makeLatin1CString() a caller used looked\narbitrary, as man",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-08T14:59:41.048689+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c58570300db9e9a3e08b454ee69d314af7dc3762",
+    "url": "https://github.com/WebKit/WebKit/commit/c58570300db9e9a3e08b454ee69d314af7dc3762",
+    "message": "[CMake] Editing a file copied into a Cocoa framework leaves a stale copy or a broken code signature\n<https://bugs.webkit.org/show_bug.cgi?id=333346>\n<rdar://193763346>\n\nReviewed by Zak Ridouh and Mike Wyrzykowski.\n\niOS-family CMake builds copy framework resources such as\n`QuirkTable.json`, localized",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-08T15:00:19.678482+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4fb0d8f1a98973223afc530cdecb9e370b659157",
+    "url": "https://github.com/WebKit/WebKit/commit/4fb0d8f1a98973223afc530cdecb9e370b659157",
+    "message": "Re-poll queued DFG compiles less often from Baseline code\nhttps://bugs.webkit.org/show_bug.cgi?id=331136\nrdar://190970025\n\nReviewed by Dan Hecht.\n\nWhile a Baseline CodeBlock's DFG plan is queued or compiling, operationOptimize() finds it\nstill compiling each time the execution counter fires and call",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
