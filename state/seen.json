@@ -2,6 +2,6 @@
   "apple-oss-distributions/xnu": "f6217f891ac0bb64f3d375211650a4c1ff8ca1ea",
   "apple-oss-distributions/dyld": "fd8d0c4d52320ebf64db34f3cb280310d905c5ae",
   "apple-oss-distributions/Security": "db15acbe6a7f257a859ad9a3bb86097bfe0679d9",
-  "WebKit/WebKit": "2c1911a0c2f3e0727aca1b8a16e041bdab7de189",
-  "swiftlang/swift": "8ffd4c1f60bd84fae49b02e79aa2c53c4df08486"
+  "WebKit/WebKit": "9b0bd466a3feb632cbeee45a21d1a824b7936efd",
+  "swiftlang/swift": "7fda8e9e1710ec8c3948bb80e760241a85656944"
 }

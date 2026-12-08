@@ -95737,5 +95737,105 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-08T03:51:41.362512+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4473f79026ee6c70e3e0d6450ba85ad1738c689d",
+    "url": "https://github.com/WebKit/WebKit/commit/4473f79026ee6c70e3e0d6450ba85ad1738c689d",
+    "message": "Use OrderedHashSet instead of ListHashSet for CachedResourceLoader::m_preloads\nhttps://bugs.webkit.org/show_bug.cgi?id=334117\nrdar://194169548\n\nReviewed by Chris Dumez.\n\nStore CachedResourceLoader::m_preloads directly as OrderedHashSet<Ref<CachedResource>> instead of a\nstd::unique_ptr<ListHashSet<Re",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-08T03:52:19.835646+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "bb5b945cff878277acbc1dccc7e5b5f336f55aa9",
+    "url": "https://github.com/WebKit/WebKit/commit/bb5b945cff878277acbc1dccc7e5b5f336f55aa9",
+    "message": "[JSC] LLInt should not cache a put_by_id replace until it runs a second time\nhttps://bugs.webkit.org/show_bug.cgi?id=334623\nrdar://194432883\n\nReviewed by Tadeu Zagallo.\n\nDefer caching a `put_by_id` property replacement in LLInt until a second replace\nwhen no replacement watchpoint set exists yet, ma",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-08T03:52:57.708229+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "798394376e6992dc6b8339be5cf029051dd65299",
+    "url": "https://github.com/WebKit/WebKit/commit/798394376e6992dc6b8339be5cf029051dd65299",
+    "message": "[JSC] Write double arrays without the generic append() in FastStringifier\nhttps://bugs.webkit.org/show_bug.cgi?id=334681\nrdar://194469813\n\nReviewed by Sosuke Suzuki.\n\nFastStringifier writes int32 arrays in a dedicated loop, but a double array\nwent element by element through generic code. This patch ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-08T03:53:35.790697+00:00",
+    "repo": "swiftlang/swift",
+    "sha": "832704acc861dc76997195e480034543a67b08d6",
+    "url": "https://github.com/swiftlang/swift/commit/832704acc861dc76997195e480034543a67b08d6",
+    "message": "Merge pull request #95097 from tshortli/once-nonescaping-mangling\n\nMangling: Record the execution semantics of every Swift function type",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-08T03:54:13.435548+00:00",
+    "repo": "swiftlang/swift",
+    "sha": "d998d9dec13eefa43c929d87bc0debd522249e94",
+    "url": "https://github.com/swiftlang/swift/commit/d998d9dec13eefa43c929d87bc0debd522249e94",
+    "message": "Mangling: Record the execution semantics of every Swift function type.\n\nPreviously, the mangler only recorded the execution semantics of an escaping\nclosure. Non-escaping closures and autoclosures of either kind can have\nexecution semantics too, and those function types need to mangle differently\nin",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
