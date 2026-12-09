@@ -95917,5 +95917,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-09T01:06:07.534459+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "93ef90262a27f74a87bbe50bd157134735f6f4b9",
+    "url": "https://github.com/WebKit/WebKit/commit/93ef90262a27f74a87bbe50bd157134735f6f4b9",
+    "message": "[JSC] Syntax check a lone identifier or literal operand without the expression descent\nhttps://bugs.webkit.org/show_bug.cgi?id=334854\nrdar://194558072\n\nReviewed by Yijia Huang.\n\nReturn a lone identifier, literal, or `this` directly from\n`parseAssignmentExpression()` when syntax-checking and the next",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-09T01:06:45.813641+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "ab11d415d934b142df60ba48fec09b219d5221c2",
+    "url": "https://github.com/WebKit/WebKit/commit/ab11d415d934b142df60ba48fec09b219d5221c2",
+    "message": "[JSC] Let a worker VM give up its core while its own JIT compile is pending, and poll the worklist without its lock until a plan is ready\nhttps://bugs.webkit.org/show_bug.cgi?id=334796\nrdar://194532596\n\nReviewed by Yijia Huang.\n\nJIT and GC worklist is shared in the process. In an extreme scenario la",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-09T01:07:23.969650+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "17d8545874028b555f5b69d5fb0caffe6a606a88",
+    "url": "https://github.com/WebKit/WebKit/commit/17d8545874028b555f5b69d5fb0caffe6a606a88",
+    "message": "[JSC] Do not repatch the direct calls of optimized code the GC found dead\nhttps://bugs.webkit.org/show_bug.cgi?id=334858\nrdar://194559239\n\nReviewed by Tadeu Zagallo.\n\nSkip machine-code repatching when unlinking or upgrading `DirectCallLinkInfo`\nfor an unreachable caller `CodeBlock`. Unlike other `Ca",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-09T01:08:04.937459+00:00",
+    "repo": "swiftlang/swift",
+    "sha": "f051e8362b88d7550a82679d6d1501744431ea90",
+    "url": "https://github.com/swiftlang/swift/commit/f051e8362b88d7550a82679d6d1501744431ea90",
+    "message": "Merge pull request #95206 from mikeash/fix-null-superclass-nontransitive-complete\n\n[Runtime] Handle null superclass in getSuperclassForMaybeIncompleteMetadata.",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-09T01:08:43.501542+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d8aa37ced3ce7f81b059bab54337e143ad93f169",
+    "url": "https://github.com/WebKit/WebKit/commit/d8aa37ced3ce7f81b059bab54337e143ad93f169",
+    "message": "[JSC] `StoreBarrierClusteringPhase` should not analyze nodes which cannot change `futureGC`\nhttps://bugs.webkit.org/show_bug.cgi?id=334471\n\nReviewed by Yusuke Suzuki.\n\nStoreBarrierClusteringPhase walks each block backwards and calls doesGC and mayExit for every node to\nmaintain futureGC. Once future",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-09T01:09:24.141711+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4992004dcd9c4cf19f04d9a7e23571c042116512",
+    "url": "https://github.com/WebKit/WebKit/commit/4992004dcd9c4cf19f04d9a7e23571c042116512",
+    "message": "[JSC] Add LLInt fast paths for saving and restoring generator locals\nhttps://bugs.webkit.org/show_bug.cgi?id=333878\n\nReviewed by Yusuke Suzuki.\n\nop_save_generator_locals and op_restore_generator_locals always called a C++\nslow path in LLInt, which costs more than the copying when few locals are live",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
