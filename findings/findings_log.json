@@ -96037,5 +96037,85 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-09T12:59:18.836631+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d7b8cd74222f83bc0b792c82ef24836e1b4eae3c",
+    "url": "https://github.com/WebKit/WebKit/commit/d7b8cd74222f83bc0b792c82ef24836e1b4eae3c",
+    "message": "Unreviewed, reverting 329328@main (93a91ab5b72a)\nhttps://bugs.webkit.org/show_bug.cgi?id=335096\n\nbroke windows build\n\nReverted change:\n\n    [Swift] Move the conversions between WTF::String and Swift.String into WTF\n    https://bugs.webkit.org/show_bug.cgi?id=334884\n    329328@main (93a91ab5b72a)\n\nCa",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-09T12:59:56.604319+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "93a91ab5b72abc8f64043b8ba99a314ac3edeebd",
+    "url": "https://github.com/WebKit/WebKit/commit/93a91ab5b72abc8f64043b8ba99a314ac3edeebd",
+    "message": "[Swift] Move the conversions between WTF::String and Swift.String into WTF\nhttps://bugs.webkit.org/show_bug.cgi?id=334884\nrdar://194573712\n\nReviewed by Zak Ridouh, Abrar Rahman Protyasha, and Adrian Taylor.\n\nWebKit and TestWebKitAPI each have their own conversions between WTF.String and Swift.String",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-09T13:00:34.981757+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c8e53758f49d2e1afc4a28530275eba68f1c0649",
+    "url": "https://github.com/WebKit/WebKit/commit/c8e53758f49d2e1afc4a28530275eba68f1c0649",
+    "message": "[Image Redux] Apply an SVG image's fragment and link parameters when drawn outside of Style::Image\nhttps://bugs.webkit.org/show_bug.cgi?id=333987\n\nReviewed by Simon Fraser.\n\nTo ensure SVG images get the fragment identifiers and directives from the requesting URL, this change\nmakes constructing Image",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-09T13:01:12.847395+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "dca80e726f4f1c2a1c06f279c2be9678ebfb2e46",
+    "url": "https://github.com/WebKit/WebKit/commit/dca80e726f4f1c2a1c06f279c2be9678ebfb2e46",
+    "message": "Move rvalue-reference Vector arguments into const locals, to avoid needing to borrow()\nhttps://bugs.webkit.org/show_bug.cgi?id=333876\nrdar://194031929\n\nReviewed by Sam Weinig.\n\nWhen we can prove that a Vector is const, we can avoid the typing and runtime\noverhead of a borrow().\n\nFunctions keep their",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
