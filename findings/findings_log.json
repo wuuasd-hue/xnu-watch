@@ -96237,5 +96237,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-10T19:00:09.863735+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4a21bacb965ab49ee517d32369431f37c6106470",
+    "url": "https://github.com/WebKit/WebKit/commit/4a21bacb965ab49ee517d32369431f37c6106470",
+    "message": "[JSC] Lex punctuators that directly follow the previous token inline\nhttps://bugs.webkit.org/show_bug.cgi?id=334478\nrdar://194339937\n\nReviewed by Keith Miller.\n\nHandle single-character punctuators and non-numeric, non-spread `.` tokens\ninline via `Lexer::tryLexSingleCharacterToken()` before calling ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-10T19:00:48.689652+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "06f5b98242ebb610eefb921bd741625c4104e672",
+    "url": "https://github.com/WebKit/WebKit/commit/06f5b98242ebb610eefb921bd741625c4104e672",
+    "message": "[JSC] Access struct fields and array elements inline in IPInt\nhttps://bugs.webkit.org/show_bug.cgi?id=334477\nrdar://194338865\n\nReviewed by Sosuke Suzuki.\n\nLoad and store 32-bit and 64-bit struct fields and array elements directly\nin the IPInt `struct.get`, `struct.set`, `array.get` and `array.set`\nh",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
