@@ -96117,5 +96117,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-10T03:54:06.936707+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "88ffd3623b4e50f529d37865cfe0807613575d1a",
+    "url": "https://github.com/WebKit/WebKit/commit/88ffd3623b4e50f529d37865cfe0807613575d1a",
+    "message": "[JSC] Skip deferred watchpoint firing when converting copy-on-write arrays whose structure has nothing to fire\nhttps://bugs.webkit.org/show_bug.cgi?id=335016\nrdar://194653589\n\nReviewed by Keith Miller.\n\nSkip `DeferredStructureTransitionWatchpointFire` in `convertFromCopyOnWrite()`\nwhen the old struc",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-10T03:54:44.447059+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b8d0fc0f0976381a4251b8fcb3eeede0201bc0fa",
+    "url": "https://github.com/WebKit/WebKit/commit/b8d0fc0f0976381a4251b8fcb3eeede0201bc0fa",
+    "message": "[JSC] `Interpreter::executeCall` should not ref and deref `JITCode`\nhttps://bugs.webkit.org/show_bug.cgi?id=335043\n\nReviewed by Yusuke Suzuki.\n\nInterpreter::executeCallImpl held the callee's JITCode in a RefPtr during the call. JITCode\nis ThreadSafeRefCounted, so each call to a JS function through i",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-10T03:55:22.115545+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c920252d7ed976b03e18c681356f0e79d1b03081",
+    "url": "https://github.com/WebKit/WebKit/commit/c920252d7ed976b03e18c681356f0e79d1b03081",
+    "message": "[JSC] Use tail-call interpreter for wasm function parser\nhttps://bugs.webkit.org/show_bug.cgi?id=334860\nrdar://194560118\n\nReviewed by Keith Miller.\n\nWe are rapidly moving towards wasm lazy-parsing (this is WIP!). And in this\nworld, wasm parsing performance becomes critical as we parse them on-demand",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-10T03:55:59.462266+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f001f8972e809eb117c835cec5de2eecdeff44e1",
+    "url": "https://github.com/WebKit/WebKit/commit/f001f8972e809eb117c835cec5de2eecdeff44e1",
+    "message": "Stop using dyld_image_header_containing_address and _dyld_get_image_uuid\nhttps://bugs.webkit.org/show_bug.cgi?id=335023\n\nReviewed by Yijia Huang.\n\ncomputeJSCBytecodeCacheVersion() and LibraryPathDiagnostics use dyld SPI to\nfind the Mach-O header of an image and read its UUID. The same can be done wi",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-10T03:56:37.295436+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "40b04167bafe0e1bf88e04f9f994f05b3564f85f",
+    "url": "https://github.com/WebKit/WebKit/commit/40b04167bafe0e1bf88e04f9f994f05b3564f85f",
+    "message": "Replace ContentType with MIMEType\nhttps://bugs.webkit.org/show_bug.cgi?id=334016\nrdar://194103099\n\nReviewed by Jer Noble.\n\nContentType, which media engines use to decide whether they support a type,\nhad its own parser. It matched parameter names by substring and took whatever\nquoted string came next",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-10T03:57:15.788585+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "0e5ccd18135455fad8d98938d672feb1bebc8f87",
+    "url": "https://github.com/WebKit/WebKit/commit/0e5ccd18135455fad8d98938d672feb1bebc8f87",
+    "message": "[JSC] Visit each block once when B3/Air/DFG recomputes predecessors\nhttps://bugs.webkit.org/show_bug.cgi?id=334449\nrdar://194333088\n\nReviewed by Sosuke Suzuki.\n\n`B3::Procedure::resetReachability()` and `Air::Code::resetReachability()`\ncleared every predecessor list first, then rebuilt them with\n`upd",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
