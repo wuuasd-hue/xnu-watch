@@ -96277,5 +96277,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-11T09:34:25.656866+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "1f6e5c542b827bd10e24cfa913dbdee5ebba75d2",
+    "url": "https://github.com/WebKit/WebKit/commit/1f6e5c542b827bd10e24cfa913dbdee5ebba75d2",
+    "message": "[JSC] Compound assignment to a property should not clobber its base before the put\nhttps://bugs.webkit.org/show_bug.cgi?id=335499\n\nReviewed by Yusuke Suzuki.\n\nIn the following code, JSC stored to a property of the number 2 instead of\nthe object, so keep.k stayed 1. In strict mode it threw a TypeErro",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-11T09:35:03.416396+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "951b8511457f48e1b4d6c106abeed3b398930c42",
+    "url": "https://github.com/WebKit/WebKit/commit/951b8511457f48e1b4d6c106abeed3b398930c42",
+    "message": "Credentialless contexts should require CORP for local network responses\nhttps://bugs.webkit.org/show_bug.cgi?id=335070\nrdar://194669029\n\nReviewed by Youenn Fablet.\n\nOmitting credentials doesn't protect a resource that relies on its network\nposition, such as a router's admin page. Until Local Network",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-11T09:35:41.156922+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "e1465b6ddd13eb95f18b5e0f7f1027470067d008",
+    "url": "https://github.com/WebKit/WebKit/commit/e1465b6ddd13eb95f18b5e0f7f1027470067d008",
+    "message": "[Site Isolation] Reload from origin uses cached subresources in cross-site iframes\nhttps://bugs.webkit.org/show_bug.cgi?id=335438\nrdar://194225864\n\nReviewed by Ryosuke Niwa.\n\nPass it over IPC through LoadParameters, and use it instead of assuming that the parent frame is a LocalFrame.\n\nTests: Tools/",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-11T09:36:18.748036+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "72a51e047d3c0055d92d6c295e7f696497b83240",
+    "url": "https://github.com/WebKit/WebKit/commit/72a51e047d3c0055d92d6c295e7f696497b83240",
+    "message": "[JSC] Simplify property access JIT code\nhttps://bugs.webkit.org/show_bug.cgi?id=335311\nrdar://194769752\n\nReviewed by Yijia Huang.\n\nInstead of storing the raw PropertyOffset and use it, let's store encoded-offset\ninstead. This is encoded so that property access with it in JIT code gets more\nsimplifie",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-11T09:36:56.868772+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "bf034f4bade6c7707cff7bfafad7be1e055b8b45",
+    "url": "https://github.com/WebKit/WebKit/commit/bf034f4bade6c7707cff7bfafad7be1e055b8b45",
+    "message": "[CMake] Cocoa framework bundles contain files that Xcode builds do not install\n<https://bugs.webkit.org/show_bug.cgi?id=334567>\n<rdar://194396043>\n\nReviewed by Zak Ridouh.\n\nCMake builds for Cocoa platforms install files and folders into\nJavaScriptCore.framework, WebCore.framework and WebKit.framewor",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-11T09:37:34.568283+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "5cbcb2243cdfc8cee48c1cce81d3dfaf79e5a452",
+    "url": "https://github.com/WebKit/WebKit/commit/5cbcb2243cdfc8cee48c1cce81d3dfaf79e5a452",
+    "message": "[JSC][Wasm] `wasm:js-string` `equals` should return 0 when only one argument is null\nhttps://bugs.webkit.org/show_bug.cgi?id=334533\n\nReviewed by Yusuke Suzuki.\n\nThe spec [1] allows each argument of `equals` to be a string or null, and then\nreturns the result of IsStrictlyEqual:\n\n    1. If first is n",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
