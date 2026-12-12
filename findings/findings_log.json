@@ -96457,5 +96457,65 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-12T17:28:14.785933+00:00",
+    "repo": "swiftlang/swift",
+    "sha": "abafd88baef275cfabee674b2839f63b719332c0",
+    "url": "https://github.com/swiftlang/swift/commit/abafd88baef275cfabee674b2839f63b719332c0",
+    "message": "Merge pull request #95346 from ktoso/wip-fix-demangler-recursion-depth\n\n[Demangling] Introduce depth limit for demangling/remangling",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-12T17:28:53.509119+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f208a36082e5a3c17036d0d820007435d6beebb5",
+    "url": "https://github.com/WebKit/WebKit/commit/f208a36082e5a3c17036d0d820007435d6beebb5",
+    "message": "[JSC] IPIntPlan should free each function's metadata generator once its callee exists\nhttps://bugs.webkit.org/show_bug.cgi?id=334564\nrdar://194393229\n\nReviewed by Keith Miller.\n\nFree each `FunctionIPIntMetadataGenerator` as soon as its `IPIntCallee` is\ncreated. The callee keeps its own copy of what ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-12T17:29:31.768010+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "124742fbb93180433083eff0b72ac3390b398eb8",
+    "url": "https://github.com/WebKit/WebKit/commit/124742fbb93180433083eff0b72ac3390b398eb8",
+    "message": "[JSC] Run a Wasm module in the interpreter when its entry gates cannot be allocated\nhttps://bugs.webkit.org/show_bug.cgi?id=334554\nrdar://194387472\n\nReviewed by Keith Miller.\n\nWhen Wasm gate allocation fails, fallback to IPInt to ensure wasm is still\nexecutable, instead of failing instantiation with",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
