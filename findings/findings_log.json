@@ -96397,5 +96397,65 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-12T02:56:16.885244+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "ba0b912a9404b9a0fa2aa1a308853346c729bdc1",
+    "url": "https://github.com/WebKit/WebKit/commit/ba0b912a9404b9a0fa2aa1a308853346c729bdc1",
+    "message": "[Site Isolation] Frames nested in a cross-site iframe can show a beforeunload confirmation panel\nhttps://bugs.webkit.org/show_bug.cgi?id=334271\nrdar://194255387\n\nReviewed by Ryosuke Niwa.\n\nFrameLoader::dispatchBeforeUnloadEvent() only shows the beforeunload confirmation panel for a subframe\nwhose or",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-12T02:56:55.535697+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "654359e8af528488168e9481478486e9ca3ebe68",
+    "url": "https://github.com/WebKit/WebKit/commit/654359e8af528488168e9481478486e9ca3ebe68",
+    "message": "[JSC] Reconcile CodeBlocks' weak references in parallel at the end of a GC where they touch only the CodeBlock\nhttps://bugs.webkit.org/show_bug.cgi?id=333356\nrdar://193765356\n\nReviewed by Dan Hecht.\n\nReconcile per-`CodeBlock` profile and LLInt metadata caches and check\nfor dead weak references in pa",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-12T02:57:33.592959+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "bab43206936282791faf05a0687d29b6c27d1965",
+    "url": "https://github.com/WebKit/WebKit/commit/bab43206936282791faf05a0687d29b6c27d1965",
+    "message": "[JSC] Prefetch upcoming microtask cells in promise jobs\nhttps://bugs.webkit.org/show_bug.cgi?id=334610\nrdar://194424285\n\nReviewed by Yijia Huang.\n\nPrefetch the first two argument cells of the microtask sixteen entries ahead\nfrom the promise reaction, resolve-without-handler, and fast thenable jobs.\n",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
