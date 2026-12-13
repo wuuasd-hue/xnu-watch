@@ -96637,5 +96637,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-13T22:31:08.711712+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "5acdd0b79cf3a74dfd52b731480309affb959ab6",
+    "url": "https://github.com/WebKit/WebKit/commit/5acdd0b79cf3a74dfd52b731480309affb959ab6",
+    "message": "[JSC] Destroy retained swapped-out strings on the marking helpers at the end of a GC\nhttps://bugs.webkit.org/show_bug.cgi?id=334620\nrdar://194430663\n\nReviewed by Keith Miller.\n\nDestroy the old string buffers that `JSString::swapToAtomString()` keeps\nalive in parallel on the marking helpers in the GC",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-13T22:31:46.879958+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "cf0131937f6c706804f45bed43345eecbacd9356",
+    "url": "https://github.com/WebKit/WebKit/commit/cf0131937f6c706804f45bed43345eecbacd9356",
+    "message": "Throw for an out-of-bounds typed array iterator\nhttps://bugs.webkit.org/show_bug.cgi?id=333305\n\nReviewed by Sosuke Suzuki.\n\n%TypedArray%.prototype.values, keys, and entries must run\nValidateTypedArray, which throws TypeError when the view is out of\nbounds. DFG inlined those calls after seeing only f",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
