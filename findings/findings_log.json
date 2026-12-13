@@ -96517,5 +96517,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-13T06:58:58.358210+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "5cfe7f7be963eba1e9d567ddf9a27c41b480daae",
+    "url": "https://github.com/WebKit/WebKit/commit/5cfe7f7be963eba1e9d567ddf9a27c41b480daae",
+    "message": "Let printf-style logging macros take strings\nhttps://bugs.webkit.org/show_bug.cgi?id=335146\nrdar://194695008\n\nReviewed by Darin Adler.\n\nSince 327844@main replaced utf8(), logging a String has meant wrapping it in\nmakeUTF8CString(). The printf-style macros, such as LOG(), RELEASE_LOG(),\nSAFE_PRINTF()",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-13T06:59:36.358839+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "0696be630083dd5fb2d3af338ea4bb12eff38078",
+    "url": "https://github.com/WebKit/WebKit/commit/0696be630083dd5fb2d3af338ea4bb12eff38078",
+    "message": "Unreviewed, address unexpected safer cpp regressions reported by post commit bots\nhttps://bugs.webkit.org/show_bug.cgi?id=335801\n\n* Source/WTF/wtf/text/SymbolImpl.cpp:\n(WTF::SymbolImpl::SymbolImpl):\n(WTF::m_flags): Deleted.\n* Source/WebCore/accessibility/mac/AccessibilityObjectMac.mm:\n(WebCore::Acce",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-13T07:00:14.319312+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "0736c6509a6ac2b3a0b2d883f567dbe8d3a432de",
+    "url": "https://github.com/WebKit/WebKit/commit/0736c6509a6ac2b3a0b2d883f567dbe8d3a432de",
+    "message": "[JSC] Constant fold `toLowerCase` and `toUpperCase` of ASCII strings in DFG strength reduction\nhttps://bugs.webkit.org/show_bug.cgi?id=332710\n\nReviewed by Yusuke Suzuki.\n\nDFG folds ToLowerCase and ToUpperCase only when the constant string is already\nin that case. This patch folds them for any ASCII ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-13T07:00:52.318717+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d418df55419e6a3786a43914bed24996632b0a1f",
+    "url": "https://github.com/WebKit/WebKit/commit/d418df55419e6a3786a43914bed24996632b0a1f",
+    "message": "[JSC] Optimize copying from Int32 and Double arrays to TypedArrays\nhttps://bugs.webkit.org/show_bug.cgi?id=335559\n\nReviewed by Yusuke Suzuki.\n\nWhen a TypedArray is filled from a JSArray with Int32Shape or DoubleShape, the copy loops reload the\nbutterfly and the vector for each element. This prevents",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-13T07:01:30.564877+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4b339d62b49726e45644ebb230a03f4cf00dfd50",
+    "url": "https://github.com/WebKit/WebKit/commit/4b339d62b49726e45644ebb230a03f4cf00dfd50",
+    "message": "[JSC] Rotate by an immediate when an ARM64 rotate-left amount is constant\nhttps://bugs.webkit.org/show_bug.cgi?id=334563\nrdar://194392571\n\nReviewed by Keith Miller.\n\nARM64 has no rotate-left, so `lowerMacrosAfterOptimizations()` rewrites\n`RotL(x, n)` into `RotR(x, Neg(n))`. This phase runs after the",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-13T07:02:08.671505+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4d22f1c2bc4028c4a688da0d6d298f004bb95ee4",
+    "url": "https://github.com/WebKit/WebKit/commit/4d22f1c2bc4028c4a688da0d6d298f004bb95ee4",
+    "message": "[JSC] Copy overlapping shared typed arrays from the original bytes\nhttps://bugs.webkit.org/show_bug.cgi?id=333763\n\nReviewed by Yusuke Suzuki.\n\nSetTypedArrayFromTypedArray clones the source when two shared\nbuffers have the same data block, then copies from that clone.\nset() compared the buffer object",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
