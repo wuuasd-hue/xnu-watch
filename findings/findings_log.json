@@ -96677,5 +96677,85 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-14T10:18:22.589646+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "1f66fe7bc63c3bff0ffbe1f085038e36f2cfb27e",
+    "url": "https://github.com/WebKit/WebKit/commit/1f66fe7bc63c3bff0ffbe1f085038e36f2cfb27e",
+    "message": "Let printf-style logging macros take URLs\nhttps://bugs.webkit.org/show_bug.cgi?id=335897\nrdar://195005460\n\nReviewed by Darin Adler.\n\n330063@main let these macros take strings. Add a printfStorage() overload for\nURL as well, so that a URL can be logged without calling string(). That makes\nURL::print(",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-14T10:19:00.353653+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "ce8f317d9f04e83254f00bee9821ac1a8d53f749",
+    "url": "https://github.com/WebKit/WebKit/commit/ce8f317d9f04e83254f00bee9821ac1a8d53f749",
+    "message": "[JSC] Allocate the function name scope of a named async or generator function expression only when its body uses the name\nhttps://bugs.webkit.org/show_bug.cgi?id=335807\nrdar://194966929\n\nReviewed by Sosuke Suzuki.\n\nKeep the callee of a named async, generator, or async generator function\nexpression i",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-14T10:19:38.211679+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "41c6562d36040a5d2c91338f4cc4dd0ef45ff55b",
+    "url": "https://github.com/WebKit/WebKit/commit/41c6562d36040a5d2c91338f4cc4dd0ef45ff55b",
+    "message": "[JSC] `eval` and `arguments` should not be allowed as `for-in` / `for-of` targets in strict mode\nhttps://bugs.webkit.org/show_bug.cgi?id=334629\n\nReviewed by Yusuke Suzuki.\n\nIn strict mode, `eval` and `arguments` are not valid assignment targets[1], so\nusing one as the left-hand side of for-in, for-o",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-14T10:20:15.966738+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4473f79026ee6c70e3e0d6450ba85ad1738c689d",
+    "url": "https://github.com/WebKit/WebKit/commit/4473f79026ee6c70e3e0d6450ba85ad1738c689d",
+    "message": "Use OrderedHashSet instead of ListHashSet for CachedResourceLoader::m_preloads\nhttps://bugs.webkit.org/show_bug.cgi?id=334117\nrdar://194169548\n\nReviewed by Chris Dumez.\n\nStore CachedResourceLoader::m_preloads directly as OrderedHashSet<Ref<CachedResource>> instead of a\nstd::unique_ptr<ListHashSet<Re",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
