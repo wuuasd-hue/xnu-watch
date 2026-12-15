@@ -96757,5 +96757,105 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-15T07:48:21.555728+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "3571aa416e09ccff06ecbb071284a5e612dbdea6",
+    "url": "https://github.com/WebKit/WebKit/commit/3571aa416e09ccff06ecbb071284a5e612dbdea6",
+    "message": "[RefPtr<StringImpl>] Convert the WTF URL constructors and query-parameter functions to RefPtr<StringImpl>\nhttps://bugs.webkit.org/show_bug.cgi?id=335979\n<rdar://problem/195063656>\n\nReviewed by Anne van Kesteren.\n\nFinish converting WTF::URL to RefPtr<StringImpl>. The constructors take RefPtr<StringIm",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-15T07:49:00.388314+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "bb50d535e26caae3484ffc9b4b290bd69c38ff82",
+    "url": "https://github.com/WebKit/WebKit/commit/bb50d535e26caae3484ffc9b4b290bd69c38ff82",
+    "message": "Reclassify Security framework SPI in the legacy SPI allowlists\nhttps://bugs.webkit.org/show_bug.cgi?id=335513\n\nReviewed by Rupin Mittal.\n\nMove the Security framework entries from the AllowedSPI-legacy.toml files to\nAllowedSPI.toml.\n\n[[not-web-essential]]: implementation details that a third-party br",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-15T07:49:39.303901+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "bf36853df79a9fe62fc91436558619ec8909103c",
+    "url": "https://github.com/WebKit/WebKit/commit/bf36853df79a9fe62fc91436558619ec8909103c",
+    "message": "Reclassify Foundation and CoreFoundation SPI\nhttps://bugs.webkit.org/show_bug.cgi?id=335558\n\nReviewed by Tim Horton.\n\nMove the remaining legacy Foundation and CoreFoundation SPI entries out of\nAllowedSPI-legacy.toml:\n\n- -[NSAttributedString _htmlDocumentFragmentString:documentAttributes:subresources",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-15T07:50:18.613198+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "bb5b945cff878277acbc1dccc7e5b5f336f55aa9",
+    "url": "https://github.com/WebKit/WebKit/commit/bb5b945cff878277acbc1dccc7e5b5f336f55aa9",
+    "message": "[JSC] LLInt should not cache a put_by_id replace until it runs a second time\nhttps://bugs.webkit.org/show_bug.cgi?id=334623\nrdar://194432883\n\nReviewed by Tadeu Zagallo.\n\nDefer caching a `put_by_id` property replacement in LLInt until a second replace\nwhen no replacement watchpoint set exists yet, ma",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-15T07:50:57.609330+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "798394376e6992dc6b8339be5cf029051dd65299",
+    "url": "https://github.com/WebKit/WebKit/commit/798394376e6992dc6b8339be5cf029051dd65299",
+    "message": "[JSC] Write double arrays without the generic append() in FastStringifier\nhttps://bugs.webkit.org/show_bug.cgi?id=334681\nrdar://194469813\n\nReviewed by Sosuke Suzuki.\n\nFastStringifier writes int32 arrays in a dedicated loop, but a double array\nwent element by element through generic code. This patch ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
