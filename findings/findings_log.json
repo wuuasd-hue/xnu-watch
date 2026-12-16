@@ -97097,5 +97097,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-16T22:25:46.466789+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b91ba3526172b39423f282712e1ad3d9d1e82885",
+    "url": "https://github.com/WebKit/WebKit/commit/b91ba3526172b39423f282712e1ad3d9d1e82885",
+    "message": "[JSC] Reject bytecode streams too large for BytecodeIndex to address\nhttps://bugs.webkit.org/show_bug.cgi?id=327593\nrdar://185351609\n\nReviewed by Yusuke Suzuki.\n\nBytecodeIndex combines a 30-bit bytecode offset and a 2-bit checkpoint (a step within the\ninstruction) into a single uint32_t value. The t",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-16T22:26:24.763183+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "0d8dcb1fbb33a8587998456d25fd96244f50b9c9",
+    "url": "https://github.com/WebKit/WebKit/commit/0d8dcb1fbb33a8587998456d25fd96244f50b9c9",
+    "message": "REGRESSION(323356@main): Custom cursors use the wrong scale for images with EXIF resolution metadata\nhttps://bugs.webkit.org/show_bug.cgi?id=336166\nrdar://190881950\n\nReviewed by Tim Horton.\n\nThis takes a belt and suspenders approach to the problem. The underlying problem here was that Style::CachedI",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-16T22:27:02.251156+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b0a8da0187d2a623c83317e120bf03d5d408444b",
+    "url": "https://github.com/WebKit/WebKit/commit/b0a8da0187d2a623c83317e120bf03d5d408444b",
+    "message": "ResourceMonitor reporting network usage to parent frame should work with site isolation\nhttps://bugs.webkit.org/show_bug.cgi?id=336337\nrdar://194245685\n\nReviewed by Zak Ridouh and Ryosuke Niwa.\n\nIf the parent frame is in another process, use IPC to inform that process of the network use.\n\nTest: http",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-16T22:27:41.852556+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d9f998ad81acdf9249108deeb6f284ee1d17fd4e",
+    "url": "https://github.com/WebKit/WebKit/commit/d9f998ad81acdf9249108deeb6f284ee1d17fd4e",
+    "message": "[JSC] Add Options::Preset for shipping configurations\nhttps://bugs.webkit.org/show_bug.cgi?id=334419\nrdar://194320146\n\nReviewed by Vassili Bykov.\n\nThe WebContent process ships with three JSC configurations: default,\nEnhanced Security, and Lockdown Mode. Their option bundles lived in\nWebKit's setJSCO",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-16T22:28:19.756028+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "17d8545874028b555f5b69d5fb0caffe6a606a88",
+    "url": "https://github.com/WebKit/WebKit/commit/17d8545874028b555f5b69d5fb0caffe6a606a88",
+    "message": "[JSC] Do not repatch the direct calls of optimized code the GC found dead\nhttps://bugs.webkit.org/show_bug.cgi?id=334858\nrdar://194559239\n\nReviewed by Tadeu Zagallo.\n\nSkip machine-code repatching when unlinking or upgrading `DirectCallLinkInfo`\nfor an unreachable caller `CodeBlock`. Unlike other `Ca",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-16T22:28:57.363450+00:00",
+    "repo": "swiftlang/swift",
+    "sha": "f051e8362b88d7550a82679d6d1501744431ea90",
+    "url": "https://github.com/swiftlang/swift/commit/f051e8362b88d7550a82679d6d1501744431ea90",
+    "message": "Merge pull request #95206 from mikeash/fix-null-superclass-nontransitive-complete\n\n[Runtime] Handle null superclass in getSuperclassForMaybeIncompleteMetadata.",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
