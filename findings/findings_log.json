@@ -96857,5 +96857,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-16T03:16:12.749111+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "08838f1e765fa7290a09a2f6061a814dcfc195cf",
+    "url": "https://github.com/WebKit/WebKit/commit/08838f1e765fa7290a09a2f6061a814dcfc195cf",
+    "message": "[JSC] Keep a FinalizationRegistry token's single registration inline\nhttps://bugs.webkit.org/show_bug.cgi?id=336260\nrdar://195225375\n\nReviewed by Keith Miller.\n\nGive the per-token live and dead registration vectors in `JSFinalizationRegistry`\nan inline capacity of one. Most unregister tokens guard a",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-16T03:16:50.761468+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "fc452bfd5c9428a1d3528a144c6780ccd9451dd5",
+    "url": "https://github.com/WebKit/WebKit/commit/fc452bfd5c9428a1d3528a144c6780ccd9451dd5",
+    "message": "Make String::isolatedCopy() share the string instead of copying it\nhttps://bugs.webkit.org/show_bug.cgi?id=336197\n\nReviewed by Geoffrey Garen and Keith Miller.\n\nSince 328951@main, strings can be shared across threads, so there is no longer any\nneed for isolatedCopy() to copy the characters. String::",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-16T03:17:28.584095+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "97575c81bb4d9555defb0a41774e5069a9aaab4b",
+    "url": "https://github.com/WebKit/WebKit/commit/97575c81bb4d9555defb0a41774e5069a9aaab4b",
+    "message": "[Site Isolation] Web Inspector: Support Inspector.inspect on frame targets\nhttps://bugs.webkit.org/show_bug.cgi?id=328721\nrdar://190871159\n\nReviewed by Sihui Liu.\n\nUnder Site Isolation, the Console evaluates every frame through its own frame target, so RemoteObject.create()\nmints object IDs in that ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-16T03:18:06.289995+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "8e31c71b75402f1cc0ca56090040784389b11780",
+    "url": "https://github.com/WebKit/WebKit/commit/8e31c71b75402f1cc0ca56090040784389b11780",
+    "message": "[JSC] Cache recent call site lookups of optimized wasm callees\nhttps://bugs.webkit.org/show_bug.cgi?id=336259\nrdar://195225348\n\nReviewed by Justin Michaud.\n\nCache up to four recent call site index lookups on each `OptimizingJITCallee`.\nStack traces and exception unwinding repeatedly resolve the same",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-16T03:18:44.544715+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "164759fd07756b598dd89f917bdb8fde481133d3",
+    "url": "https://github.com/WebKit/WebKit/commit/164759fd07756b598dd89f917bdb8fde481133d3",
+    "message": "[JSC] Avoid unnecessary `StringImpl` allocations in `String.prototype.trim` host functions\nhttps://bugs.webkit.org/show_bug.cgi?id=334837\n\nReviewed by Yusuke Suzuki.\n\nThe host functions for `String.prototype.{trim,trimStart,trimEnd}` called toWTFString(),\nwhich allocates a `StringImpl` when |this| i",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-16T03:19:22.482815+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "8322313860a8107e1e3afc19dbbe72da2a5b2c56",
+    "url": "https://github.com/WebKit/WebKit/commit/8322313860a8107e1e3afc19dbbe72da2a5b2c56",
+    "message": "Replace makeLossyASCIICString() with makeASCIICString()\nhttps://bugs.webkit.org/show_bug.cgi?id=334587\nrdar://194404086\n\nReviewed by Darin Adler.\n\nAs review of 328780@main pointed out, which of makeUTF8CString(),\nmakeLossyASCIICString(), and makeLatin1CString() a caller used looked\narbitrary, as man",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
