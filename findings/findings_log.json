@@ -96977,5 +96977,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-16T14:39:37.401245+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "db10597e6d961473eada77d2e2af8509b238a90a",
+    "url": "https://github.com/WebKit/WebKit/commit/db10597e6d961473eada77d2e2af8509b238a90a",
+    "message": "[JSC] Sweep dead ArrayBuffers on the marking helpers at the end of a GC\nhttps://bugs.webkit.org/show_bug.cgi?id=335874\nrdar://194998259\n\nReviewed by Shu-yu Guo and Dan Hecht.\n\nSweep `GCIncomingRefCountedSet<ArrayBuffer>` in parallel on the waiting marking\nhelpers during the GC End phase instead of s",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-16T14:40:15.231346+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f698c9469dc36a7f7f94bb99878bad6cf348db2f",
+    "url": "https://github.com/WebKit/WebKit/commit/f698c9469dc36a7f7f94bb99878bad6cf348db2f",
+    "message": "[JSC] Patch a direct call site under one JIT permission switch and one cache flush\nhttps://bugs.webkit.org/show_bug.cgi?id=335767\nrdar://194944125\n\nReviewed by Vassili Bykov.\n\nPatch all instructions of an ARM64 direct call site within one fast-permission\nwindow and one instruction cache flush. Insta",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-16T14:40:53.012985+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "31b5a1634329165a101be6a28dddc9ed919853a0",
+    "url": "https://github.com/WebKit/WebKit/commit/31b5a1634329165a101be6a28dddc9ed919853a0",
+    "message": "Lazy-loaded <img> should not load or fire events when an eager load of the same URL happens elsewhere\nrdar://195126398\n\nReviewed by Ryosuke Niwa.\n\nWhen script sets `img.src` before `img.loading = \"lazy\"` on a disconnected\nimage, we start an eager load immediately because the element is not yet in\nth",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-16T14:41:30.863431+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "9b3227efef42719cd93266aa07d9a9504d72fbc9",
+    "url": "https://github.com/WebKit/WebKit/commit/9b3227efef42719cd93266aa07d9a9504d72fbc9",
+    "message": "[JSC] Implement `Promise.allKeyed` and `Promise.allSettledKeyed`\nhttps://bugs.webkit.org/show_bug.cgi?id=334638\n\nReviewed by Keith Miller.\n\nThis patch implements the Await Dictionary proposal [1], which is at Stage 3, behind\nthe useAwaitDictionary flag. The flag is off by default.\n\n    const { shape",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-16T14:42:09.252250+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "93ef90262a27f74a87bbe50bd157134735f6f4b9",
+    "url": "https://github.com/WebKit/WebKit/commit/93ef90262a27f74a87bbe50bd157134735f6f4b9",
+    "message": "[JSC] Syntax check a lone identifier or literal operand without the expression descent\nhttps://bugs.webkit.org/show_bug.cgi?id=334854\nrdar://194558072\n\nReviewed by Yijia Huang.\n\nReturn a lone identifier, literal, or `this` directly from\n`parseAssignmentExpression()` when syntax-checking and the next",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-16T14:42:47.150667+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "ab11d415d934b142df60ba48fec09b219d5221c2",
+    "url": "https://github.com/WebKit/WebKit/commit/ab11d415d934b142df60ba48fec09b219d5221c2",
+    "message": "[JSC] Let a worker VM give up its core while its own JIT compile is pending, and poll the worklist without its lock until a plan is ready\nhttps://bugs.webkit.org/show_bug.cgi?id=334796\nrdar://194532596\n\nReviewed by Yijia Huang.\n\nJIT and GC worklist is shared in the process. In an extreme scenario la",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
