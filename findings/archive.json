@@ -24955,9 +24955,10 @@
     "url": "https://github.com/WebKit/WebKit/commit/c920252d7ed976b03e18c681356f0e79d1b03081",
     "last_outcome": "DISCARD",
     "focus_used": [
-      "initial pass (target-specific lens)"
+      "initial pass (target-specific lens)",
+      "memory safety (OOB, UAF, overflow, type confusion)"
     ],
-    "times_reexamined": 0
+    "times_reexamined": 1
   },
   {
     "repo": "WebKit/WebKit",
@@ -24969,9 +24970,10 @@
     "url": "https://github.com/WebKit/WebKit/commit/f001f8972e809eb117c835cec5de2eecdeff44e1",
     "last_outcome": "DISCARD",
     "focus_used": [
-      "initial pass (target-specific lens)"
+      "initial pass (target-specific lens)",
+      "memory safety (OOB, UAF, overflow, type confusion)"
     ],
-    "times_reexamined": 0
+    "times_reexamined": 1
   },
   {
     "repo": "WebKit/WebKit",
@@ -25429,6 +25431,20 @@
     "lens_key": "webkit_swift",
     "diff": "\n--- JSTests/stress/strength-reduction-has-own-property-keeps-object-check.js ---\n@@ -0,0 +1,18 @@\n+// Turning HasOwnProperty into EnumeratorHasOwnProperty must keep the ObjectUse check that CFA relied on, or a string base runs into Unreachable.\n+function test(object) {\n+    let count = 0;\n+    for (let key in object)\n+        count += Object.hasOwn(object, key);\n+    return count;\n+}\n+\n+function testString() {\n+    return test(\"ab\");\n+}\n+noInline(testString);\n+\n+for (let i = 0; i < testLoopCount * 10; ++i) {\n+    let result = testString();\n+    if (result !== 2)\n+        throw new Error(\"bad result: \" + result);\n+}\n\n--- Source/JavaScriptCore/dfg/DFGStrengthReductionPhase.cpp ---\n@@ -1849,6 +1849,8 @@ class StrengthReductionPhase : public Phase {\n             if (key->op() == EnumeratorNextUpdatePropertyName && key->child3()->op() == GetPropertyEnumerator && key->child3()->child1().node() == object) {\n                 Node* indexNode = key->child1().node();\n                 if (indexNode->op() == ExtractFromTuple && indexNode->child1()->op() == EnumeratorNextUpdateIndexAndMode) {\n+                    // Keep the original check, as CFA may have already relied on HasOwnProperty's ObjectUse check.\n+                    m_insertionSet.insertCheck(m_graph, m_nodeIndex, m_node);\n                     m_node->convertToEnumeratorHasOwnProperty(\n                         m_graph, Edge(object, CellUse), Edge(key, UntypedUse),\n                         key->child1(), key->child2(), key->child3(),\n",
     "url": "https://github.com/WebKit/WebKit/commit/555786fe4057281b2ebd168e65904c9d627ed396",
+    "last_outcome": "DISCARD",
+    "focus_used": [
+      "initial pass (target-specific lens)"
+    ],
+    "times_reexamined": 0
+  },
+  {
+    "repo": "swiftlang/swift",
+    "sha": "96826ebf5801e10cb60a3c2455af0f993302a4af",
+    "message": "[Runtime] Remove ConfigureExceptionPolicy on Windows (#95542)\n\n`swiftCore.dll` imports `USER32!SetUserObjectInformationA` for the\n`ConfigureExceptionPolicy` constructor, which disables timer-callback\nexception suppression. Windows Nano Server's reduced `user32.dll`\ndoesn't export it, so every Swift ",
+    "description": "Swift runtime - bellek guvenligi/tip sistemi hassas alanlari",
+    "lens_key": "webkit_swift",
+    "diff": "\n--- stdlib/public/runtime/RuntimeErrorReporting.cpp ---\n@@ -19,8 +19,6 @@\n #define NOMINMAX\n #include <windows.h>\n \n-#pragma comment(lib, \"User32.Lib\")\n-\n #include <mutex>\n #endif\n \n@@ -535,19 +533,3 @@ void swift::swift_abortDisabledUnicodeSupport() {\n                     \"platform\\n\");\n \n }\n-\n-#if defined(_WIN32)\n-SWIFT_ALLOWED_RUNTIME_GLOBAL_CTOR_BEGIN\n-// On Windows, exceptions may be swallowed in some cases and the\n-// process may not terminate as expected on crashes. For example,\n-// illegal instructions used by llvm.trap. Disable the exception\n-// swallowing so that the error handling works as expected.\n-__attribute__((__constructor__))\n-static void ConfigureExceptionPolicy() {\n-  BOOL Suppress = FALSE;\n-  SetUserObjectInformationA(GetCurrentProcess(),\n-                            UOI_TIMERPROC_EXCEPTION_SUPPRESSION,\n-                            &Suppress, sizeof(Suppress));\n-}\n-SWIFT_ALLOWED_RUNTIME_GLOBAL_CTOR_END\n-#endif\n\n--- test/stdlib/WinExceptionSuppression.swift ---\n@@ -1,24 +0,0 @@\n-// RUN: %empty-directory(%t)\n-// RUN: %target-build-swift -module-name=main %s -o %t/a.out\n-// RUN: %target-codesign %t/a.out\n-// RUN: not %target-run %t/a.out 2>&1 | %FileCheck %s\n-// REQUIRES: executable_test\n-// REQUIRES: OS=windows-msvc\n-\n-// Check that a fatal error terminates the process and it appears only once.\n-// CHECK: Fatal error\n-// CHECK-NOT: Fatal error\n-\n-import WinSDK\n-\n-private var timerID: UINT_PTR = 1\n-let doWork: TIMERPROC = { (_: HWND?, _: UINT, _: UINT_PTR, _: DWORD) in\n-    fatalError(\"oops\")\n-    timerID = SetTimer(nil, timerID, UInt32(0), doWork)\n-}\n-var msg: MSG = .init()\n-timerID = SetTimer(nil, timerID, UInt32(0), doWork)\n-while (GetMessageA(&msg, nil, 0, 0)) {\n-  TranslateMessage(&msg);\n-  DispatchMessageA(&msg);\n-}\n",
+    "url": "https://github.com/swiftlang/swift/commit/96826ebf5801e10cb60a3c2455af0f993302a4af",
     "last_outcome": "DISCARD",
     "focus_used": [
       "initial pass (target-specific lens)"
