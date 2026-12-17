@@ -97477,5 +97477,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-17T20:04:46.747946+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "1f6e5c542b827bd10e24cfa913dbdee5ebba75d2",
+    "url": "https://github.com/WebKit/WebKit/commit/1f6e5c542b827bd10e24cfa913dbdee5ebba75d2",
+    "message": "[JSC] Compound assignment to a property should not clobber its base before the put\nhttps://bugs.webkit.org/show_bug.cgi?id=335499\n\nReviewed by Yusuke Suzuki.\n\nIn the following code, JSC stored to a property of the number 2 instead of\nthe object, so keep.k stayed 1. In strict mode it threw a TypeErro",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-17T20:05:24.992962+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "951b8511457f48e1b4d6c106abeed3b398930c42",
+    "url": "https://github.com/WebKit/WebKit/commit/951b8511457f48e1b4d6c106abeed3b398930c42",
+    "message": "Credentialless contexts should require CORP for local network responses\nhttps://bugs.webkit.org/show_bug.cgi?id=335070\nrdar://194669029\n\nReviewed by Youenn Fablet.\n\nOmitting credentials doesn't protect a resource that relies on its network\nposition, such as a router's admin page. Until Local Network",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
