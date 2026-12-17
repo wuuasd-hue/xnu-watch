@@ -97517,5 +97517,105 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-17T23:42:44.001464+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "da241b4f2d38fccfcc3667919c8ea2ad516faeb5",
+    "url": "https://github.com/WebKit/WebKit/commit/da241b4f2d38fccfcc3667919c8ea2ad516faeb5",
+    "message": "Annotate members documented as main-thread-only with thread safety annotations\nhttps://bugs.webkit.org/show_bug.cgi?id=336503\n\nReviewed by Geoffrey Garen.\n\nReplace \"main thread only\" / \"used on both threads\" comments with WTF_GUARDED_BY_CAPABILITY(mainThread)\nor WTF_GUARDED_BY_LOCK() so that -Wthrea",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-17T23:43:22.447016+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "7c578b9d5b6c0ec34fa228ccee5f0af3ad39f7f3",
+    "url": "https://github.com/WebKit/WebKit/commit/7c578b9d5b6c0ec34fa228ccee5f0af3ad39f7f3",
+    "message": "Remove URL::isolatedCopy()\nhttps://bugs.webkit.org/show_bug.cgi?id=336520\n\nReviewed by Geoffrey Garen and Keith Miller.\n\nA copy of a URL can be sent to another thread, since the only state it shares with the\noriginal is its StringImpl, which is thread-safe, so URL::isolatedCopy() just returned\na cop",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-17T23:44:00.372419+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "a9c3acaba128745a6c9c76411cfe8d3c28ddb0eb",
+    "url": "https://github.com/WebKit/WebKit/commit/a9c3acaba128745a6c9c76411cfe8d3c28ddb0eb",
+    "message": "Unreviewed, address unexpected safer cpp regressions reported by post commit bots\nhttps://bugs.webkit.org/show_bug.cgi?id=336516\n\n* Source/JavaScriptCore/wasm/WasmCallee.h:\n(JSC::Wasm::Callee::hasExceptionHandlers const):\n* Source/WebCore/Modules/highlight/AppHighlightStorage.h:\n\nCanonical link: htt",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-17T23:44:38.711212+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "e1465b6ddd13eb95f18b5e0f7f1027470067d008",
+    "url": "https://github.com/WebKit/WebKit/commit/e1465b6ddd13eb95f18b5e0f7f1027470067d008",
+    "message": "[Site Isolation] Reload from origin uses cached subresources in cross-site iframes\nhttps://bugs.webkit.org/show_bug.cgi?id=335438\nrdar://194225864\n\nReviewed by Ryosuke Niwa.\n\nPass it over IPC through LoadParameters, and use it instead of assuming that the parent frame is a LocalFrame.\n\nTests: Tools/",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-17T23:45:16.901922+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "72a51e047d3c0055d92d6c295e7f696497b83240",
+    "url": "https://github.com/WebKit/WebKit/commit/72a51e047d3c0055d92d6c295e7f696497b83240",
+    "message": "[JSC] Simplify property access JIT code\nhttps://bugs.webkit.org/show_bug.cgi?id=335311\nrdar://194769752\n\nReviewed by Yijia Huang.\n\nInstead of storing the raw PropertyOffset and use it, let's store encoded-offset\ninstead. This is encoded so that property access with it in JIT code gets more\nsimplifie",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
