@@ -97337,5 +97337,85 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-17T08:58:52.697166+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "395b3bca2a9099391866ed919118b099f599a684",
+    "url": "https://github.com/WebKit/WebKit/commit/395b3bca2a9099391866ed919118b099f599a684",
+    "message": "[SaferCPP] Mark some members const and some functions NODELETE ahead of the assignment-safe call-argument rule\nhttps://bugs.webkit.org/show_bug.cgi?id=336373\n<rdar://problem/195301023>\n\nReviewed by Anne van Kesteren and Zak Ridouh.\n\nAn upcoming change to the SaferCPP call-argument checkers accepts a",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-17T08:59:30.502350+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "555786fe4057281b2ebd168e65904c9d627ed396",
+    "url": "https://github.com/WebKit/WebKit/commit/555786fe4057281b2ebd168e65904c9d627ed396",
+    "message": "[JSC] Keep HasOwnProperty's checks when reducing to EnumeratorHasOwnProperty\nhttps://bugs.webkit.org/show_bug.cgi?id=328360\nrdar://186663542\n\nReviewed by Yusuke Suzuki.\n\nHasOwnProperty speculates ObjectUse on its base, but strength reduction\nconverts it to EnumeratorHasOwnProperty with CellUse. In F",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-17T09:00:08.650871+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "88ffd3623b4e50f529d37865cfe0807613575d1a",
+    "url": "https://github.com/WebKit/WebKit/commit/88ffd3623b4e50f529d37865cfe0807613575d1a",
+    "message": "[JSC] Skip deferred watchpoint firing when converting copy-on-write arrays whose structure has nothing to fire\nhttps://bugs.webkit.org/show_bug.cgi?id=335016\nrdar://194653589\n\nReviewed by Keith Miller.\n\nSkip `DeferredStructureTransitionWatchpointFire` in `convertFromCopyOnWrite()`\nwhen the old struc",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-17T09:00:46.408677+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b8d0fc0f0976381a4251b8fcb3eeede0201bc0fa",
+    "url": "https://github.com/WebKit/WebKit/commit/b8d0fc0f0976381a4251b8fcb3eeede0201bc0fa",
+    "message": "[JSC] `Interpreter::executeCall` should not ref and deref `JITCode`\nhttps://bugs.webkit.org/show_bug.cgi?id=335043\n\nReviewed by Yusuke Suzuki.\n\nInterpreter::executeCallImpl held the callee's JITCode in a RefPtr during the call. JITCode\nis ThreadSafeRefCounted, so each call to a JS function through i",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
