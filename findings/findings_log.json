@@ -97757,5 +97757,105 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-18T15:27:56.264922+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "a7a8e0c8420ba4f4cbab90da32d5445cdd5e3425",
+    "url": "https://github.com/WebKit/WebKit/commit/a7a8e0c8420ba4f4cbab90da32d5445cdd5e3425",
+    "message": "[YARR] Fix off-by-one indexing after backtracking past a fixed width {n} character class\nhttps://bugs.webkit.org/show_bug.cgi?id=327884\nrdar://190040229\n\nReviewed by Yusuke Suzuki.\n\nOn backtrack, an unquantified character class skips reloading the index when\nthe previous term is a fixed count charac",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-18T15:28:33.894147+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4e399b9246e35b09c4cb8f4221c0b3e781d951a0",
+    "url": "https://github.com/WebKit/WebKit/commit/4e399b9246e35b09c4cb8f4221c0b3e781d951a0",
+    "message": "[Cocoa] Some PDF images render blank or at the wrong size in !USE_PDFKIT_FOR_PDFDOCUMENTIMAGE configurations\nhttps://bugs.webkit.org/show_bug.cgi?id=336623\nrdar://195490222\n\nReviewed by Richard Robinson.\n\nThe CGPDF path in PDFDocumentImage used the PDF's /Rotate and /CropBox\nvalues as-is. /Rotate ca",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-18T15:29:11.533726+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "6c2b9f1cb0e631d38ab0ab00acd17f271aaac832",
+    "url": "https://github.com/WebKit/WebKit/commit/6c2b9f1cb0e631d38ab0ab00acd17f271aaac832",
+    "message": "[JSC] Don't replace existing m_rareData in RegExp::updateMetadataFromPattern()\nhttps://bugs.webkit.org/show_bug.cgi?id=323584\nrdar://186824776\n\nReviewed by Yijia Huang.\n\nThis patch prevents replacement of m_rareData inside\nRegExp::updateMetadataFromPattern() to fix concurrency issues.\n\nTest: JSTests",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-18T15:29:49.778769+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "0736c6509a6ac2b3a0b2d883f567dbe8d3a432de",
+    "url": "https://github.com/WebKit/WebKit/commit/0736c6509a6ac2b3a0b2d883f567dbe8d3a432de",
+    "message": "[JSC] Constant fold `toLowerCase` and `toUpperCase` of ASCII strings in DFG strength reduction\nhttps://bugs.webkit.org/show_bug.cgi?id=332710\n\nReviewed by Yusuke Suzuki.\n\nDFG folds ToLowerCase and ToUpperCase only when the constant string is already\nin that case. This patch folds them for any ASCII ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-18T15:30:27.478463+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d418df55419e6a3786a43914bed24996632b0a1f",
+    "url": "https://github.com/WebKit/WebKit/commit/d418df55419e6a3786a43914bed24996632b0a1f",
+    "message": "[JSC] Optimize copying from Int32 and Double arrays to TypedArrays\nhttps://bugs.webkit.org/show_bug.cgi?id=335559\n\nReviewed by Yusuke Suzuki.\n\nWhen a TypedArray is filled from a JSArray with Int32Shape or DoubleShape, the copy loops reload the\nbutterfly and the vector for each element. This prevents",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
