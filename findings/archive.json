@@ -25045,9 +25045,10 @@
     "url": "https://github.com/WebKit/WebKit/commit/ba0b912a9404b9a0fa2aa1a308853346c729bdc1",
     "last_outcome": "DISCARD",
     "focus_used": [
-      "initial pass (target-specific lens)"
+      "initial pass (target-specific lens)",
+      "memory safety (OOB, UAF, overflow, type confusion)"
     ],
-    "times_reexamined": 0
+    "times_reexamined": 1
   },
   {
     "repo": "swiftlang/swift",
@@ -25059,9 +25060,10 @@
     "url": "https://github.com/swiftlang/swift/commit/abafd88baef275cfabee674b2839f63b719332c0",
     "last_outcome": "DISCARD",
     "focus_used": [
-      "initial pass (target-specific lens)"
+      "initial pass (target-specific lens)",
+      "memory safety (OOB, UAF, overflow, type confusion)"
     ],
-    "times_reexamined": 0
+    "times_reexamined": 1
   },
   {
     "repo": "WebKit/WebKit",

@@ -97617,5 +97617,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-18T02:50:47.005961+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "ba0b912a9404b9a0fa2aa1a308853346c729bdc1",
+    "url": "https://github.com/WebKit/WebKit/commit/ba0b912a9404b9a0fa2aa1a308853346c729bdc1",
+    "message": "[Site Isolation] Frames nested in a cross-site iframe can show a beforeunload confirmation panel\nhttps://bugs.webkit.org/show_bug.cgi?id=334271\nrdar://194255387\n\nReviewed by Ryosuke Niwa.\n\nFrameLoader::dispatchBeforeUnloadEvent() only shows the beforeunload confirmation panel for a subframe\nwhose or",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-18T02:51:25.086236+00:00",
+    "repo": "swiftlang/swift",
+    "sha": "abafd88baef275cfabee674b2839f63b719332c0",
+    "url": "https://github.com/swiftlang/swift/commit/abafd88baef275cfabee674b2839f63b719332c0",
+    "message": "Merge pull request #95346 from ktoso/wip-fix-demangler-recursion-depth\n\n[Demangling] Introduce depth limit for demangling/remangling",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
