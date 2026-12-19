@@ -98357,5 +98357,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-19T18:38:35.315359+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f698c9469dc36a7f7f94bb99878bad6cf348db2f",
+    "url": "https://github.com/WebKit/WebKit/commit/f698c9469dc36a7f7f94bb99878bad6cf348db2f",
+    "message": "[JSC] Patch a direct call site under one JIT permission switch and one cache flush\nhttps://bugs.webkit.org/show_bug.cgi?id=335767\nrdar://194944125\n\nReviewed by Vassili Bykov.\n\nPatch all instructions of an ARM64 direct call site within one fast-permission\nwindow and one instruction cache flush. Insta",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-19T18:39:20.368643+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "31b5a1634329165a101be6a28dddc9ed919853a0",
+    "url": "https://github.com/WebKit/WebKit/commit/31b5a1634329165a101be6a28dddc9ed919853a0",
+    "message": "Lazy-loaded <img> should not load or fire events when an eager load of the same URL happens elsewhere\nrdar://195126398\n\nReviewed by Ryosuke Niwa.\n\nWhen script sets `img.src` before `img.loading = \"lazy\"` on a disconnected\nimage, we start an eager load immediately because the element is not yet in\nth",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
