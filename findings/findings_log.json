@@ -98297,5 +98297,65 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-19T14:24:50.110934+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "8cfa907f346d51ca440054ff4dee0d70878130b2",
+    "url": "https://github.com/WebKit/WebKit/commit/8cfa907f346d51ca440054ff4dee0d70878130b2",
+    "message": "[Cocoa] Use PDFKit for PDFDocumentImage on all HAVE(PDFKIT) platforms\nhttps://bugs.webkit.org/show_bug.cgi?id=336223\nrdar://195197754\n\nReviewed by Dan Glastonbury.\n\nPDFDocumentImage only used PDFKit on macOS, a leftover from when iOS had\nno PDFKit. Use it wherever HAVE(PDFKIT) is true, and keep the ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-19T14:25:28.369525+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "8e31c71b75402f1cc0ca56090040784389b11780",
+    "url": "https://github.com/WebKit/WebKit/commit/8e31c71b75402f1cc0ca56090040784389b11780",
+    "message": "[JSC] Cache recent call site lookups of optimized wasm callees\nhttps://bugs.webkit.org/show_bug.cgi?id=336259\nrdar://195225348\n\nReviewed by Justin Michaud.\n\nCache up to four recent call site index lookups on each `OptimizingJITCallee`.\nStack traces and exception unwinding repeatedly resolve the same",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-19T14:26:06.185477+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "db10597e6d961473eada77d2e2af8509b238a90a",
+    "url": "https://github.com/WebKit/WebKit/commit/db10597e6d961473eada77d2e2af8509b238a90a",
+    "message": "[JSC] Sweep dead ArrayBuffers on the marking helpers at the end of a GC\nhttps://bugs.webkit.org/show_bug.cgi?id=335874\nrdar://194998259\n\nReviewed by Shu-yu Guo and Dan Hecht.\n\nSweep `GCIncomingRefCountedSet<ArrayBuffer>` in parallel on the waiting marking\nhelpers during the GC End phase instead of s",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
