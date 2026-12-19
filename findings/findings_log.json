@@ -98057,5 +98057,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-19T02:23:55.144410+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4c631dfd7a4e1b64c11b8ff849de80d07ee293d9",
+    "url": "https://github.com/WebKit/WebKit/commit/4c631dfd7a4e1b64c11b8ff849de80d07ee293d9",
+    "message": "Remove isolatedCopy() from networking types that can be sent to another thread as is\nhttps://bugs.webkit.org/show_bug.cgi?id=336753\n\nReviewed by Anne van Kesteren.\n\nHTTPHeaderMap, Cookie, FormDataElement, FetchOptions, ResourceLoadInfo, ServerTiming, the\ncross-origin embedder, opener and document is",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-19T02:24:33.639693+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "1b042769973ade88f008076849ed2b18875740ba",
+    "url": "https://github.com/WebKit/WebKit/commit/1b042769973ade88f008076849ed2b18875740ba",
+    "message": "[CSS Module Scripts] Make CachedModuleScriptLoader::notifyFinishedInternal idempotent\nrdar://189655261\nhttps://bugs.webkit.org/show_bug.cgi?id=335971\n\nReviewed by Ryosuke Niwa.\n\nCachedModuleScriptLoader::notifyFinishedInternal is not meant to be idempotent\nand should only be called once. Normally th",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-19T02:25:11.269017+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "e67ba98b4d52bf4783447d205fd9f0a54e783063",
+    "url": "https://github.com/WebKit/WebKit/commit/e67ba98b4d52bf4783447d205fd9f0a54e783063",
+    "message": "[JSC] Do not hoist a structure check onto a variable predicted to hold values of other types\nhttps://bugs.webkit.org/show_bug.cgi?id=336718\nrdar://195525813\n\nReviewed by Keith Miller.\n\nTypeCheckHoistingPhase moves a CheckStructure from some uses of a variable to\nthe place the variable is set, where ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-19T02:25:48.845699+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b400ae608b165e5e50f9377b5d1a21b9b3bf690b",
+    "url": "https://github.com/WebKit/WebKit/commit/b400ae608b165e5e50f9377b5d1a21b9b3bf690b",
+    "message": "[Site Isolation] Web Inspector: Async stack traces do not connect across processes for postMessage\nhttps://bugs.webkit.org/show_bug.cgi?id=336505\nrdar://194636256\n\nReviewed by Zak Ridouh.\n\nWith Site Isolation, window.postMessage() to a frame in another process goes through\nRemoteDOMWindow, which has",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-19T02:26:27.414051+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "bf36853df79a9fe62fc91436558619ec8909103c",
+    "url": "https://github.com/WebKit/WebKit/commit/bf36853df79a9fe62fc91436558619ec8909103c",
+    "message": "Reclassify Foundation and CoreFoundation SPI\nhttps://bugs.webkit.org/show_bug.cgi?id=335558\n\nReviewed by Tim Horton.\n\nMove the remaining legacy Foundation and CoreFoundation SPI entries out of\nAllowedSPI-legacy.toml:\n\n- -[NSAttributedString _htmlDocumentFragmentString:documentAttributes:subresources",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-19T02:27:05.041948+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "08838f1e765fa7290a09a2f6061a814dcfc195cf",
+    "url": "https://github.com/WebKit/WebKit/commit/08838f1e765fa7290a09a2f6061a814dcfc195cf",
+    "message": "[JSC] Keep a FinalizationRegistry token's single registration inline\nhttps://bugs.webkit.org/show_bug.cgi?id=336260\nrdar://195225375\n\nReviewed by Keith Miller.\n\nGive the per-token live and dead registration vectors in `JSFinalizationRegistry`\nan inline capacity of one. Most unregister tokens guard a",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
