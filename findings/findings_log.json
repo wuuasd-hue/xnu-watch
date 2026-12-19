@@ -98177,5 +98177,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-19T08:12:11.701350+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d0864f541ee0165983d4709a10597afd1fe1c9ae",
+    "url": "https://github.com/WebKit/WebKit/commit/d0864f541ee0165983d4709a10597afd1fe1c9ae",
+    "message": "HTMLImageElement's decode() resolves in a document that is not fully active\nhttps://bugs.webkit.org/show_bug.cgi?id=335891\nrdar://195004122\n\nReviewed by Anne van Kesteren.\n\nPer the HTML spec [1], decode() must reject with an \"EncodingError\" DOMException when the\nimage's node document is not fully ac",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-19T08:12:49.420856+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "1b13f523a64b228c73e825de346e084ea2481a0e",
+    "url": "https://github.com/WebKit/WebKit/commit/1b13f523a64b228c73e825de346e084ea2481a0e",
+    "message": "[JSC] Extract own property enumeration into a shared helper\nhttps://bugs.webkit.org/show_bug.cgi?id=336554\n\nReviewed by Yusuke Suzuki.\n\nPromise.allKeyed and Promise.allSettledKeyed have the same loop over enumerable own\nproperties as the slow paths of Object.assign, Object.entries, Object.values,\nOb",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-19T08:13:27.031628+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "1c2eeaee794e034be9d5e69e82eea6a6afe0f94d",
+    "url": "https://github.com/WebKit/WebKit/commit/1c2eeaee794e034be9d5e69e82eea6a6afe0f94d",
+    "message": "[JSC] Return the resolve/reject result from Promise element functions\nhttps://bugs.webkit.org/show_bug.cgi?id=336548\n\nReviewed by Yusuke Suzuki.\n\nWhen an element function of Promise.all, Promise.allSettled, Promise.any,\nPromise.allKeyed or Promise.allSettledKeyed settles the last remaining element, ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-19T08:14:04.651660+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "83e95c5b1ca71fcec238346ebd3912c0cef1942c",
+    "url": "https://github.com/WebKit/WebKit/commit/83e95c5b1ca71fcec238346ebd3912c0cef1942c",
+    "message": "Only force noopener on blob: popups that are cross-site to the top-level origin\nhttps://bugs.webkit.org/show_bug.cgi?id=214155\nrdar://65284564\n\nReviewed by Matthew Finkel.\n\n7f2ea8fcf41a partitioned the blob registry by top-level origin and also made a\nblob: URL open with noopener whenever the opener",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-19T08:14:42.848417+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "fc452bfd5c9428a1d3528a144c6780ccd9451dd5",
+    "url": "https://github.com/WebKit/WebKit/commit/fc452bfd5c9428a1d3528a144c6780ccd9451dd5",
+    "message": "Make String::isolatedCopy() share the string instead of copying it\nhttps://bugs.webkit.org/show_bug.cgi?id=336197\n\nReviewed by Geoffrey Garen and Keith Miller.\n\nSince 328951@main, strings can be shared across threads, so there is no longer any\nneed for isolatedCopy() to copy the characters. String::",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-19T08:15:20.546225+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "97575c81bb4d9555defb0a41774e5069a9aaab4b",
+    "url": "https://github.com/WebKit/WebKit/commit/97575c81bb4d9555defb0a41774e5069a9aaab4b",
+    "message": "[Site Isolation] Web Inspector: Support Inspector.inspect on frame targets\nhttps://bugs.webkit.org/show_bug.cgi?id=328721\nrdar://190871159\n\nReviewed by Sihui Liu.\n\nUnder Site Isolation, the Console evaluates every frame through its own frame target, so RemoteObject.create()\nmints object IDs in that ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
