@@ -98537,5 +98537,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-20T10:58:01.772788+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "ba9bb337850f5e7141b79c0a62f22087a1c5b159",
+    "url": "https://github.com/WebKit/WebKit/commit/ba9bb337850f5e7141b79c0a62f22087a1c5b159",
+    "message": "Remove StringImpl::isolatedCopy()\nhttps://bugs.webkit.org/show_bug.cgi?id=336345\n\nReviewed by Geoffrey Garen and Keith Miller.\n\nStringImpl::isolatedCopy() was the last isolatedCopy() that still copied the characters\nand it no longer has any callers, so remove it along with StringImpl::requiresCopy()",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-20T10:58:39.406898+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "92ec9acb7d6c5f6a9217f2555149703e6a3dd58a",
+    "url": "https://github.com/WebKit/WebKit/commit/92ec9acb7d6c5f6a9217f2555149703e6a3dd58a",
+    "message": "[Site Isolation] Web Inspector: A frame target's heap snapshot includes cells that belong to no global object\nrdar://193370709\nhttps://bugs.webkit.org/show_bug.cgi?id=331565\n\nReviewed by Qianlang Chen.\n\nA frame target's Heap agent filters snapshots by the global object of\neach cell's structure, but ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
