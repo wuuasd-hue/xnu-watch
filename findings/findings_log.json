@@ -98737,5 +98737,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-20T22:55:20.994890+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "da241b4f2d38fccfcc3667919c8ea2ad516faeb5",
+    "url": "https://github.com/WebKit/WebKit/commit/da241b4f2d38fccfcc3667919c8ea2ad516faeb5",
+    "message": "Annotate members documented as main-thread-only with thread safety annotations\nhttps://bugs.webkit.org/show_bug.cgi?id=336503\n\nReviewed by Geoffrey Garen.\n\nReplace \"main thread only\" / \"used on both threads\" comments with WTF_GUARDED_BY_CAPABILITY(mainThread)\nor WTF_GUARDED_BY_LOCK() so that -Wthrea",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-20T22:55:58.862478+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "7c578b9d5b6c0ec34fa228ccee5f0af3ad39f7f3",
+    "url": "https://github.com/WebKit/WebKit/commit/7c578b9d5b6c0ec34fa228ccee5f0af3ad39f7f3",
+    "message": "Remove URL::isolatedCopy()\nhttps://bugs.webkit.org/show_bug.cgi?id=336520\n\nReviewed by Geoffrey Garen and Keith Miller.\n\nA copy of a URL can be sent to another thread, since the only state it shares with the\noriginal is its StringImpl, which is thread-safe, so URL::isolatedCopy() just returned\na cop",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
