@@ -98497,5 +98497,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-20T05:23:48.334059+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d9f998ad81acdf9249108deeb6f284ee1d17fd4e",
+    "url": "https://github.com/WebKit/WebKit/commit/d9f998ad81acdf9249108deeb6f284ee1d17fd4e",
+    "message": "[JSC] Add Options::Preset for shipping configurations\nhttps://bugs.webkit.org/show_bug.cgi?id=334419\nrdar://194320146\n\nReviewed by Vassili Bykov.\n\nThe WebContent process ships with three JSC configurations: default,\nEnhanced Security, and Lockdown Mode. Their option bundles lived in\nWebKit's setJSCO",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-20T05:24:26.182312+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "76297a31e5ae0abc33f0fbee8745d195332a58ed",
+    "url": "https://github.com/WebKit/WebKit/commit/76297a31e5ae0abc33f0fbee8745d195332a58ed",
+    "message": "[JSC] `new RegExp()` should find a cached RegExp for a rope pattern without flattening the rope\nhttps://bugs.webkit.org/show_bug.cgi?id=336367\nrdar://195295566\n\nReviewed by Yijia Huang.\n\nThis patch looks up a cached RegExp from RegExpCache without resolving a pattern\nstring first. For a non-substrin",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
