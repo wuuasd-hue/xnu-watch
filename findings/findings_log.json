@@ -98657,5 +98657,85 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-20T19:40:15.525721+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "956ade84f0fac485d2ba4d8b60431796b05c59bc",
+    "url": "https://github.com/WebKit/WebKit/commit/956ade84f0fac485d2ba4d8b60431796b05c59bc",
+    "message": "[SaferCPP] Protect smart pointer call arguments in loops ahead of the assignment-safe call-argument rule\nhttps://bugs.webkit.org/show_bug.cgi?id=336861\n\nReviewed by Anne van Kesteren.\n\nAn upcoming change to the SaferCPP call-argument checkers will accept a raw pointer from a smart pointer only if th",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-20T19:40:53.334367+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "081c88e4a6e9728796ec6a699774edbd7ca5c9d5",
+    "url": "https://github.com/WebKit/WebKit/commit/081c88e4a6e9728796ec6a699774edbd7ca5c9d5",
+    "message": "[JSC] A stop-the-world request can miss a VM that is entering or leaving JS\nhttps://bugs.webkit.org/show_bug.cgi?id=336774\nrdar://195472595\n\nReviewed by Dan Hecht and Mark Lam.\n\nA VMManager stop-the-world request can miss a VM whose thread enters or\nleaves JS at the same time. If the VM is entering ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-20T19:41:31.885292+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "555786fe4057281b2ebd168e65904c9d627ed396",
+    "url": "https://github.com/WebKit/WebKit/commit/555786fe4057281b2ebd168e65904c9d627ed396",
+    "message": "[JSC] Keep HasOwnProperty's checks when reducing to EnumeratorHasOwnProperty\nhttps://bugs.webkit.org/show_bug.cgi?id=328360\nrdar://186663542\n\nReviewed by Yusuke Suzuki.\n\nHasOwnProperty speculates ObjectUse on its base, but strength reduction\nconverts it to EnumeratorHasOwnProperty with CellUse. In F",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-20T19:42:09.851591+00:00",
+    "repo": "swiftlang/swift",
+    "sha": "96826ebf5801e10cb60a3c2455af0f993302a4af",
+    "url": "https://github.com/swiftlang/swift/commit/96826ebf5801e10cb60a3c2455af0f993302a4af",
+    "message": "[Runtime] Remove ConfigureExceptionPolicy on Windows (#95542)\n\n`swiftCore.dll` imports `USER32!SetUserObjectInformationA` for the\n`ConfigureExceptionPolicy` constructor, which disables timer-callback\nexception suppression. Windows Nano Server's reduced `user32.dll`\ndoesn't export it, so every Swift ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
