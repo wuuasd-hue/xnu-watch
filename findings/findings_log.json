@@ -98577,5 +98577,85 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-20T15:55:25.550636+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "aa9be12578770dbaa485661d48f7458987b8cce5",
+    "url": "https://github.com/WebKit/WebKit/commit/aa9be12578770dbaa485661d48f7458987b8cce5",
+    "message": "Stop calling String::isolatedCopy() in WebKit, WebKitLegacy, WebGPU and parts of WebCore\nhttps://bugs.webkit.org/show_bug.cgi?id=336938\n\nReviewed by Anne van Kesteren.\n\nString::isolatedCopy() just returns a copy of the String now, since a String can be shared with\nanother thread as is. Stop calling ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-20T15:56:03.545948+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "caf02a202f464f3dc4b06a49023e808cf1e0ac40",
+    "url": "https://github.com/WebKit/WebKit/commit/caf02a202f464f3dc4b06a49023e808cf1e0ac40",
+    "message": "With always-on scrollbars, macOS Safari 12 shows scrollbars over SVG images\nhttps://bugs.webkit.org/show_bug.cgi?id=190244\nrdar://44975772\n\nReviewed by Simon Fraser.\n\nWhen the root svg element of an SVG image had overflow: scroll,\nWebKit drew scrollbars inside the image. They showed with always-on\ns",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-20T15:56:42.238665+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "2bb8992f23abc4420cb71c0a8172095ae75eb6d6",
+    "url": "https://github.com/WebKit/WebKit/commit/2bb8992f23abc4420cb71c0a8172095ae75eb6d6",
+    "message": "[Site Isolation] Consuming history-action user activation doesn't reach other processes\nhttps://bugs.webkit.org/show_bug.cgi?id=335762\nrdar://193930000\n\nReviewed by Alex Christensen.\n\nWith Site Isolation enabled, one click inside a cross-site iframe could let both the\niframe and the main page each b",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-20T15:57:20.419320+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "395b3bca2a9099391866ed919118b099f599a684",
+    "url": "https://github.com/WebKit/WebKit/commit/395b3bca2a9099391866ed919118b099f599a684",
+    "message": "[SaferCPP] Mark some members const and some functions NODELETE ahead of the assignment-safe call-argument rule\nhttps://bugs.webkit.org/show_bug.cgi?id=336373\n<rdar://problem/195301023>\n\nReviewed by Anne van Kesteren and Zak Ridouh.\n\nAn upcoming change to the SaferCPP call-argument checkers accepts a",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
