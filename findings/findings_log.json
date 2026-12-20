@@ -98457,5 +98457,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-20T00:12:34.101748+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "0d8dcb1fbb33a8587998456d25fd96244f50b9c9",
+    "url": "https://github.com/WebKit/WebKit/commit/0d8dcb1fbb33a8587998456d25fd96244f50b9c9",
+    "message": "REGRESSION(323356@main): Custom cursors use the wrong scale for images with EXIF resolution metadata\nhttps://bugs.webkit.org/show_bug.cgi?id=336166\nrdar://190881950\n\nReviewed by Tim Horton.\n\nThis takes a belt and suspenders approach to the problem. The underlying problem here was that Style::CachedI",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-20T00:13:12.915516+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b0a8da0187d2a623c83317e120bf03d5d408444b",
+    "url": "https://github.com/WebKit/WebKit/commit/b0a8da0187d2a623c83317e120bf03d5d408444b",
+    "message": "ResourceMonitor reporting network usage to parent frame should work with site isolation\nhttps://bugs.webkit.org/show_bug.cgi?id=336337\nrdar://194245685\n\nReviewed by Zak Ridouh and Ryosuke Niwa.\n\nIf the parent frame is in another process, use IPC to inform that process of the network use.\n\nTest: http",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
