@@ -98777,5 +98777,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-21T01:38:57.315663+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "a9c3acaba128745a6c9c76411cfe8d3c28ddb0eb",
+    "url": "https://github.com/WebKit/WebKit/commit/a9c3acaba128745a6c9c76411cfe8d3c28ddb0eb",
+    "message": "Unreviewed, address unexpected safer cpp regressions reported by post commit bots\nhttps://bugs.webkit.org/show_bug.cgi?id=336516\n\n* Source/JavaScriptCore/wasm/WasmCallee.h:\n(JSC::Wasm::Callee::hasExceptionHandlers const):\n* Source/WebCore/Modules/highlight/AppHighlightStorage.h:\n\nCanonical link: htt",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-21T01:39:35.234801+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "a00dca5a8b25f35c5314c6636628713be043ccb4",
+    "url": "https://github.com/WebKit/WebKit/commit/a00dca5a8b25f35c5314c6636628713be043ccb4",
+    "message": "Cross realm instanceof may wrongly deduplicate in DFGClobberize\nhttps://bugs.webkit.org/show_bug.cgi?id=327016\nrdar://186663413\n\nReviewed by Keith Miller.\n\nDFG::clobberize does not specify the realm in OverridesHasInstance,\nmeaning invoking instanceof on the same constructor from different\nrealms ma",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]

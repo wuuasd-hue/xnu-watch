@@ -25525,9 +25525,10 @@
     "url": "https://github.com/WebKit/WebKit/commit/a9c3acaba128745a6c9c76411cfe8d3c28ddb0eb",
     "last_outcome": "DISCARD",
     "focus_used": [
-      "initial pass (target-specific lens)"
+      "initial pass (target-specific lens)",
+      "memory safety (OOB, UAF, overflow, type confusion)"
     ],
-    "times_reexamined": 0
+    "times_reexamined": 1
   },
   {
     "repo": "WebKit/WebKit",
@@ -25539,9 +25540,10 @@
     "url": "https://github.com/WebKit/WebKit/commit/a00dca5a8b25f35c5314c6636628713be043ccb4",
     "last_outcome": "DISCARD",
     "focus_used": [
-      "initial pass (target-specific lens)"
+      "initial pass (target-specific lens)",
+      "memory safety (OOB, UAF, overflow, type confusion)"
     ],
-    "times_reexamined": 0
+    "times_reexamined": 1
   },
   {
     "repo": "WebKit/WebKit",
