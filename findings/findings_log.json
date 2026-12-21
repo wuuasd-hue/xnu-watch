@@ -98817,5 +98817,105 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-21T07:59:04.313497+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "69d269f5d41c5d4f5a9dd9b70440b2e243ba499c",
+    "url": "https://github.com/WebKit/WebKit/commit/69d269f5d41c5d4f5a9dd9b70440b2e243ba499c",
+    "message": "Remove isolatedCopy() from the remaining types that can be sent to another thread as is\nhttps://bugs.webkit.org/show_bug.cgi?id=337005\n\nReviewed by Anne van Kesteren.\n\nNetworkLoadPolicy, NetworkCache::Cache::RetrieveInfo, RealtimeMediaSource::ApplyConstraintsError,\nStorageConnection::DirectoryInfo a",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-21T07:59:42.384383+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "47ee477c059d5c1422ca9ee3dd9addc10db3029b",
+    "url": "https://github.com/WebKit/WebKit/commit/47ee477c059d5c1422ca9ee3dd9addc10db3029b",
+    "message": "[RefPtr<StringImpl>] Convert RegExp, Yarr, WebAssembly and the JSStringRef API to RefPtr<StringImpl>\nhttps://bugs.webkit.org/show_bug.cgi?id=336842\n<rdar://problem/195586424>\n\nReviewed by Keith Miller.\n\nConvert JavaScriptCore's RegExp and Yarr code, its WebAssembly error messages and compile options",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-21T08:00:20.266598+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "983b52280b3b7312467f3cf4c7c687c458dac153",
+    "url": "https://github.com/WebKit/WebKit/commit/983b52280b3b7312467f3cf4c7c687c458dac153",
+    "message": "[RefPtr<StringImpl>] Reduce string refcount churn in code converted to RefPtr<StringImpl>\nhttps://bugs.webkit.org/show_bug.cgi?id=336996\n<rdar://problem/195678106>\n\nReviewed by Chris Dumez.\n\nRemove StringImpl ref/deref pairs from code already converted to RefPtr<StringImpl>, most of them added by th",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-21T08:00:58.436393+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "a49c7a43661c196340db4b39da4e7bf096c8c58c",
+    "url": "https://github.com/WebKit/WebKit/commit/a49c7a43661c196340db4b39da4e7bf096c8c58c",
+    "message": "fastArrayJoin needs to double-check the structureID\nhttps://bugs.webkit.org/show_bug.cgi?id=328336\nrdar://189026846\n\nReviewed by Marcus Plutowski and Yusuke Suzuki.\n\nIn fastArrayJoin's ALL_CONTIGUOUS_INDEXING_TYPES fast path, a side-effecting\n`joiner.append` call can free the receiver's Contiguous b",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-21T08:01:36.527787+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "a01f93ed1bc246c801c6a9819f77823725ab5743",
+    "url": "https://github.com/WebKit/WebKit/commit/a01f93ed1bc246c801c6a9819f77823725ab5743",
+    "message": "[RefPtr<StringImpl>] Convert the JSON::Value string API to RefPtr<StringImpl>\nhttps://bugs.webkit.org/show_bug.cgi?id=336278\n<rdar://problem/195242081>\n\nReviewed by Geoffrey Garen.\n\nConvert the string API of JSON::Value, JSON::Object and JSON::Array to RefPtr<StringImpl>:\n\n- JSON::Value stores strin",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
