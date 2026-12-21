@@ -98917,5 +98917,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-21T17:29:34.865780+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "a7a8e0c8420ba4f4cbab90da32d5445cdd5e3425",
+    "url": "https://github.com/WebKit/WebKit/commit/a7a8e0c8420ba4f4cbab90da32d5445cdd5e3425",
+    "message": "[YARR] Fix off-by-one indexing after backtracking past a fixed width {n} character class\nhttps://bugs.webkit.org/show_bug.cgi?id=327884\nrdar://190040229\n\nReviewed by Yusuke Suzuki.\n\nOn backtrack, an unquantified character class skips reloading the index when\nthe previous term is a fixed count charac",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-21T17:30:14.000961+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4e399b9246e35b09c4cb8f4221c0b3e781d951a0",
+    "url": "https://github.com/WebKit/WebKit/commit/4e399b9246e35b09c4cb8f4221c0b3e781d951a0",
+    "message": "[Cocoa] Some PDF images render blank or at the wrong size in !USE_PDFKIT_FOR_PDFDOCUMENTIMAGE configurations\nhttps://bugs.webkit.org/show_bug.cgi?id=336623\nrdar://195490222\n\nReviewed by Richard Robinson.\n\nThe CGPDF path in PDFDocumentImage used the PDF's /Rotate and /CropBox\nvalues as-is. /Rotate ca",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
