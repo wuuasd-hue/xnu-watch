@@ -98957,5 +98957,65 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-21T23:44:46.435918+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "2db97d61d769fb2aff12076bf5c7e98861dbbd63",
+    "url": "https://github.com/WebKit/WebKit/commit/2db97d61d769fb2aff12076bf5c7e98861dbbd63",
+    "message": "[SaferCPP] Protect the remaining smart pointer call arguments ahead of the assignment-safe call-argument rule\nhttps://bugs.webkit.org/show_bug.cgi?id=336957\n\nReviewed by Anne van Kesteren.\n\nAn upcoming change to the SaferCPP call-argument checkers will accept a raw pointer from a smart pointer only ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-21T23:45:25.004290+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "6c2b9f1cb0e631d38ab0ab00acd17f271aaac832",
+    "url": "https://github.com/WebKit/WebKit/commit/6c2b9f1cb0e631d38ab0ab00acd17f271aaac832",
+    "message": "[JSC] Don't replace existing m_rareData in RegExp::updateMetadataFromPattern()\nhttps://bugs.webkit.org/show_bug.cgi?id=323584\nrdar://186824776\n\nReviewed by Yijia Huang.\n\nThis patch prevents replacement of m_rareData inside\nRegExp::updateMetadataFromPattern() to fix concurrency issues.\n\nTest: JSTests",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-21T23:46:03.173367+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "226b791533fd4adcd37a92cf1b2337ae363e6003",
+    "url": "https://github.com/WebKit/WebKit/commit/226b791533fd4adcd37a92cf1b2337ae363e6003",
+    "message": "Unreviewed, reverting 330920@main (a75fbdcd5974)\nhttps://bugs.webkit.org/show_bug.cgi?id=336798\n\nlacking JSC sign-off\n\nReverted change:\n\n    Web Inspector: add `watch(object)` Command Line API\n    https://bugs.webkit.org/show_bug.cgi?id=322799\n    330920@main (a75fbdcd5974)\n\nCanonical link: https://",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
