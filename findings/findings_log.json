@@ -99017,5 +99017,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-22T04:28:36.731674+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "41076c071c734154801038fe2f606458cb3cba4a",
+    "url": "https://github.com/WebKit/WebKit/commit/41076c071c734154801038fe2f606458cb3cba4a",
+    "message": "[JSC] Add missing isValid check in CloneDeserializerBase::readTerminalImpl\nhttps://bugs.webkit.org/show_bug.cgi?id=328534\nrdar://188844442\n\nReviewed by Yusuke Suzuki.\n\nThis patch prevents CloneDeserializerBase::readTerminalImpl from returning\na RegExpObject created from an invalid RegExp. It also pr",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-22T04:29:16.669751+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "3f01a3303897ebfc1e9076938b16d2aaa542873a",
+    "url": "https://github.com/WebKit/WebKit/commit/3f01a3303897ebfc1e9076938b16d2aaa542873a",
+    "message": "[RefPtr<StringImpl>] Convert Intl and Temporal string storage and helpers to RefPtr<StringImpl>\nhttps://bugs.webkit.org/show_bug.cgi?id=336690\n<rdar://problem/195516295>\n\nReviewed by Keith Miller.\n\nConvert JavaScriptCore's Intl and Temporal code to RefPtr<StringImpl>. The Intl objects store their\nre",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-22T04:29:54.911859+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "58c70b79d84f72a672082d376457e303a428c051",
+    "url": "https://github.com/WebKit/WebKit/commit/58c70b79d84f72a672082d376457e303a428c051",
+    "message": "[JSC] Better enforce Parser arena rules\nhttps://bugs.webkit.org/show_bug.cgi?id=326720\nrdar://189021311\n\nReviewed by Yusuke Suzuki and Mark Lam.\n\nRight now there's not any good enforcement of the ParserArenaFreeable vs\nParserArenaDeletable idioms. This meant that DefineFieldNode's\nnon-trivial destru",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-22T04:30:33.350514+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "9d6cff863dd8c25daa8d6313c158032b5b4d860f",
+    "url": "https://github.com/WebKit/WebKit/commit/9d6cff863dd8c25daa8d6313c158032b5b4d860f",
+    "message": "[JSC] Keep a clamp of an Int32 to the safe integer range an Int32 in every tier\nhttps://bugs.webkit.org/show_bug.cgi?id=336725\nrdar://195527806\n\nReviewed by Mark Lam.\n\nBox integral `Math.min()` and `Math.max()` results as Int32 in the thunks and\nin DFG and FTL `ValueRep`, and speculate an Int32 resu",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-22T04:31:12.137564+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "ec8bafdc2e0fb3f4ce568551d085002550f94344",
+    "url": "https://github.com/WebKit/WebKit/commit/ec8bafdc2e0fb3f4ce568551d085002550f94344",
+    "message": "URL percent-decoding pulls in every text codec through PAL::TextEncoding\nhttps://bugs.webkit.org/show_bug.cgi?id=336527\nrdar://195418047\n\nReviewed by Darin Adler.\n\nA follow-up to 330612@main. No caller passes an encoding to\nPAL::decodeURLEscapeSequences(), but its default argument made every call\nco",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-22T04:31:50.364774+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "44b97fb2bdab2f53ae0784605a1c4815f0c15dc4",
+    "url": "https://github.com/WebKit/WebKit/commit/44b97fb2bdab2f53ae0784605a1c4815f0c15dc4",
+    "message": "[RefPtr<StringImpl>] Convert JSString values, jsString() and JS error messages to RefPtr<StringImpl>\nhttps://bugs.webkit.org/show_bug.cgi?id=336485\n<rdar://problem/195390341>\n\nReviewed by Geoffrey Garen.\n\nConvert the core JavaScriptCore string value API to RefPtr<StringImpl>:\n\n- JSString stores its ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
