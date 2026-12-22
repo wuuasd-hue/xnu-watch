@@ -99217,5 +99217,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-22T18:23:03.313250+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "52558e7b0e88f040abf0caeeb0abf0d5a4245ea5",
+    "url": "https://github.com/WebKit/WebKit/commit/52558e7b0e88f040abf0caeeb0abf0d5a4245ea5",
+    "message": "[LTP]: Rename LinkComponentHiding to DocumentURLMutation in OpenSource and WebPrivacy\nhttps://bugs.webkit.org/show_bug.cgi?id=336616\nrdar://195364742\n\nReviewed by Matthew Finkel.\n\nRename LinkComponentHiding to DocumentURLMutation in OpenSource and WebPrivacy to\nmatch changes in https://github.com/We",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-22T18:23:41.277397+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4c631dfd7a4e1b64c11b8ff849de80d07ee293d9",
+    "url": "https://github.com/WebKit/WebKit/commit/4c631dfd7a4e1b64c11b8ff849de80d07ee293d9",
+    "message": "Remove isolatedCopy() from networking types that can be sent to another thread as is\nhttps://bugs.webkit.org/show_bug.cgi?id=336753\n\nReviewed by Anne van Kesteren.\n\nHTTPHeaderMap, Cookie, FormDataElement, FetchOptions, ResourceLoadInfo, ServerTiming, the\ncross-origin embedder, opener and document is",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
