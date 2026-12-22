@@ -99137,5 +99137,85 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-22T11:55:34.976172+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "133c4c1c569b6ca69babfd2723a9ffff6b6b3b4c",
+    "url": "https://github.com/WebKit/WebKit/commit/133c4c1c569b6ca69babfd2723a9ffff6b6b3b4c",
+    "message": "Disallow no-op crossThreadCopy() calls\nhttps://bugs.webkit.org/show_bug.cgi?id=337193\n\nReviewed by Darin Adler.\n\nStrings, URLs and many other types can now be sent to another thread as is, so most\ncrossThreadCopy() calls no longer copy anything. Besides being noise, such a call suggests\nthat the val",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-22T11:56:12.812876+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "3afa490db11b7cda11a36b1112c3f97b234da46f",
+    "url": "https://github.com/WebKit/WebKit/commit/3afa490db11b7cda11a36b1112c3f97b234da46f",
+    "message": "[SaferCPP] Suppress the GC-thread call argument warnings that the assignment-safe call-argument rule adds\nhttps://bugs.webkit.org/show_bug.cgi?id=337138\n\nReviewed by Chris Dumez and Yusuke Suzuki.\n\nAn upcoming change to the SaferCPP call-argument checkers will accept a raw pointer from a smart point",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-22T11:56:51.370591+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f94c985991f15ea01b35c4bc727475534f01f2b8",
+    "url": "https://github.com/WebKit/WebKit/commit/f94c985991f15ea01b35c4bc727475534f01f2b8",
+    "message": "Update safer C++ expectations after the transition to Golden Gate\nhttps://bugs.webkit.org/show_bug.cgi?id=336785\n\nUnreviewed. Updated safer C++ expectations.\n\n* Source/JavaScriptCore/SaferCPPExpectations/UnborrowedCallArgsCheckerExpectations:\n* Source/WebCore/SaferCPPExpectations/NoDeleteCheckerExpe",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-22T11:57:28.991939+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "7b5b4cc21c3498881ce2ca6c7a819e3390a872fe",
+    "url": "https://github.com/WebKit/WebKit/commit/7b5b4cc21c3498881ce2ca6c7a819e3390a872fe",
+    "message": "[Site Isolation] Web Inspector: Network.getResponseBody can't return the body of a non-buffered resource\nhttps://bugs.webkit.org/show_bug.cgi?id=334577\nrdar://194398635\n\nReviewed by BJ Burg.\n\nUnder Site Isolation, Web Inspector keeps every response body until Network is disabled.\nNothing clears Back",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
