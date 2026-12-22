@@ -99257,5 +99257,85 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-22T23:23:21.002505+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "7055af5b0c112edee5dd5d8bfdcf6a1a5ce735a2",
+    "url": "https://github.com/WebKit/WebKit/commit/7055af5b0c112edee5dd5d8bfdcf6a1a5ce735a2",
+    "message": "Keep a validated record of each committed document in the network process\nhttps://bugs.webkit.org/show_bug.cgi?id=336142\nrdar://195145405\n\nReviewed by Alex Christensen.\n\nThe network process sees each document's main response, but it has no per-document\nrecord of what that response established. Check",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-22T23:23:59.029220+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d786a503ab764c602377b3f504bbbd0c63936267",
+    "url": "https://github.com/WebKit/WebKit/commit/d786a503ab764c602377b3f504bbbd0c63936267",
+    "message": "[WebDriver] Page script that replaces JavaScript built-ins or DOM methods can break WebDriver commands or observe them\nhttps://bugs.webkit.org/show_bug.cgi?id=259594\nrdar://110740489\n\nReviewed by Timothy Hatcher and Shu-yu Guo.\n\nWebDriver's script commands ran an injected script, WebAutomationSessio",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-22T23:24:37.534826+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "1b042769973ade88f008076849ed2b18875740ba",
+    "url": "https://github.com/WebKit/WebKit/commit/1b042769973ade88f008076849ed2b18875740ba",
+    "message": "[CSS Module Scripts] Make CachedModuleScriptLoader::notifyFinishedInternal idempotent\nrdar://189655261\nhttps://bugs.webkit.org/show_bug.cgi?id=335971\n\nReviewed by Ryosuke Niwa.\n\nCachedModuleScriptLoader::notifyFinishedInternal is not meant to be idempotent\nand should only be called once. Normally th",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-22T23:25:15.517450+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "e67ba98b4d52bf4783447d205fd9f0a54e783063",
+    "url": "https://github.com/WebKit/WebKit/commit/e67ba98b4d52bf4783447d205fd9f0a54e783063",
+    "message": "[JSC] Do not hoist a structure check onto a variable predicted to hold values of other types\nhttps://bugs.webkit.org/show_bug.cgi?id=336718\nrdar://195525813\n\nReviewed by Keith Miller.\n\nTypeCheckHoistingPhase moves a CheckStructure from some uses of a variable to\nthe place the variable is set, where ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
