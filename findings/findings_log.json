@@ -99637,5 +99637,65 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-23T22:19:34.463252+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f139b6524776e1818e4316c7f772402732ad03f0",
+    "url": "https://github.com/WebKit/WebKit/commit/f139b6524776e1818e4316c7f772402732ad03f0",
+    "message": "fastArrayJoin's structureID re-check is defeated by Structure cell reuse\nhttps://bugs.webkit.org/show_bug.cgi?id=329388\nrdar://190919458\n\nReviewed by Keith Miller.\n\nThe receiver's indexing mode is read from its own cell header\n(JSCell::m_indexingTypeAndMisc) rather than from a separately-allocated\nS",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-23T22:20:13.170116+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f0ffe5e759db3e8548e8d18c1c9e318030ae1d24",
+    "url": "https://github.com/WebKit/WebKit/commit/f0ffe5e759db3e8548e8d18c1c9e318030ae1d24",
+    "message": "[JSC] Property slot byte displacements must fit in int32\nhttps://bugs.webkit.org/show_bug.cgi?id=327477\nrdar://186461930\n\nReviewed by Vassili Bykov.\n\nThe JITs encode a property's byte offset from its object or butterfly\n(offsetRelativeToBase()) as a 32-bit displacement. Out-of-line offsets grow\ndown",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-23T22:20:52.759393+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "aa9be12578770dbaa485661d48f7458987b8cce5",
+    "url": "https://github.com/WebKit/WebKit/commit/aa9be12578770dbaa485661d48f7458987b8cce5",
+    "message": "Stop calling String::isolatedCopy() in WebKit, WebKitLegacy, WebGPU and parts of WebCore\nhttps://bugs.webkit.org/show_bug.cgi?id=336938\n\nReviewed by Anne van Kesteren.\n\nString::isolatedCopy() just returns a copy of the String now, since a String can be shared with\nanother thread as is. Stop calling ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
