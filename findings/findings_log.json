@@ -99517,5 +99517,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-23T17:39:21.703611+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "ca9b4e8edb4567c189dc1aa8a0a3f18359a36341",
+    "url": "https://github.com/WebKit/WebKit/commit/ca9b4e8edb4567c189dc1aa8a0a3f18359a36341",
+    "message": "[JSC] Fold the low halfword of an absolute address into the access on arm64\nhttps://bugs.webkit.org/show_bug.cgi?id=335758\n\nReviewed by Yusuke Suzuki.\n\nA load or store to an absolute address materializes the whole address in\nthe memory temp register and accesses it with a zero offset. A typical\naddr",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-23T17:39:59.786661+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f32bbbb28817ec81e7c282036d218f84378f4a2a",
+    "url": "https://github.com/WebKit/WebKit/commit/f32bbbb28817ec81e7c282036d218f84378f4a2a",
+    "message": "Remove isolatedCopy() from types that do not need a cross-thread copy\nhttps://bugs.webkit.org/show_bug.cgi?id=337347\n\nReviewed by Anne van Kesteren.\n\nMany isolatedCopy() functions no longer copy anything that matters, are never called, or\nare not about threads at all. Remove them, or rename them to ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-23T17:40:40.421201+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f373620d3e519fe2a230654722948f3f9bbb04f0",
+    "url": "https://github.com/WebKit/WebKit/commit/f373620d3e519fe2a230654722948f3f9bbb04f0",
+    "message": "[JSC] Inline Generator.prototype.next() in DFG and move throw() to C++\nhttps://bugs.webkit.org/show_bug.cgi?id=337239\nrdar://195793221\n\nReviewed by Shu-yu Guo.\n\nInline generator resumption directly into `Generator.prototype.next()`,\n`Generator.prototype.return()`, `IteratorHelper.prototype.next()`, ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-23T17:41:18.482221+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "acc6e5327ef723e5f79f5e54bb0187372549d3b2",
+    "url": "https://github.com/WebKit/WebKit/commit/acc6e5327ef723e5f79f5e54bb0187372549d3b2",
+    "message": "[JSC] Keep up to three incoming wrapper references of an ArrayBuffer in the ArrayBuffer itself\nhttps://bugs.webkit.org/show_bug.cgi?id=337251\nrdar://195803128\n\nReviewed by Dan Hecht.\n\nAn `ArrayBuffer` records the GC cells that wrap it. Storing only the first cell\nin the object means adding a second ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-23T17:41:56.926635+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "83e95c5b1ca71fcec238346ebd3912c0cef1942c",
+    "url": "https://github.com/WebKit/WebKit/commit/83e95c5b1ca71fcec238346ebd3912c0cef1942c",
+    "message": "Only force noopener on blob: popups that are cross-site to the top-level origin\nhttps://bugs.webkit.org/show_bug.cgi?id=214155\nrdar://65284564\n\nReviewed by Matthew Finkel.\n\n7f2ea8fcf41a partitioned the blob registry by top-level origin and also made a\nblob: URL open with noopener whenever the opener",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-23T17:42:35.160238+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "8cfa907f346d51ca440054ff4dee0d70878130b2",
+    "url": "https://github.com/WebKit/WebKit/commit/8cfa907f346d51ca440054ff4dee0d70878130b2",
+    "message": "[Cocoa] Use PDFKit for PDFDocumentImage on all HAVE(PDFKIT) platforms\nhttps://bugs.webkit.org/show_bug.cgi?id=336223\nrdar://195197754\n\nReviewed by Dan Glastonbury.\n\nPDFDocumentImage only used PDFKit on macOS, a leftover from when iOS had\nno PDFKit. Use it wherever HAVE(PDFKIT) is true, and keep the ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
