@@ -99337,5 +99337,105 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-23T03:27:18.424924+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b3b73088934f6227610ba80bf58321b04534fe07",
+    "url": "https://github.com/WebKit/WebKit/commit/b3b73088934f6227610ba80bf58321b04534fe07",
+    "message": "Canvas should be tainted after drawing a filter which has cross domain <feimage> effect\nhttps://bugs.webkit.org/show_bug.cgi?id=325405\nrdar://187043909\n\nReviewed by Simon Fraser.\n\nAfter any drawing in the canvas happens, if filter is selected in the context,\nall its effects will be checked for rende",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-23T03:27:56.527302+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "a6d95d37794cce2d6ea33ac6dc8421329a272980",
+    "url": "https://github.com/WebKit/WebKit/commit/a6d95d37794cce2d6ea33ac6dc8421329a272980",
+    "message": "Remove isolatedCopy() from NetworkLoadMetrics and ResourceTiming\nhttps://bugs.webkit.org/show_bug.cgi?id=337219\n\nReviewed by Darin Adler.\n\nNetworkLoadMetrics only holds time values, strings and plain data, apart from its\nAdditionalNetworkLoadMetricsForWebInspector, which was RefCounted, so NetworkLo",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-23T03:28:34.915646+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "6cb643f3ea2848c142869ae0ecd85b29e9b546f7",
+    "url": "https://github.com/WebKit/WebKit/commit/6cb643f3ea2848c142869ae0ecd85b29e9b546f7",
+    "message": "[Image Redux] Use the SVG view an image's URL fragment selects for its natural aspect ratio\nhttps://bugs.webkit.org/show_bug.cgi?id=336853\n\nReviewed by Nikolas Zimmermann.\n\nTo fix how we calculate the natural aspect ratio for SVG images, we need to pass the ImageRenditionOptions\nto the Image's natur",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-23T03:29:15.870497+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b400ae608b165e5e50f9377b5d1a21b9b3bf690b",
+    "url": "https://github.com/WebKit/WebKit/commit/b400ae608b165e5e50f9377b5d1a21b9b3bf690b",
+    "message": "[Site Isolation] Web Inspector: Async stack traces do not connect across processes for postMessage\nhttps://bugs.webkit.org/show_bug.cgi?id=336505\nrdar://194636256\n\nReviewed by Zak Ridouh.\n\nWith Site Isolation, window.postMessage() to a frame in another process goes through\nRemoteDOMWindow, which has",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-23T03:29:54.150731+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d0864f541ee0165983d4709a10597afd1fe1c9ae",
+    "url": "https://github.com/WebKit/WebKit/commit/d0864f541ee0165983d4709a10597afd1fe1c9ae",
+    "message": "HTMLImageElement's decode() resolves in a document that is not fully active\nhttps://bugs.webkit.org/show_bug.cgi?id=335891\nrdar://195004122\n\nReviewed by Anne van Kesteren.\n\nPer the HTML spec [1], decode() must reject with an \"EncodingError\" DOMException when the\nimage's node document is not fully ac",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
