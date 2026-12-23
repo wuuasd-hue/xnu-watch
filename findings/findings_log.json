@@ -99437,5 +99437,85 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-23T10:35:40.917330+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "47df3ba571b270326685e79296d6c56334bd2f72",
+    "url": "https://github.com/WebKit/WebKit/commit/47df3ba571b270326685e79296d6c56334bd2f72",
+    "message": "[Site Isolation] Web Inspector: console.screenshot() viewport and DOMRect leave other-process frames blank\nhttps://bugs.webkit.org/show_bug.cgi?id=336284\nrdar://195248897\n\nReviewed by Sihui Liu.\n\nconsole.screenshot() painted the calling frame's local root in its own WebContent process, so frames hos",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-23T10:36:18.711203+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "215232a7559d924b515c1b350ff028458c35293a",
+    "url": "https://github.com/WebKit/WebKit/commit/215232a7559d924b515c1b350ff028458c35293a",
+    "message": "Forbid non-thread-safe WeakPtr for objects that can make a ThreadSafeWeakPtr\nhttps://bugs.webkit.org/show_bug.cgi?id=336383\n\nReviewed by Mike Wyrzykowski and Alex Christensen.\n\nObjects that derive from ThreadSafeRefCountedAndCanMakeThreadSafeWeakPtr are reference\ncounted from multiple threads. Some ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-23T10:36:57.304200+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "1b13f523a64b228c73e825de346e084ea2481a0e",
+    "url": "https://github.com/WebKit/WebKit/commit/1b13f523a64b228c73e825de346e084ea2481a0e",
+    "message": "[JSC] Extract own property enumeration into a shared helper\nhttps://bugs.webkit.org/show_bug.cgi?id=336554\n\nReviewed by Yusuke Suzuki.\n\nPromise.allKeyed and Promise.allSettledKeyed have the same loop over enumerable own\nproperties as the slow paths of Object.assign, Object.entries, Object.values,\nOb",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-23T10:37:35.167407+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "1c2eeaee794e034be9d5e69e82eea6a6afe0f94d",
+    "url": "https://github.com/WebKit/WebKit/commit/1c2eeaee794e034be9d5e69e82eea6a6afe0f94d",
+    "message": "[JSC] Return the resolve/reject result from Promise element functions\nhttps://bugs.webkit.org/show_bug.cgi?id=336548\n\nReviewed by Yusuke Suzuki.\n\nWhen an element function of Promise.all, Promise.allSettled, Promise.any,\nPromise.allKeyed or Promise.allSettledKeyed settles the last remaining element, ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
