@@ -99937,5 +99937,85 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-24T21:42:37.951944+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "75809b98e4ca339fb5c552eac5847684d2fabaf1",
+    "url": "https://github.com/WebKit/WebKit/commit/75809b98e4ca339fb5c552eac5847684d2fabaf1",
+    "message": "REGRESSION(331558@main): builds are failing with 'defaultInstanceEmbeddedSVGRoot' is a private member of 'WebCore::SVGImage'\nhttps://bugs.webkit.org/show_bug.cgi?id=337507\nrdar://195950187\n\nUnreviewed build fix.\n\n331558@main moved SVGImage::defaultInstanceEmbeddedSVGRoot() to the private section, bu",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-24T21:43:16.052286+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "3d689dc16936ae91c05fbd13d203f3ad9517066c",
+    "url": "https://github.com/WebKit/WebKit/commit/3d689dc16936ae91c05fbd13d203f3ad9517066c",
+    "message": "[Image Redux] Size RenderImage/RenderVideo poster images using their natural dimensions\nhttps://bugs.webkit.org/show_bug.cgi?id=336644\n\nReviewed by Alan Baradlay.\n\nSize images, and videos showing a poster, by the image's natural dimensions, where a missing width or\nheight stays missing. SVG images w",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-24T21:43:54.003227+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "2db97d61d769fb2aff12076bf5c7e98861dbbd63",
+    "url": "https://github.com/WebKit/WebKit/commit/2db97d61d769fb2aff12076bf5c7e98861dbbd63",
+    "message": "[SaferCPP] Protect the remaining smart pointer call arguments ahead of the assignment-safe call-argument rule\nhttps://bugs.webkit.org/show_bug.cgi?id=336957\n\nReviewed by Anne van Kesteren.\n\nAn upcoming change to the SaferCPP call-argument checkers will accept a raw pointer from a smart pointer only ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-24T21:44:31.460690+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "41076c071c734154801038fe2f606458cb3cba4a",
+    "url": "https://github.com/WebKit/WebKit/commit/41076c071c734154801038fe2f606458cb3cba4a",
+    "message": "[JSC] Add missing isValid check in CloneDeserializerBase::readTerminalImpl\nhttps://bugs.webkit.org/show_bug.cgi?id=328534\nrdar://188844442\n\nReviewed by Yusuke Suzuki.\n\nThis patch prevents CloneDeserializerBase::readTerminalImpl from returning\na RegExpObject created from an invalid RegExp. It also pr",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
