@@ -99757,5 +99757,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-24T09:33:05.371333+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d0e8a3a41a4bcd70b457466fa332d8ec11a5502e",
+    "url": "https://github.com/WebKit/WebKit/commit/d0e8a3a41a4bcd70b457466fa332d8ec11a5502e",
+    "message": "[JSC] Mark Source/JavaScriptCore/runtime/ArrayIteratorPrototypeInlines.h as Private header\nhttps://bugs.webkit.org/show_bug.cgi?id=336773\n\nReviewed by Yusuke Suzuki.\n\nTo allow to include `<JavaScriptCore/ArrayIteratorPrototypeInlines.h>`\nfrom Source/JavaScriptCore/runtime/IteratorOperations.h,\nlet's",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-24T09:33:43.373584+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b731bd5ce1b6836a9ef561f22588336a7855e2be",
+    "url": "https://github.com/WebKit/WebKit/commit/b731bd5ce1b6836a9ef561f22588336a7855e2be",
+    "message": "[JSC] Remove redundant `op_mov` in `FunctionCallResolveNode`\nhttps://bugs.webkit.org/show_bug.cgi?id=337243\n\nReviewed by Yusuke Suzuki.\n\nWhen a function calls one of its own captured variables, we copy the scope into\nthe call's `this` register and load the callee from there. Since 330944@main,\nthat ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-24T09:34:21.049814+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "1aa3d3d035b64a86538831dc1fb0d5a3515227d1",
+    "url": "https://github.com/WebKit/WebKit/commit/1aa3d3d035b64a86538831dc1fb0d5a3515227d1",
+    "message": "[JSC] Cancel Atomics.waitAsync tickets on the owning VM's thread\nhttps://bugs.webkit.org/show_bug.cgi?id=328216\nrdar://185116951\n\nReviewed by Vassili Bykov.\n\nWhen another agent drops the last reference to a SharedArrayBuffer,\nWaiterListManager::unregister cancelled waitAsync tickets on that agent's\n",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-24T09:34:58.875818+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "671eac7815167a3ebdc8d9808c6f5b892eb699bb",
+    "url": "https://github.com/WebKit/WebKit/commit/671eac7815167a3ebdc8d9808c6f5b892eb699bb",
+    "message": "[JSC] Fold property misses on number receivers in DFG and FTL\nhttps://bugs.webkit.org/show_bug.cgi?id=336818\nrdar://195571988\n\nReviewed by Yusuke Suzuki.\n\nInline caches never cache non-cell receivers, so an untyped GetById in DFG or FTL takes the generic path for every number.\nWhen the name is absen",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-24T09:35:37.161483+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "081c88e4a6e9728796ec6a699774edbd7ca5c9d5",
+    "url": "https://github.com/WebKit/WebKit/commit/081c88e4a6e9728796ec6a699774edbd7ca5c9d5",
+    "message": "[JSC] A stop-the-world request can miss a VM that is entering or leaving JS\nhttps://bugs.webkit.org/show_bug.cgi?id=336774\nrdar://195472595\n\nReviewed by Dan Hecht and Mark Lam.\n\nA VMManager stop-the-world request can miss a VM whose thread enters or\nleaves JS at the same time. If the VM is entering ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-24T09:36:14.924417+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "69d269f5d41c5d4f5a9dd9b70440b2e243ba499c",
+    "url": "https://github.com/WebKit/WebKit/commit/69d269f5d41c5d4f5a9dd9b70440b2e243ba499c",
+    "message": "Remove isolatedCopy() from the remaining types that can be sent to another thread as is\nhttps://bugs.webkit.org/show_bug.cgi?id=337005\n\nReviewed by Anne van Kesteren.\n\nNetworkLoadPolicy, NetworkCache::Cache::RetrieveInfo, RealtimeMediaSource::ApplyConstraintsError,\nStorageConnection::DirectoryInfo a",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
