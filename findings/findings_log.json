@@ -99697,5 +99697,65 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-24T02:48:52.602408+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "20addb72e9b62e6a09c07a62d9f338f9efd95d50",
+    "url": "https://github.com/WebKit/WebKit/commit/20addb72e9b62e6a09c07a62d9f338f9efd95d50",
+    "message": "[JSC] Find every occurrence of a multi-character atom in one SIMD pass when removing it from a string\nhttps://bugs.webkit.org/show_bug.cgi?id=337392\nrdar://195880989\n\nReviewed by Yijia Huang.\n\nScan the whole Latin-1 subject once in `removeAllUsingRegExpSearch()` instead of\nrestarting `AdaptiveString",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-24T02:49:31.240023+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "caf02a202f464f3dc4b06a49023e808cf1e0ac40",
+    "url": "https://github.com/WebKit/WebKit/commit/caf02a202f464f3dc4b06a49023e808cf1e0ac40",
+    "message": "With always-on scrollbars, macOS Safari 12 shows scrollbars over SVG images\nhttps://bugs.webkit.org/show_bug.cgi?id=190244\nrdar://44975772\n\nReviewed by Simon Fraser.\n\nWhen the root svg element of an SVG image had overflow: scroll,\nWebKit drew scrollbars inside the image. They showed with always-on\ns",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-24T02:50:09.286287+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "956ade84f0fac485d2ba4d8b60431796b05c59bc",
+    "url": "https://github.com/WebKit/WebKit/commit/956ade84f0fac485d2ba4d8b60431796b05c59bc",
+    "message": "[SaferCPP] Protect smart pointer call arguments in loops ahead of the assignment-safe call-argument rule\nhttps://bugs.webkit.org/show_bug.cgi?id=336861\n\nReviewed by Anne van Kesteren.\n\nAn upcoming change to the SaferCPP call-argument checkers will accept a raw pointer from a smart pointer only if th",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
