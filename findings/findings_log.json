@@ -100137,5 +100137,65 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-25T20:57:55.574592+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c8094c0f0630ab31307442d6eb51ec12bcc4575a",
+    "url": "https://github.com/WebKit/WebKit/commit/c8094c0f0630ab31307442d6eb51ec12bcc4575a",
+    "message": "[JSC] Bytecode cache asserts when a new function executable reuses the address of a dead one\nhttps://bugs.webkit.org/show_bug.cgi?id=337499\n\nReviewed by Sosuke Suzuki.\n\nCachedBytecode maps function executables to their offset in the cache by\naddress, but does not keep them alive. When an executable ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-25T20:58:34.174027+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d786a503ab764c602377b3f504bbbd0c63936267",
+    "url": "https://github.com/WebKit/WebKit/commit/d786a503ab764c602377b3f504bbbd0c63936267",
+    "message": "[WebDriver] Page script that replaces JavaScript built-ins or DOM methods can break WebDriver commands or observe them\nhttps://bugs.webkit.org/show_bug.cgi?id=259594\nrdar://110740489\n\nReviewed by Timothy Hatcher and Shu-yu Guo.\n\nWebDriver's script commands ran an injected script, WebAutomationSessio",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-25T20:59:12.406719+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b3b73088934f6227610ba80bf58321b04534fe07",
+    "url": "https://github.com/WebKit/WebKit/commit/b3b73088934f6227610ba80bf58321b04534fe07",
+    "message": "Canvas should be tainted after drawing a filter which has cross domain <feimage> effect\nhttps://bugs.webkit.org/show_bug.cgi?id=325405\nrdar://187043909\n\nReviewed by Simon Fraser.\n\nAfter any drawing in the canvas happens, if filter is selected in the context,\nall its effects will be checked for rende",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
