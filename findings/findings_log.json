@@ -100097,5 +100097,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-25T15:51:39.130214+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "3afa490db11b7cda11a36b1112c3f97b234da46f",
+    "url": "https://github.com/WebKit/WebKit/commit/3afa490db11b7cda11a36b1112c3f97b234da46f",
+    "message": "[SaferCPP] Suppress the GC-thread call argument warnings that the assignment-safe call-argument rule adds\nhttps://bugs.webkit.org/show_bug.cgi?id=337138\n\nReviewed by Chris Dumez and Yusuke Suzuki.\n\nAn upcoming change to the SaferCPP call-argument checkers will accept a raw pointer from a smart point",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-25T15:52:17.412014+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "7055af5b0c112edee5dd5d8bfdcf6a1a5ce735a2",
+    "url": "https://github.com/WebKit/WebKit/commit/7055af5b0c112edee5dd5d8bfdcf6a1a5ce735a2",
+    "message": "Keep a validated record of each committed document in the network process\nhttps://bugs.webkit.org/show_bug.cgi?id=336142\nrdar://195145405\n\nReviewed by Alex Christensen.\n\nThe network process sees each document's main response, but it has no per-document\nrecord of what that response established. Check",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
