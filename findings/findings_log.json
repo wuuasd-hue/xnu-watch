@@ -100017,5 +100017,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-25T01:57:13.595603+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "3f01a3303897ebfc1e9076938b16d2aaa542873a",
+    "url": "https://github.com/WebKit/WebKit/commit/3f01a3303897ebfc1e9076938b16d2aaa542873a",
+    "message": "[RefPtr<StringImpl>] Convert Intl and Temporal string storage and helpers to RefPtr<StringImpl>\nhttps://bugs.webkit.org/show_bug.cgi?id=336690\n<rdar://problem/195516295>\n\nReviewed by Keith Miller.\n\nConvert JavaScriptCore's Intl and Temporal code to RefPtr<StringImpl>. The Intl objects store their\nre",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-25T01:57:51.425821+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "58c70b79d84f72a672082d376457e303a428c051",
+    "url": "https://github.com/WebKit/WebKit/commit/58c70b79d84f72a672082d376457e303a428c051",
+    "message": "[JSC] Better enforce Parser arena rules\nhttps://bugs.webkit.org/show_bug.cgi?id=326720\nrdar://189021311\n\nReviewed by Yusuke Suzuki and Mark Lam.\n\nRight now there's not any good enforcement of the ParserArenaFreeable vs\nParserArenaDeletable idioms. This meant that DefineFieldNode's\nnon-trivial destru",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
