@@ -100057,5 +100057,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-25T08:20:04.995653+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "9d6cff863dd8c25daa8d6313c158032b5b4d860f",
+    "url": "https://github.com/WebKit/WebKit/commit/9d6cff863dd8c25daa8d6313c158032b5b4d860f",
+    "message": "[JSC] Keep a clamp of an Int32 to the safe integer range an Int32 in every tier\nhttps://bugs.webkit.org/show_bug.cgi?id=336725\nrdar://195527806\n\nReviewed by Mark Lam.\n\nBox integral `Math.min()` and `Math.max()` results as Int32 in the thunks and\nin DFG and FTL `ValueRep`, and speculate an Int32 resu",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-25T08:20:42.802837+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "133c4c1c569b6ca69babfd2723a9ffff6b6b3b4c",
+    "url": "https://github.com/WebKit/WebKit/commit/133c4c1c569b6ca69babfd2723a9ffff6b6b3b4c",
+    "message": "Disallow no-op crossThreadCopy() calls\nhttps://bugs.webkit.org/show_bug.cgi?id=337193\n\nReviewed by Darin Adler.\n\nStrings, URLs and many other types can now be sent to another thread as is, so most\ncrossThreadCopy() calls no longer copy anything. Besides being noise, such a call suggests\nthat the val",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
