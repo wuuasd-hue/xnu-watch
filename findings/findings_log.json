@@ -100237,5 +100237,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-26T06:49:40.716943+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "0ce4a04e4a141630bc7672ad9541af7f31eeeb41",
+    "url": "https://github.com/WebKit/WebKit/commit/0ce4a04e4a141630bc7672ad9541af7f31eeeb41",
+    "message": "[JSC] Use `Array.from`'s Map and Set fast path in `Iterator#toArray`\nhttps://bugs.webkit.org/show_bug.cgi?id=337596\n\nReviewed by Yusuke Suzuki.\n\nFor keys() and values() of Map and Set, this copies the elements directly into\nthe result instead of going through a MarkedArgumentBuffer.\n\nThis patch also",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-26T06:50:19.637841+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "2a6bc6303517615d9e7f34fdd02e1a8e2779efe1",
+    "url": "https://github.com/WebKit/WebKit/commit/2a6bc6303517615d9e7f34fdd02e1a8e2779efe1",
+    "message": "[JSC] Handle Math.cos(0) and Math.sin(0) without calling libm in DFG and FTL\nhttps://bugs.webkit.org/show_bug.cgi?id=337391\nrdar://195880215\n\nReviewed by Sosuke Suzuki.\n\nHandle `Math.cos()` and `Math.sin()` inline in DFG and FTL for `+0.0` and `-0.0`\nto avoid the C call and libm overhead. Return `1.",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-26T06:50:58.470300+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c68a683115d6b47e9c842184ac1e993878d257a3",
+    "url": "https://github.com/WebKit/WebKit/commit/c68a683115d6b47e9c842184ac1e993878d257a3",
+    "message": "[JSC] Return an already-lowercase substring from toLowerCase without resolving it\nhttps://bugs.webkit.org/show_bug.cgi?id=337400\nrdar://195885830\n\nReviewed by Sosuke Suzuki.\n\nScan substring ropes in place in `operationToLowerCase()`,\n`operationToUpperCase()`, `stringProtoFuncToLowerCase()`,\n`stringP",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-26T06:51:37.521248+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "98a1ce90f932d1ce6b33da4ea03be6c98c04496c",
+    "url": "https://github.com/WebKit/WebKit/commit/98a1ce90f932d1ce6b33da4ea03be6c98c04496c",
+    "message": "[JSC] Read iterator results directly in Set methods and `for await`\nhttps://bugs.webkit.org/show_bug.cgi?id=337477\n\nReviewed by Yusuke Suzuki.\n\n331333@main made iteratorComplete and iteratorValue load `done` and `value`\ndirectly when the result has iteratorResultObjectStructure. But Set#difference,\n",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-26T06:52:17.029981+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "47df3ba571b270326685e79296d6c56334bd2f72",
+    "url": "https://github.com/WebKit/WebKit/commit/47df3ba571b270326685e79296d6c56334bd2f72",
+    "message": "[Site Isolation] Web Inspector: console.screenshot() viewport and DOMRect leave other-process frames blank\nhttps://bugs.webkit.org/show_bug.cgi?id=336284\nrdar://195248897\n\nReviewed by Sihui Liu.\n\nconsole.screenshot() painted the calling frame's local root in its own WebContent process, so frames hos",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-26T06:52:55.901255+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "215232a7559d924b515c1b350ff028458c35293a",
+    "url": "https://github.com/WebKit/WebKit/commit/215232a7559d924b515c1b350ff028458c35293a",
+    "message": "Forbid non-thread-safe WeakPtr for objects that can make a ThreadSafeWeakPtr\nhttps://bugs.webkit.org/show_bug.cgi?id=336383\n\nReviewed by Mike Wyrzykowski and Alex Christensen.\n\nObjects that derive from ThreadSafeRefCountedAndCanMakeThreadSafeWeakPtr are reference\ncounted from multiple threads. Some ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
