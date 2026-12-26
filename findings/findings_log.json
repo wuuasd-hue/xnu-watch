@@ -100197,5 +100197,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-26T00:46:20.236411+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "a6d95d37794cce2d6ea33ac6dc8421329a272980",
+    "url": "https://github.com/WebKit/WebKit/commit/a6d95d37794cce2d6ea33ac6dc8421329a272980",
+    "message": "Remove isolatedCopy() from NetworkLoadMetrics and ResourceTiming\nhttps://bugs.webkit.org/show_bug.cgi?id=337219\n\nReviewed by Darin Adler.\n\nNetworkLoadMetrics only holds time values, strings and plain data, apart from its\nAdditionalNetworkLoadMetricsForWebInspector, which was RefCounted, so NetworkLo",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-26T00:46:58.254353+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "6cb643f3ea2848c142869ae0ecd85b29e9b546f7",
+    "url": "https://github.com/WebKit/WebKit/commit/6cb643f3ea2848c142869ae0ecd85b29e9b546f7",
+    "message": "[Image Redux] Use the SVG view an image's URL fragment selects for its natural aspect ratio\nhttps://bugs.webkit.org/show_bug.cgi?id=336853\n\nReviewed by Nikolas Zimmermann.\n\nTo fix how we calculate the natural aspect ratio for SVG images, we need to pass the ImageRenditionOptions\nto the Image's natur",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
