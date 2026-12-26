@@ -100477,5 +100477,65 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-26T22:15:18.930444+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "9f277fa12b71c2d6b557bf2919a1a6b525b1bf3f",
+    "url": "https://github.com/WebKit/WebKit/commit/9f277fa12b71c2d6b557bf2919a1a6b525b1bf3f",
+    "message": "[Image Redux] Parse an image URL's SVG fragment once instead of on every use\nhttps://bugs.webkit.org/show_bug.cgi?id=337249\n\nReviewed by Antti Koivisto.\n\nPreviously, we reparsed the SVG view in an image URL's fragment every time the image was sized, and the link\nparameters in its fragment directive ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-26T22:15:57.326027+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f139b6524776e1818e4316c7f772402732ad03f0",
+    "url": "https://github.com/WebKit/WebKit/commit/f139b6524776e1818e4316c7f772402732ad03f0",
+    "message": "fastArrayJoin's structureID re-check is defeated by Structure cell reuse\nhttps://bugs.webkit.org/show_bug.cgi?id=329388\nrdar://190919458\n\nReviewed by Keith Miller.\n\nThe receiver's indexing mode is read from its own cell header\n(JSCell::m_indexingTypeAndMisc) rather than from a separately-allocated\nS",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-26T22:16:35.448920+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "20addb72e9b62e6a09c07a62d9f338f9efd95d50",
+    "url": "https://github.com/WebKit/WebKit/commit/20addb72e9b62e6a09c07a62d9f338f9efd95d50",
+    "message": "[JSC] Find every occurrence of a multi-character atom in one SIMD pass when removing it from a string\nhttps://bugs.webkit.org/show_bug.cgi?id=337392\nrdar://195880989\n\nReviewed by Yijia Huang.\n\nScan the whole Latin-1 subject once in `removeAllUsingRegExpSearch()` instead of\nrestarting `AdaptiveString",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
