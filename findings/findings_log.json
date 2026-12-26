@@ -100397,5 +100397,85 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-26T18:30:28.784053+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b833a36fe0ad2764c412c3877072d1d63a90b9a9",
+    "url": "https://github.com/WebKit/WebKit/commit/b833a36fe0ad2764c412c3877072d1d63a90b9a9",
+    "message": "[Image Redux] Apply an image's pixel density and natural resolution in its natural dimensions\nhttps://bugs.webkit.org/show_bug.cgi?id=336639\n\nReviewed by Darin Adler.\n\nAn image's natural size in CSS pixels can differ from its size in image pixels, either because an <img> gets\na pixel density from it",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-26T18:31:06.528719+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "588f758c04b48bb4f0d3638e9f1c03ab3a15d6ca",
+    "url": "https://github.com/WebKit/WebKit/commit/588f758c04b48bb4f0d3638e9f1c03ab3a15d6ca",
+    "message": "[JSC] Skip the per-element undefined placeholder in Promise.all when the element's resolve job fills its own slot\nhttps://bugs.webkit.org/show_bug.cgi?id=337250\nrdar://195802161\n\nReviewed by Sosuke Suzuki.\n\nSkip storing an `undefined` placeholder into Promise combinator result arrays\n(`Promise.all()",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-26T18:31:44.675635+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f373620d3e519fe2a230654722948f3f9bbb04f0",
+    "url": "https://github.com/WebKit/WebKit/commit/f373620d3e519fe2a230654722948f3f9bbb04f0",
+    "message": "[JSC] Inline Generator.prototype.next() in DFG and move throw() to C++\nhttps://bugs.webkit.org/show_bug.cgi?id=337239\nrdar://195793221\n\nReviewed by Shu-yu Guo.\n\nInline generator resumption directly into `Generator.prototype.next()`,\n`Generator.prototype.return()`, `IteratorHelper.prototype.next()`, ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-26T18:32:22.687193+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "acc6e5327ef723e5f79f5e54bb0187372549d3b2",
+    "url": "https://github.com/WebKit/WebKit/commit/acc6e5327ef723e5f79f5e54bb0187372549d3b2",
+    "message": "[JSC] Keep up to three incoming wrapper references of an ArrayBuffer in the ArrayBuffer itself\nhttps://bugs.webkit.org/show_bug.cgi?id=337251\nrdar://195803128\n\nReviewed by Dan Hecht.\n\nAn `ArrayBuffer` records the GC cells that wrap it. Storing only the first cell\nin the object means adding a second ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
