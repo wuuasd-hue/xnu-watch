@@ -100797,5 +100797,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-27T23:00:54.235982+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "0ce4a04e4a141630bc7672ad9541af7f31eeeb41",
+    "url": "https://github.com/WebKit/WebKit/commit/0ce4a04e4a141630bc7672ad9541af7f31eeeb41",
+    "message": "[JSC] Use `Array.from`'s Map and Set fast path in `Iterator#toArray`\nhttps://bugs.webkit.org/show_bug.cgi?id=337596\n\nReviewed by Yusuke Suzuki.\n\nFor keys() and values() of Map and Set, this copies the elements directly into\nthe result instead of going through a MarkedArgumentBuffer.\n\nThis patch also",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-27T23:01:32.353302+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "2a6bc6303517615d9e7f34fdd02e1a8e2779efe1",
+    "url": "https://github.com/WebKit/WebKit/commit/2a6bc6303517615d9e7f34fdd02e1a8e2779efe1",
+    "message": "[JSC] Handle Math.cos(0) and Math.sin(0) without calling libm in DFG and FTL\nhttps://bugs.webkit.org/show_bug.cgi?id=337391\nrdar://195880215\n\nReviewed by Sosuke Suzuki.\n\nHandle `Math.cos()` and `Math.sin()` inline in DFG and FTL for `+0.0` and `-0.0`\nto avoid the C call and libm overhead. Return `1.",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
