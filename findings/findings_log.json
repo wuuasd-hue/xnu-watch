@@ -100537,5 +100537,65 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-27T01:43:55.529261+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4afba19fb63fb76beb88bb03e1ca261e5ef4a6aa",
+    "url": "https://github.com/WebKit/WebKit/commit/4afba19fb63fb76beb88bb03e1ca261e5ef4a6aa",
+    "message": "[Image Redux] Changing only the fragment of an HTTP image URL keeps the old SVG view\nhttps://bugs.webkit.org/show_bug.cgi?id=337152\n\nReviewed by Alan Baradlay.\n\nHTTP image URLs that differ only in their fragment share a CachedImage. When only the fragment changed,\nImageLoader kept its Style::CachedI",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-27T01:44:34.927543+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d0e8a3a41a4bcd70b457466fa332d8ec11a5502e",
+    "url": "https://github.com/WebKit/WebKit/commit/d0e8a3a41a4bcd70b457466fa332d8ec11a5502e",
+    "message": "[JSC] Mark Source/JavaScriptCore/runtime/ArrayIteratorPrototypeInlines.h as Private header\nhttps://bugs.webkit.org/show_bug.cgi?id=336773\n\nReviewed by Yusuke Suzuki.\n\nTo allow to include `<JavaScriptCore/ArrayIteratorPrototypeInlines.h>`\nfrom Source/JavaScriptCore/runtime/IteratorOperations.h,\nlet's",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-27T01:45:13.659809+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b731bd5ce1b6836a9ef561f22588336a7855e2be",
+    "url": "https://github.com/WebKit/WebKit/commit/b731bd5ce1b6836a9ef561f22588336a7855e2be",
+    "message": "[JSC] Remove redundant `op_mov` in `FunctionCallResolveNode`\nhttps://bugs.webkit.org/show_bug.cgi?id=337243\n\nReviewed by Yusuke Suzuki.\n\nWhen a function calls one of its own captured variables, we copy the scope into\nthe call's `this` register and load the callee from there. Since 330944@main,\nthat ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
