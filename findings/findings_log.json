@@ -100697,5 +100697,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-27T14:54:11.788825+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "6f916b1e53c1a2f8f0ddf2a92230e63a038e6c5c",
+    "url": "https://github.com/WebKit/WebKit/commit/6f916b1e53c1a2f8f0ddf2a92230e63a038e6c5c",
+    "message": "[JSC] Use the formatter time zone for Islamic and Coptic era overrides\n\nhttps://bugs.webkit.org/show_bug.cgi?id=331724\n\nReviewed by Yijia Huang.\n\nThe era override compared the instant with constants that are local\nmidnight only in America/Los_Angeles. The era and year are those of\nthe local date in ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-27T14:54:49.809472+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "75809b98e4ca339fb5c552eac5847684d2fabaf1",
+    "url": "https://github.com/WebKit/WebKit/commit/75809b98e4ca339fb5c552eac5847684d2fabaf1",
+    "message": "REGRESSION(331558@main): builds are failing with 'defaultInstanceEmbeddedSVGRoot' is a private member of 'WebCore::SVGImage'\nhttps://bugs.webkit.org/show_bug.cgi?id=337507\nrdar://195950187\n\nUnreviewed build fix.\n\n331558@main moved SVGImage::defaultInstanceEmbeddedSVGRoot() to the private section, bu",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
