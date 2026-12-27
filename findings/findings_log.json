@@ -100737,5 +100737,65 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-27T19:15:27.832093+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "76a35ae3e7be45f655a92e1c4f8dfd13dd9e4126",
+    "url": "https://github.com/WebKit/WebKit/commit/76a35ae3e7be45f655a92e1c4f8dfd13dd9e4126",
+    "message": "[Font Layering] Move FontSelectionSpecifiedCapabilities out of platform\nhttps://bugs.webkit.org/show_bug.cgi?id=337505\n\nReviewed by Darin Adler.\n\nPlatform no longer uses FontSelectionSpecifiedCapabilities, so move it to css.\n\n* Source/WebCore/WebCore.xcodeproj/project.pbxproj:\n* Source/WebCore/css/C",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-27T19:16:06.396282+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "3d689dc16936ae91c05fbd13d203f3ad9517066c",
+    "url": "https://github.com/WebKit/WebKit/commit/3d689dc16936ae91c05fbd13d203f3ad9517066c",
+    "message": "[Image Redux] Size RenderImage/RenderVideo poster images using their natural dimensions\nhttps://bugs.webkit.org/show_bug.cgi?id=336644\n\nReviewed by Alan Baradlay.\n\nSize images, and videos showing a poster, by the image's natural dimensions, where a missing width or\nheight stays missing. SVG images w",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-27T19:16:44.477583+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c8094c0f0630ab31307442d6eb51ec12bcc4575a",
+    "url": "https://github.com/WebKit/WebKit/commit/c8094c0f0630ab31307442d6eb51ec12bcc4575a",
+    "message": "[JSC] Bytecode cache asserts when a new function executable reuses the address of a dead one\nhttps://bugs.webkit.org/show_bug.cgi?id=337499\n\nReviewed by Sosuke Suzuki.\n\nCachedBytecode maps function executables to their offset in the cache by\naddress, but does not keep them alive. When an executable ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
