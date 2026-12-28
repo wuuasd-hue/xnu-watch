@@ -100877,5 +100877,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-28T10:29:40.432482+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b833a36fe0ad2764c412c3877072d1d63a90b9a9",
+    "url": "https://github.com/WebKit/WebKit/commit/b833a36fe0ad2764c412c3877072d1d63a90b9a9",
+    "message": "[Image Redux] Apply an image's pixel density and natural resolution in its natural dimensions\nhttps://bugs.webkit.org/show_bug.cgi?id=336639\n\nReviewed by Darin Adler.\n\nAn image's natural size in CSS pixels can differ from its size in image pixels, either because an <img> gets\na pixel density from it",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-28T10:30:18.085322+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "588f758c04b48bb4f0d3638e9f1c03ab3a15d6ca",
+    "url": "https://github.com/WebKit/WebKit/commit/588f758c04b48bb4f0d3638e9f1c03ab3a15d6ca",
+    "message": "[JSC] Skip the per-element undefined placeholder in Promise.all when the element's resolve job fills its own slot\nhttps://bugs.webkit.org/show_bug.cgi?id=337250\nrdar://195802161\n\nReviewed by Sosuke Suzuki.\n\nSkip storing an `undefined` placeholder into Promise combinator result arrays\n(`Promise.all()",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
