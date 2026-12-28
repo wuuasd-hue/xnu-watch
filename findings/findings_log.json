@@ -100837,5 +100837,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-28T02:41:44.864001+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c68a683115d6b47e9c842184ac1e993878d257a3",
+    "url": "https://github.com/WebKit/WebKit/commit/c68a683115d6b47e9c842184ac1e993878d257a3",
+    "message": "[JSC] Return an already-lowercase substring from toLowerCase without resolving it\nhttps://bugs.webkit.org/show_bug.cgi?id=337400\nrdar://195885830\n\nReviewed by Sosuke Suzuki.\n\nScan substring ropes in place in `operationToLowerCase()`,\n`operationToUpperCase()`, `stringProtoFuncToLowerCase()`,\n`stringP",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-28T02:42:22.984420+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "98a1ce90f932d1ce6b33da4ea03be6c98c04496c",
+    "url": "https://github.com/WebKit/WebKit/commit/98a1ce90f932d1ce6b33da4ea03be6c98c04496c",
+    "message": "[JSC] Read iterator results directly in Set methods and `for await`\nhttps://bugs.webkit.org/show_bug.cgi?id=337477\n\nReviewed by Yusuke Suzuki.\n\n331333@main made iteratorComplete and iteratorValue load `done` and `value`\ndirectly when the result has iteratorResultObjectStructure. But Set#difference,\n",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
