@@ -100917,5 +100917,85 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-28T20:59:00.175602+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f8f2047a8a2d39cbc678480ecf48c1804e848e36",
+    "url": "https://github.com/WebKit/WebKit/commit/f8f2047a8a2d39cbc678480ecf48c1804e848e36",
+    "message": "[RefPtr<StringImpl>] Convert JavaScriptCore identifiers and atoms to RefPtr<UniquedStringImpl>\nhttps://bugs.webkit.org/show_bug.cgi?id=337368\n<rdar://problem/195857733>\n\nReviewed by Darin Adler.\n\nIdentifier now stores a RefPtr<UniquedStringImpl>, which already says what it holds: an atom or a symbol",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-28T20:59:38.496011+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f5adfabbbd92aa7807b5a2cc35f574c10bc7b636",
+    "url": "https://github.com/WebKit/WebKit/commit/f5adfabbbd92aa7807b5a2cc35f574c10bc7b636",
+    "message": "[JSC] PutStack sinking should revisit only the blocks whose input changed\nhttps://bugs.webkit.org/show_bug.cgi?id=337733\n\nReviewed by Justin Michaud.\n\nThis patch optimizes PutStack sinking in four ways:\n\n1. Skip unchanged blocks. The liveness and deferral fixpoints visited every\n   block in every it",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-28T21:00:17.497344+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "9f277fa12b71c2d6b557bf2919a1a6b525b1bf3f",
+    "url": "https://github.com/WebKit/WebKit/commit/9f277fa12b71c2d6b557bf2919a1a6b525b1bf3f",
+    "message": "[Image Redux] Parse an image URL's SVG fragment once instead of on every use\nhttps://bugs.webkit.org/show_bug.cgi?id=337249\n\nReviewed by Antti Koivisto.\n\nPreviously, we reparsed the SVG view in an image URL's fragment every time the image was sized, and the link\nparameters in its fragment directive ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-28T21:00:55.848888+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4afba19fb63fb76beb88bb03e1ca261e5ef4a6aa",
+    "url": "https://github.com/WebKit/WebKit/commit/4afba19fb63fb76beb88bb03e1ca261e5ef4a6aa",
+    "message": "[Image Redux] Changing only the fragment of an HTTP image URL keeps the old SVG view\nhttps://bugs.webkit.org/show_bug.cgi?id=337152\n\nReviewed by Alan Baradlay.\n\nHTTP image URLs that differ only in their fragment share a CachedImage. When only the fragment changed,\nImageLoader kept its Style::CachedI",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
