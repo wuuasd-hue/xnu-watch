@@ -101057,5 +101057,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-29T11:23:28.769472+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "330d5775a073266a2c1bf5331072528dc519643a",
+    "url": "https://github.com/WebKit/WebKit/commit/330d5775a073266a2c1bf5331072528dc519643a",
+    "message": "[RefPtr<StringImpl>] Convert JavaScriptCore executables, source providers, stack frames and the remaining runtime strings to RefPtr<StringImpl>\nhttps://bugs.webkit.org/show_bug.cgi?id=337475\n<rdar://problem/195926472>\n\nReviewed by Darin Adler.\n\nConvert the String uses left in JavaScriptCore, apart f",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-29T11:24:06.812081+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "e55243b5bbd030d8fba28ed60bc94bdea8efd126",
+    "url": "https://github.com/WebKit/WebKit/commit/e55243b5bbd030d8fba28ed60bc94bdea8efd126",
+    "message": "[libpas] Aggregate static globals per area of concern\nhttps://bugs.webkit.org/show_bug.cgi?id=336499\nrdar://195401273\n\nReviewed by Keith Miller.\n\nCurrently, various libpas TUs have their own scattered static variables\nand static globals; as-is, they live in ordinary memory.\nIn the near future, we wa",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-29T11:24:44.241079+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b8ed436ccd2eea57407f465852f430c0d4ef00ce",
+    "url": "https://github.com/WebKit/WebKit/commit/b8ed436ccd2eea57407f465852f430c0d4ef00ce",
+    "message": "[SaferCPP] Protect the call arguments that a full scan finds after the assignment-safe call-argument chunks\nhttps://bugs.webkit.org/show_bug.cgi?id=337756\n\nReviewed by Chris Dumez.\n\nAn upcoming change to the SaferCPP call-argument checkers will accept a raw pointer from a smart pointer only if the\ns",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-29T11:25:22.421007+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "204780b8679b0b5b3a76b2eec06c9be3c03203de",
+    "url": "https://github.com/WebKit/WebKit/commit/204780b8679b0b5b3a76b2eec06c9be3c03203de",
+    "message": "[Image Redux] Tell a missing natural width or height from one of 0 when sizing replaced elements\nhttps://bugs.webkit.org/show_bug.cgi?id=337752\n\nReviewed by Alan Baradlay.\n\nAn image can have a natural width (or height) of 0, or no natural width (or height) at all, and the two are\nsized differently. ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-29T11:26:03.352431+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "5aa2b0cf5a9fa4dcb76087e27d9cc2cddc9c44b9",
+    "url": "https://github.com/WebKit/WebKit/commit/5aa2b0cf5a9fa4dcb76087e27d9cc2cddc9c44b9",
+    "message": "[JSC] MovHint removal should revisit a block only when a successor has changed\nhttps://bugs.webkit.org/show_bug.cgi?id=337613\n\nReviewed by Yusuke Suzuki.\n\nThe liveness analysis in MovHint removal sweeps over all blocks until a sweep\nchanges nothing. Each visit enumerates the bytecode-live operands a",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-29T11:26:40.756968+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "76a35ae3e7be45f655a92e1c4f8dfd13dd9e4126",
+    "url": "https://github.com/WebKit/WebKit/commit/76a35ae3e7be45f655a92e1c4f8dfd13dd9e4126",
+    "message": "[Font Layering] Move FontSelectionSpecifiedCapabilities out of platform\nhttps://bugs.webkit.org/show_bug.cgi?id=337505\n\nReviewed by Darin Adler.\n\nPlatform no longer uses FontSelectionSpecifiedCapabilities, so move it to css.\n\n* Source/WebCore/WebCore.xcodeproj/project.pbxproj:\n* Source/WebCore/css/C",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
