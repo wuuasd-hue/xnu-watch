@@ -101177,5 +101177,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-29T18:58:08.396654+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f8f2047a8a2d39cbc678480ecf48c1804e848e36",
+    "url": "https://github.com/WebKit/WebKit/commit/f8f2047a8a2d39cbc678480ecf48c1804e848e36",
+    "message": "[RefPtr<StringImpl>] Convert JavaScriptCore identifiers and atoms to RefPtr<UniquedStringImpl>\nhttps://bugs.webkit.org/show_bug.cgi?id=337368\n<rdar://problem/195857733>\n\nReviewed by Darin Adler.\n\nIdentifier now stores a RefPtr<UniquedStringImpl>, which already says what it holds: an atom or a symbol",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-29T18:58:46.415546+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f5adfabbbd92aa7807b5a2cc35f574c10bc7b636",
+    "url": "https://github.com/WebKit/WebKit/commit/f5adfabbbd92aa7807b5a2cc35f574c10bc7b636",
+    "message": "[JSC] PutStack sinking should revisit only the blocks whose input changed\nhttps://bugs.webkit.org/show_bug.cgi?id=337733\n\nReviewed by Justin Michaud.\n\nThis patch optimizes PutStack sinking in four ways:\n\n1. Skip unchanged blocks. The liveness and deferral fixpoints visited every\n   block in every it",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
