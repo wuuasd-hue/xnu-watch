@@ -100997,5 +100997,65 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-29T03:25:45.291982+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "33c075d413511e9f66a77d3dd95c7822cd081115",
+    "url": "https://github.com/WebKit/WebKit/commit/33c075d413511e9f66a77d3dd95c7822cd081115",
+    "message": "Speed up content rule list evaluation for conditional universal rules\nhttps://bugs.webkit.org/show_bug.cgi?id=337599\nrdar://196004265\n\nReviewed by Timothy Hatcher.\n\nLarge content rule lists often include thousands of conditional rules that match every URL, such as\n{\"url-filter\": \".*\", \"if-domain\": [",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-29T03:26:24.309582+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "07442b777e7cec6343cebf8b2e12652b51202c0c",
+    "url": "https://github.com/WebKit/WebKit/commit/07442b777e7cec6343cebf8b2e12652b51202c0c",
+    "message": "Add a variadic makeUTF8CString() to replace makeUTF8CString(makeString())\nhttps://bugs.webkit.org/show_bug.cgi?id=337572\n\nReviewed by Darin Adler.\n\nAdds variadic overloads of makeUTF8CString() and tryMakeUTF8CString(). Like makeString(), these\nwork without creating an intermediate String. Callers th",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-29T03:27:03.090547+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f0749c8ed946dbacaf42c059c90568e165b76262",
+    "url": "https://github.com/WebKit/WebKit/commit/f0749c8ed946dbacaf42c059c90568e165b76262",
+    "message": "[Font Layering] Resolve synthetic bold and italic of @font-face fonts before creating the platform font\nhttps://bugs.webkit.org/show_bug.cgi?id=337504\n\nReviewed by Darin Adler.\n\nMoves deciding if an @font-face font needs synthetic bold or italic to CSSFontFace. The platform layer\nnow only checks if ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
