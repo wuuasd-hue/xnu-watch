@@ -101337,5 +101337,65 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-30T14:45:57.837142+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "1e2590c04bd58c011178957a36e683b154e5d017",
+    "url": "https://github.com/WebKit/WebKit/commit/1e2590c04bd58c011178957a36e683b154e5d017",
+    "message": "[RefPtr<StringImpl>] Convert the Web Inspector protocol generator and JavaScriptCore's inspector to RefPtr<StringImpl>\nhttps://bugs.webkit.org/show_bug.cgi?id=337536\n<rdar://problem/195958779>\n\nReviewed by Chris Dumez.\n\nThe protocol generator emits RefPtr<StringImpl> for protocol strings. Command ha",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-30T14:46:36.347421+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "204780b8679b0b5b3a76b2eec06c9be3c03203de",
+    "url": "https://github.com/WebKit/WebKit/commit/204780b8679b0b5b3a76b2eec06c9be3c03203de",
+    "message": "[Image Redux] Tell a missing natural width or height from one of 0 when sizing replaced elements\nhttps://bugs.webkit.org/show_bug.cgi?id=337752\n\nReviewed by Alan Baradlay.\n\nAn image can have a natural width (or height) of 0, or no natural width (or height) at all, and the two are\nsized differently. ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-30T14:47:14.376691+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f5fd967fc81075b8e386229b63140b7f94839601",
+    "url": "https://github.com/WebKit/WebKit/commit/f5fd967fc81075b8e386229b63140b7f94839601",
+    "message": "Remove the leftover ReadableStreamSink and PDFDocumentImageMac.mm files\nhttps://bugs.webkit.org/show_bug.cgi?id=337810\nrdar://196124613\n\nReviewed by Sam Weinig.\n\n303115@main replaced ReadableStreamSink with ReadableStreamToSharedBufferSink, and 331046@main moved the PDFKit code\ninto PDFDocumentImage",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
