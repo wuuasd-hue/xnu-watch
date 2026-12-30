@@ -101257,5 +101257,85 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-30T06:55:07.246154+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "f5fd967fc81075b8e386229b63140b7f94839601",
+    "url": "https://github.com/WebKit/WebKit/commit/f5fd967fc81075b8e386229b63140b7f94839601",
+    "message": "Remove the leftover ReadableStreamSink and PDFDocumentImageMac.mm files\nhttps://bugs.webkit.org/show_bug.cgi?id=337810\nrdar://196124613\n\nReviewed by Sam Weinig.\n\n303115@main replaced ReadableStreamSink with ReadableStreamToSharedBufferSink, and 331046@main moved the PDFKit code\ninto PDFDocumentImage",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-30T06:55:45.604027+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "a2cf53b1871f4c1ca6f296f8a9b6eaacdc3bf555",
+    "url": "https://github.com/WebKit/WebKit/commit/a2cf53b1871f4c1ca6f296f8a9b6eaacdc3bf555",
+    "message": "[Safer CPP] Mark StringImpl::hash() and hashSlowCase() as NODELETE\nhttps://bugs.webkit.org/show_bug.cgi?id=337796\n\nReviewed by Darin Adler.\n\nAddress the UncountedCallArgsChecker warnings for calls to StringImpl::hash() on a raw\nStringImpl pointer, in URLHash.h, DirectEvalCodeCache.h and RegExpKey.h ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-30T06:56:24.564920+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "e55243b5bbd030d8fba28ed60bc94bdea8efd126",
+    "url": "https://github.com/WebKit/WebKit/commit/e55243b5bbd030d8fba28ed60bc94bdea8efd126",
+    "message": "[libpas] Aggregate static globals per area of concern\nhttps://bugs.webkit.org/show_bug.cgi?id=336499\nrdar://195401273\n\nReviewed by Keith Miller.\n\nCurrently, various libpas TUs have their own scattered static variables\nand static globals; as-is, they live in ordinary memory.\nIn the near future, we wa",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-30T06:57:02.950540+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b8ed436ccd2eea57407f465852f430c0d4ef00ce",
+    "url": "https://github.com/WebKit/WebKit/commit/b8ed436ccd2eea57407f465852f430c0d4ef00ce",
+    "message": "[SaferCPP] Protect the call arguments that a full scan finds after the assignment-safe call-argument chunks\nhttps://bugs.webkit.org/show_bug.cgi?id=337756\n\nReviewed by Chris Dumez.\n\nAn upcoming change to the SaferCPP call-argument checkers will accept a raw pointer from a smart pointer only if the\ns",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
