@@ -101397,5 +101397,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-30T20:57:11.174157+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "a2cf53b1871f4c1ca6f296f8a9b6eaacdc3bf555",
+    "url": "https://github.com/WebKit/WebKit/commit/a2cf53b1871f4c1ca6f296f8a9b6eaacdc3bf555",
+    "message": "[Safer CPP] Mark StringImpl::hash() and hashSlowCase() as NODELETE\nhttps://bugs.webkit.org/show_bug.cgi?id=337796\n\nReviewed by Darin Adler.\n\nAddress the UncountedCallArgsChecker warnings for calls to StringImpl::hash() on a raw\nStringImpl pointer, in URLHash.h, DirectEvalCodeCache.h and RegExpKey.h ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-30T20:57:49.406820+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "1e2590c04bd58c011178957a36e683b154e5d017",
+    "url": "https://github.com/WebKit/WebKit/commit/1e2590c04bd58c011178957a36e683b154e5d017",
+    "message": "[RefPtr<StringImpl>] Convert the Web Inspector protocol generator and JavaScriptCore's inspector to RefPtr<StringImpl>\nhttps://bugs.webkit.org/show_bug.cgi?id=337536\n<rdar://problem/195958779>\n\nReviewed by Chris Dumez.\n\nThe protocol generator emits RefPtr<StringImpl> for protocol strings. Command ha",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
