@@ -101217,5 +101217,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-30T00:01:52.078355+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "33c075d413511e9f66a77d3dd95c7822cd081115",
+    "url": "https://github.com/WebKit/WebKit/commit/33c075d413511e9f66a77d3dd95c7822cd081115",
+    "message": "Speed up content rule list evaluation for conditional universal rules\nhttps://bugs.webkit.org/show_bug.cgi?id=337599\nrdar://196004265\n\nReviewed by Timothy Hatcher.\n\nLarge content rule lists often include thousands of conditional rules that match every URL, such as\n{\"url-filter\": \".*\", \"if-domain\": [",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-30T00:02:30.632544+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "330d5775a073266a2c1bf5331072528dc519643a",
+    "url": "https://github.com/WebKit/WebKit/commit/330d5775a073266a2c1bf5331072528dc519643a",
+    "message": "[RefPtr<StringImpl>] Convert JavaScriptCore executables, source providers, stack frames and the remaining runtime strings to RefPtr<StringImpl>\nhttps://bugs.webkit.org/show_bug.cgi?id=337475\n<rdar://problem/195926472>\n\nReviewed by Darin Adler.\n\nConvert the String uses left in JavaScriptCore, apart f",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
