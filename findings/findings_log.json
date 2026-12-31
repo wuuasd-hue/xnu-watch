@@ -101437,5 +101437,65 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-31T01:26:22.657890+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "84bc896cdde01c2861196cda77c312f1c2fdd94d",
+    "url": "https://github.com/WebKit/WebKit/commit/84bc896cdde01c2861196cda77c312f1c2fdd94d",
+    "message": "[JSC] Don't ref or deref Threads while copying the stacks of suspended threads\nhttps://bugs.webkit.org/show_bug.cgi?id=337913\n\nReviewed by Keith Miller.\n\n331136@main changed the loops in MachineThreads::tryCopyOtherThreadStacks()\nto copy each Ref<Thread>, so the GC thread refs and derefs Threads whi",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-31T01:27:01.220202+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "84bc896cdde01c2861196cda77c312f1c2fdd94d",
+    "url": "https://github.com/WebKit/WebKit/commit/84bc896cdde01c2861196cda77c312f1c2fdd94d",
+    "message": "[JSC] Don't ref or deref Threads while copying the stacks of suspended threads\nhttps://bugs.webkit.org/show_bug.cgi?id=337913\n\nReviewed by Keith Miller.\n\n331136@main changed the loops in MachineThreads::tryCopyOtherThreadStacks()\nto copy each Ref<Thread>, so the GC thread refs and derefs Threads whi",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-31T01:27:39.280388+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "d04ea1c3b83737ffbc07af07944064f271ec3bb4",
+    "url": "https://github.com/WebKit/WebKit/commit/d04ea1c3b83737ffbc07af07944064f271ec3bb4",
+    "message": "(305413.959@safari-7624-branch) Embedded image is not load as image in mail app\nrdar://179999480\n\nReviewed by Ben Nham.\n\nThe addition of custom scheme CORS checks broke apps that load the main HTML via\nfile URL and then mix in custom schemes.\n\nIt's totally find to relax the checks for that case.\n\nTe",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
