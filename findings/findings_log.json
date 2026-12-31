@@ -101497,5 +101497,85 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-31T08:07:06.473590+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4507fb136f325aa5b7441e7f36d06cd3d73fbe27",
+    "url": "https://github.com/WebKit/WebKit/commit/4507fb136f325aa5b7441e7f36d06cd3d73fbe27",
+    "message": "[RefPtr<StringImpl>] Remove the remaining String uses from JavaScriptCore\nhttps://bugs.webkit.org/show_bug.cgi?id=337941\n<rdar://problem/196175005>\n\nReviewed by Chris Dumez.\n\nJavaScriptCore no longer creates WTF::String values in the macOS build. Code that turned a makeString(),\ntryMakeString(), Str",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-31T08:07:45.342659+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "bf0ac0ae9ebf0119fef902690c2f6ef825fa2c83",
+    "url": "https://github.com/WebKit/WebKit/commit/bf0ac0ae9ebf0119fef902690c2f6ef825fa2c83",
+    "message": "[style-checker] Disallow non-explicit operator bool\nhttps://bugs.webkit.org/show_bug.cgi?id=325482\nrdar://188574766\n\nReviewed by Mike Wyrzykowski.\n\nI noticed some places using `operator bool()`. non-explicit operator bool\nis problematic because it's easy to make mistakes. e.g.\n\n```\nLegacyRefPtr ptr1",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-31T08:08:23.478478+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4507fb136f325aa5b7441e7f36d06cd3d73fbe27",
+    "url": "https://github.com/WebKit/WebKit/commit/4507fb136f325aa5b7441e7f36d06cd3d73fbe27",
+    "message": "[RefPtr<StringImpl>] Remove the remaining String uses from JavaScriptCore\nhttps://bugs.webkit.org/show_bug.cgi?id=337941\n<rdar://problem/196175005>\n\nReviewed by Chris Dumez.\n\nJavaScriptCore no longer creates WTF::String values in the macOS build. Code that turned a makeString(),\ntryMakeString(), Str",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2026-12-31T08:09:01.389413+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "bf0ac0ae9ebf0119fef902690c2f6ef825fa2c83",
+    "url": "https://github.com/WebKit/WebKit/commit/bf0ac0ae9ebf0119fef902690c2f6ef825fa2c83",
+    "message": "[style-checker] Disallow non-explicit operator bool\nhttps://bugs.webkit.org/show_bug.cgi?id=325482\nrdar://188574766\n\nReviewed by Mike Wyrzykowski.\n\nI noticed some places using `operator bool()`. non-explicit operator bool\nis problematic because it's easy to make mistakes. e.g.\n\n```\nLegacyRefPtr ptr1",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
