@@ -101757,5 +101757,125 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-01T10:26:33.683152+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "0bbd39810676730b812086ba0e837c1b8d03f6b8",
+    "url": "https://github.com/WebKit/WebKit/commit/0bbd39810676730b812086ba0e837c1b8d03f6b8",
+    "message": "[JSC][Temporal] PlainDateTime.prototype.toJSON should include a non-ISO calendar\nhttps://bugs.webkit.org/show_bug.cgi?id=337683\n\nReviewed by Yusuke Suzuki.\n\n`toJSON` was using a version of `toString()` that didn't include the calendar annotation. This meant that serializing a `PlainDateTime` with a ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-01T10:27:11.676890+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "3ec1e99cdf0dc561cde70145a001378e20f52f6e",
+    "url": "https://github.com/WebKit/WebKit/commit/3ec1e99cdf0dc561cde70145a001378e20f52f6e",
+    "message": "[JSC] Fold ArithMin/ArithMax of DoubleRep(Int32) against out-of-Int32-range bounds and DoubleAsInt32(DoubleRep(Int32))\nhttps://bugs.webkit.org/show_bug.cgi?id=338063\nrdar://196231725\n\nReviewed by Sosuke Suzuki.\n\nFold `ArithMax(c, DoubleRep(Int32:x))` for a non-NaN constant `c <= INT32_MIN`\nand `Arit",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-01T10:27:49.576240+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c05086b52423d8e989125632a88314e6ea718e40",
+    "url": "https://github.com/WebKit/WebKit/commit/c05086b52423d8e989125632a88314e6ea718e40",
+    "message": "[JSC] Add fast contiguous-array Promise.all loop, frameless PromiseAllResolveJob, and direct promiseStructureID()\nhttps://bugs.webkit.org/show_bug.cgi?id=338053\nrdar://196226010\n\nReviewed by Sosuke Suzuki.\n\nThis patch optimizes Promise.all operations further by introducing three\noptimizations.\n\nAdd ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-01T10:28:27.496409+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b68f123326e4ce50a183e4712fdec87ea6b8a416",
+    "url": "https://github.com/WebKit/WebKit/commit/b68f123326e4ce50a183e4712fdec87ea6b8a416",
+    "message": "[JSC] Lower Add(BitAnd(x, mask), c) to Or64 on ARM64 when mask and c are disjoint\nhttps://bugs.webkit.org/show_bug.cgi?id=338059\nrdar://196229585\n\nReviewed by Marcus Plutowski.\n\nLower 64-bit `Add(BitAnd(x, mask), c)` to Air `Or64` on ARM64 when `mask` and\n`c` share no 1-bits, `c` does not fit as an ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-01T10:29:05.768024+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "ffd5519985406768e130f1d0703fa2fd93108cf0",
+    "url": "https://github.com/WebKit/WebKit/commit/ffd5519985406768e130f1d0703fa2fd93108cf0",
+    "message": "Use OrderedHashSet instead of ListHashSet in JSC::Debugger and JSC::VM\nhttps://bugs.webkit.org/show_bug.cgi?id=334121\nrdar://194171310\n\nReviewed by Patrick Angle.\n\nSwitch Debugger::m_deferredBreakpoints and VM::RTTraceList (ENABLE(REGEXP_TRACING)) from\nListHashSet to OrderedHashSet. Together with Th",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-01T10:29:43.599975+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "0bbd39810676730b812086ba0e837c1b8d03f6b8",
+    "url": "https://github.com/WebKit/WebKit/commit/0bbd39810676730b812086ba0e837c1b8d03f6b8",
+    "message": "[JSC][Temporal] PlainDateTime.prototype.toJSON should include a non-ISO calendar\nhttps://bugs.webkit.org/show_bug.cgi?id=337683\n\nReviewed by Yusuke Suzuki.\n\n`toJSON` was using a version of `toString()` that didn't include the calendar annotation. This meant that serializing a `PlainDateTime` with a ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
