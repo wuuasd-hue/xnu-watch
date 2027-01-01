@@ -101657,5 +101657,105 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-01T02:56:46.971015+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "cb2a7fd1bdc3c7aead09ffd103c8998f5826b9f4",
+    "url": "https://github.com/WebKit/WebKit/commit/cb2a7fd1bdc3c7aead09ffd103c8998f5826b9f4",
+    "message": "[JSC] Early-reject non-numeric 8-bit concat ropes in parseIntString before copying fibers\nhttps://bugs.webkit.org/show_bug.cgi?id=338058\nrdar://196229250\n\nReviewed by Marcus Plutowski.\n\nEarly-reject short 8-bit concat ropes in `parseIntString()` by checking\n`JSString::firstCharacter()` before callin",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-01T02:57:24.933339+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "a1a0defa5d0ee49b1c8a52c42ba36582ed581480",
+    "url": "https://github.com/WebKit/WebKit/commit/a1a0defa5d0ee49b1c8a52c42ba36582ed581480",
+    "message": "[JSC] Extend ARM64 YarrJIT Boyer-Moore SIMD nibble-table lookahead to 16-bit strings\nhttps://bugs.webkit.org/show_bug.cgi?id=338060\nrdar://196230208\n\nReviewed by Marcus Plutowski.\n\nExtend `YarrGenerator::generateBitInTableSIMDSearch()` on ARM64 to scan 8 UTF-16\ncode units per 16-byte vector so 16-bi",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-01T02:58:02.802113+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "ffd5519985406768e130f1d0703fa2fd93108cf0",
+    "url": "https://github.com/WebKit/WebKit/commit/ffd5519985406768e130f1d0703fa2fd93108cf0",
+    "message": "Use OrderedHashSet instead of ListHashSet in JSC::Debugger and JSC::VM\nhttps://bugs.webkit.org/show_bug.cgi?id=334121\nrdar://194171310\n\nReviewed by Patrick Angle.\n\nSwitch Debugger::m_deferredBreakpoints and VM::RTTraceList (ENABLE(REGEXP_TRACING)) from\nListHashSet to OrderedHashSet. Together with Th",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-01T02:58:41.252678+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "cb2a7fd1bdc3c7aead09ffd103c8998f5826b9f4",
+    "url": "https://github.com/WebKit/WebKit/commit/cb2a7fd1bdc3c7aead09ffd103c8998f5826b9f4",
+    "message": "[JSC] Early-reject non-numeric 8-bit concat ropes in parseIntString before copying fibers\nhttps://bugs.webkit.org/show_bug.cgi?id=338058\nrdar://196229250\n\nReviewed by Marcus Plutowski.\n\nEarly-reject short 8-bit concat ropes in `parseIntString()` by checking\n`JSString::firstCharacter()` before callin",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-01T02:59:19.156914+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "a1a0defa5d0ee49b1c8a52c42ba36582ed581480",
+    "url": "https://github.com/WebKit/WebKit/commit/a1a0defa5d0ee49b1c8a52c42ba36582ed581480",
+    "message": "[JSC] Extend ARM64 YarrJIT Boyer-Moore SIMD nibble-table lookahead to 16-bit strings\nhttps://bugs.webkit.org/show_bug.cgi?id=338060\nrdar://196230208\n\nReviewed by Marcus Plutowski.\n\nExtend `YarrGenerator::generateBitInTableSIMDSearch()` on ARM64 to scan 8 UTF-16\ncode units per 16-byte vector so 16-bi",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
