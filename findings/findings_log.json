@@ -101877,5 +101877,105 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-01T18:22:25.044721+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b9a5a0a81dcf6b9242b18e93033d653f20cacbab",
+    "url": "https://github.com/WebKit/WebKit/commit/b9a5a0a81dcf6b9242b18e93033d653f20cacbab",
+    "message": "[JSC] Make strict-mode ToThis pure and GetInternalField safe to hoist on proven internal-field objects\nhttps://bugs.webkit.org/show_bug.cgi?id=338081\nrdar://196245772\n\nReviewed by Sosuke Suzuki.\n\nModel strict-mode `ToThis` as pure, non-GC, non-exiting, and safe to execute.\nAlso allow `GetInternalFie",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-01T18:23:02.844331+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4eaa3f6e2eb51f0248279921b773e50290200902",
+    "url": "https://github.com/WebKit/WebKit/commit/4eaa3f6e2eb51f0248279921b773e50290200902",
+    "message": "[JSC] Add same-`StringImpl` fast path to string equality in DFG/FTL\nhttps://bugs.webkit.org/show_bug.cgi?id=337601\n\nReviewed by Yusuke Suzuki.\n\nDFG and FTL compared all the characters even when two JSStrings share the same\nStringImpl. This patch checks the data pointers before entering the word loop",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-01T18:23:42.262016+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "5435bdc1c8638b6883ad9d249c2b165bbd6dd4e7",
+    "url": "https://github.com/WebKit/WebKit/commit/5435bdc1c8638b6883ad9d249c2b165bbd6dd4e7",
+    "message": "[JSC] Implement inverted-double NaN boxing without pinned tag registers\nhttps://bugs.webkit.org/show_bug.cgi?id=336733\nrdar://195532143\n\nReviewed by Keith Miller.\n\nSwitch `JSValue` to inverted-double NaN boxing and remove the pinned\n`GPRInfo::numberTagRegister` and `GPRInfo::notCellMaskRegister` reg",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-01T18:24:20.352096+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "3ec1e99cdf0dc561cde70145a001378e20f52f6e",
+    "url": "https://github.com/WebKit/WebKit/commit/3ec1e99cdf0dc561cde70145a001378e20f52f6e",
+    "message": "[JSC] Fold ArithMin/ArithMax of DoubleRep(Int32) against out-of-Int32-range bounds and DoubleAsInt32(DoubleRep(Int32))\nhttps://bugs.webkit.org/show_bug.cgi?id=338063\nrdar://196231725\n\nReviewed by Sosuke Suzuki.\n\nFold `ArithMax(c, DoubleRep(Int32:x))` for a non-NaN constant `c <= INT32_MIN`\nand `Arit",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-01T18:24:58.105403+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "c05086b52423d8e989125632a88314e6ea718e40",
+    "url": "https://github.com/WebKit/WebKit/commit/c05086b52423d8e989125632a88314e6ea718e40",
+    "message": "[JSC] Add fast contiguous-array Promise.all loop, frameless PromiseAllResolveJob, and direct promiseStructureID()\nhttps://bugs.webkit.org/show_bug.cgi?id=338053\nrdar://196226010\n\nReviewed by Sosuke Suzuki.\n\nThis patch optimizes Promise.all operations further by introducing three\noptimizations.\n\nAdd ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
