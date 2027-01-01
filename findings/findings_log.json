@@ -101977,5 +101977,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-01T23:54:45.227509+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b68f123326e4ce50a183e4712fdec87ea6b8a416",
+    "url": "https://github.com/WebKit/WebKit/commit/b68f123326e4ce50a183e4712fdec87ea6b8a416",
+    "message": "[JSC] Lower Add(BitAnd(x, mask), c) to Or64 on ARM64 when mask and c are disjoint\nhttps://bugs.webkit.org/show_bug.cgi?id=338059\nrdar://196229585\n\nReviewed by Marcus Plutowski.\n\nLower 64-bit `Add(BitAnd(x, mask), c)` to Air `Or64` on ARM64 when `mask` and\n`c` share no 1-bits, `c` does not fit as an ",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-01T23:55:23.427376+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "b9a5a0a81dcf6b9242b18e93033d653f20cacbab",
+    "url": "https://github.com/WebKit/WebKit/commit/b9a5a0a81dcf6b9242b18e93033d653f20cacbab",
+    "message": "[JSC] Make strict-mode ToThis pure and GetInternalField safe to hoist on proven internal-field objects\nhttps://bugs.webkit.org/show_bug.cgi?id=338081\nrdar://196245772\n\nReviewed by Sosuke Suzuki.\n\nModel strict-mode `ToThis` as pure, non-GC, non-exiting, and safe to execute.\nAlso allow `GetInternalFie",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
