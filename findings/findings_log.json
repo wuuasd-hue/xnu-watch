@@ -102017,5 +102017,45 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-02T03:46:39.023570+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4eaa3f6e2eb51f0248279921b773e50290200902",
+    "url": "https://github.com/WebKit/WebKit/commit/4eaa3f6e2eb51f0248279921b773e50290200902",
+    "message": "[JSC] Add same-`StringImpl` fast path to string equality in DFG/FTL\nhttps://bugs.webkit.org/show_bug.cgi?id=337601\n\nReviewed by Yusuke Suzuki.\n\nDFG and FTL compared all the characters even when two JSStrings share the same\nStringImpl. This patch checks the data pointers before entering the word loop",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-02T03:47:17.519763+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "5435bdc1c8638b6883ad9d249c2b165bbd6dd4e7",
+    "url": "https://github.com/WebKit/WebKit/commit/5435bdc1c8638b6883ad9d249c2b165bbd6dd4e7",
+    "message": "[JSC] Implement inverted-double NaN boxing without pinned tag registers\nhttps://bugs.webkit.org/show_bug.cgi?id=336733\nrdar://195532143\n\nReviewed by Keith Miller.\n\nSwitch `JSValue` to inverted-double NaN boxing and remove the pinned\n`GPRInfo::numberTagRegister` and `GPRInfo::notCellMaskRegister` reg",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
