@@ -102057,5 +102057,65 @@
     "layer1": {},
     "layer2": {},
     "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-02T10:56:02.720821+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4bfc6ed642343955b269054fca0b8fcea56d3a5a",
+    "url": "https://github.com/WebKit/WebKit/commit/4bfc6ed642343955b269054fca0b8fcea56d3a5a",
+    "message": "[Site Isolation] Restore the document cached in place when going back or forward to it\nhttps://bugs.webkit.org/show_bug.cgi?id=331038\nrdar://192416144\n\nReviewed by Basuke Suzuki.\n\n326065@main added the caching side of the in-place back/forward cache behind\nSiteIsolationInPlaceBackForwardCacheEnabled",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-02T10:56:40.760467+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "4bfc6ed642343955b269054fca0b8fcea56d3a5a",
+    "url": "https://github.com/WebKit/WebKit/commit/4bfc6ed642343955b269054fca0b8fcea56d3a5a",
+    "message": "[Site Isolation] Restore the document cached in place when going back or forward to it\nhttps://bugs.webkit.org/show_bug.cgi?id=331038\nrdar://192416144\n\nReviewed by Basuke Suzuki.\n\n326065@main added the caching side of the in-place back/forward cache behind\nSiteIsolationInPlaceBackForwardCacheEnabled",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
+  },
+  {
+    "timestamp": "2027-01-02T10:57:18.526769+00:00",
+    "repo": "WebKit/WebKit",
+    "sha": "268a7c104514da6b0cffbe15b29677b01bb142d8",
+    "url": "https://github.com/WebKit/WebKit/commit/268a7c104514da6b0cffbe15b29677b01bb142d8",
+    "message": "Pass `TextCheckingResult` by const reference so `handleAcceptedCandidateWithSoftSpaces()` can be `NODELETE`\nhttps://bugs.webkit.org/show_bug.cgi?id=323655\nrdar://186903443\n\nReviewed by Chris Dumez.\n\nInitially, `TextCheckingResult` was passed by value to `EditorClient::handleAcceptedCandidateWithSoft",
+    "verdict": {
+      "collective_outcome": "DISCARD",
+      "reportable_vote_count": 0,
+      "total_models_responded": 0,
+      "representative_hypothesis": "",
+      "representative_reasoning": "",
+      "next_step_for_human": "",
+      "category": "none",
+      "confidence": 0
+    },
+    "layer1": {},
+    "layer2": {},
+    "layer3": {}
   }
 ]
